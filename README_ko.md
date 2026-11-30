@@ -2850,7 +2850,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-11-30 하이라이트:** D-Day — Sonnet 4.5 퇴역 + Opus 4.8 Fast Mode 제거 오늘 발효. Copilot Carbon 가격 2배 D-1(12/1); Gemini 4 Neon GA로 저비용 대안 부상. ANT Nasdaq 거래 11일째. GPT-6.2 Astra 유료 사용자 전면 개방. Claude Ship 베타 1주차. Cursor OpenAI 차단 19일째(130일 연속 바닥).
+> **2026-11-30 하이라이트:** Dario Amodei, 차기 모델 사전훈련 6주 연기(11월→1월) 발표 — 100명+ 안전 부서 재배치, "Pace the Frontier Part 2" 에세이. ChatGPT 4주년에 Sam Altman도 호응. D-Day — Sonnet 4.5 퇴역 + Opus 4.8 Fast Mode 제거 발효. Copilot Carbon 가격 2배 D-1(12/1). ANT 첫 $100 돌파. Cursor OpenAI 차단 19일째(130일 연속 바닥).
 
 ---
 

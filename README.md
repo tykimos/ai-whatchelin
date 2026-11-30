@@ -2880,7 +2880,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-11-30 Highlight:** D-Day — Sonnet 4.5 retired + Opus 4.8 Fast Mode removed TODAY. Copilot Carbon price doubles D-1 (Dec 1); Gemini 4 Neon GA as lower-cost alternative. ANT trades day 11 on Nasdaq. GPT-6.2 Astra now in ChatGPT for all paid users. Claude Ship beta week 1. Cursor OpenAI blackout day 19 (130 days at bottom).
+> **2026-11-30 Highlight:** Dario Amodei delays next-model pretraining 6 weeks (Nov→Jan), moves 100+ staff to safety, publishes "Pace the Frontier Part 2." Sam Altman echoes on ChatGPT's 4th birthday. D-Day — Sonnet 4.5 retired + Opus 4.8 Fast Mode removed. Copilot Carbon price doubles D-1 (Dec 1). ANT crosses $100 for first time. Cursor OpenAI blackout day 19 (130 days at bottom).
 
 ---
 

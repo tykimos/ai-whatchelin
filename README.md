@@ -78,7 +78,7 @@ Popularity scores are recorded daily, keeping the **daily competition chart** au
 <a href="https://github.com/tykimos/ai-whatchelin/issues"><img src="https://img.shields.io/github/issues/tykimos/ai-whatchelin?style=for-the-badge&label=Issues" alt="Issues"></a>
 <a href="https://github.com/tykimos/ai-whatchelin/pulls"><img src="https://img.shields.io/github/issues-pr/tykimos/ai-whatchelin?style=for-the-badge&label=PRs" alt="PRs"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License"></a>
-<img src="https://img.shields.io/badge/Fact_Check-2026.11.30-brightgreen?style=for-the-badge" alt="Fact Check">
+<img src="https://img.shields.io/badge/Fact_Check-2026.12.01-brightgreen?style=for-the-badge" alt="Fact Check">
 <img src="https://img.shields.io/badge/Tools-46+-orange?style=for-the-badge" alt="Tools">
 
 </td>
@@ -2858,12 +2858,12 @@ Enterprise Security= Tabnine + Amazon Q                          = $58/user/mo
 ```mermaid
 xychart-beta
     title "Vibe Coder Tool Daily Popularity (Last 14 Days)"
-    x-axis ["11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30"]
+    x-axis ["11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01"]
     y-axis "Popularity Score" 1 --> 100
     line "Claude Code" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "GH Copilot" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "Cursor" [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-    line "Windsurf" [88, 88, 88, 88, 88, 88, 88, 88, 89, 89, 89, 89, 89, 89]
+    line "Windsurf" [88, 88, 88, 88, 88, 88, 89, 89, 89, 89, 89, 89, 89, 89]
     line "Codex CLI" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "Gemini CLI" [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
     line "Antigravity" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
@@ -2880,7 +2880,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-11-30 Highlight:** Dario Amodei delays next-model pretraining 6 weeks (Nov→Jan), moves 100+ staff to safety, publishes "Pace the Frontier Part 2." Sam Altman echoes on ChatGPT's 4th birthday. D-Day — Sonnet 4.5 retired + Opus 4.8 Fast Mode removed. Copilot Carbon price doubles D-1 (Dec 1). ANT crosses $100 for first time. Cursor OpenAI blackout day 19 (130 days at bottom).
+> **2026-12-01 Highlight:** Gemini 4 Argon & Carbon introductory pricing doubles today ($2→$4 in, $10→$20 out per MTok) — first major API price hike since usage-based billing. Amodei's "Pace the Frontier Part 2" reverberates; ANT holds above $100. Cursor OpenAI blackout day 20 (131 days at bottom). Sonnet 4.5 + Opus 4.8 Fast Mode retired yesterday.
 
 ---
 
@@ -3344,7 +3344,7 @@ The AI tools market changes every week. If information is outdated or a new tool
 ---
 
 
-### Fact Check Log (2026-11-30)
+### Fact Check Log (2026-12-01)
 
 All pricing information has been directly verified from each service's official website.
 

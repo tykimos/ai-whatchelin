@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>AI WhatChelin — AI 코딩 & 생산성 도구, 진짜 뭐 써야 돼?</strong><br>
-  <sub>마지막 업데이트: 2026-11-30</sub>
+  <sub>마지막 업데이트: 2026-12-02</sub>
 </p>
 
 <p align="center">
@@ -78,7 +78,7 @@
 <a href="https://github.com/tykimos/ai-whatchelin/issues"><img src="https://img.shields.io/github/issues/tykimos/ai-whatchelin?style=for-the-badge&label=Issues" alt="Issues"></a>
 <a href="https://github.com/tykimos/ai-whatchelin/pulls"><img src="https://img.shields.io/github/issues-pr/tykimos/ai-whatchelin?style=for-the-badge&label=PRs" alt="PRs"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License"></a>
-<img src="https://img.shields.io/badge/팩트체크-2026.12.01-brightgreen?style=for-the-badge" alt="Fact Check">
+<img src="https://img.shields.io/badge/팩트체크-2026.12.02-brightgreen?style=for-the-badge" alt="Fact Check">
 <img src="https://img.shields.io/badge/도구_수-46+-orange?style=for-the-badge" alt="Tools">
 
 </td>
@@ -2828,7 +2828,7 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "바이브코더 도구 일자별 인기도 (최근 14일)"
-    x-axis ["11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01"]
+    x-axis ["11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02"]
     y-axis "인기 점수" 1 --> 100
     line "Claude Code" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "GH Copilot" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
@@ -2850,7 +2850,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-01 하이라이트:** Gemini 4 Argon·Carbon 도입 가격 오늘부터 2배 인상($2→$4 in, $10→$20 out per MTok) — 사용량 기반 과금 전환 이후 첫 대형 API 가격 인상. Amodei "Pace the Frontier Part 2" 여파 지속, ANT $100 이상 유지. Cursor OpenAI 차단 20일째(131일 연속 바닥). Sonnet 4.5 + Opus 4.8 Fast Mode 어제 퇴역 완료.
+> **2026-12-02 하이라이트:** OpenAI, ChatGPT·Codex 사용량 한도를 Plus/Pro/Business 대상 하나의 토큰 풀로 통합; 글로벌 리셋 오늘 ~4 PM PST 예정. GitHub Copilot, Claude Fable 5 + Haiku 4.5 12월 14일 퇴역 예고. Claude Managed Agents 베타 Amazon Bedrock에서 출시. Amazon Ergo 오픈 가중치 SE 모델 공개. Cursor OpenAI 차단 21일째(132일 연속 바닥).
 
 ---
 

@@ -2880,7 +2880,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-02 Highlight:** OpenAI merges ChatGPT and Codex usage limits into one token pool for Plus/Pro/Business; global reset today ~4 PM PST. GitHub Copilot deprecating Claude Fable 5 + Haiku 4.5 on Dec 14. Claude Managed Agents beta launches on Amazon Bedrock. Amazon releases Ergo open-weights SE model. Cursor OpenAI blackout day 21 (132 days at bottom).
+> **2026-12-02 Highlight:** OpenAI merges ChatGPT and Codex usage limits into one token pool for Plus/Pro/Business; global reset today ~4 PM PST — developer community pushes back hard. GitHub Copilot deprecating Claude Fable 5 + Haiku 4.5 on Dec 14. Claude Managed Agents beta launches on Amazon Bedrock. AWS releases Reflection Beam open-weight MoE model for agentic coding. Cursor OpenAI blackout day 21 (132 days at bottom).
 
 ---
 
@@ -3344,7 +3344,7 @@ The AI tools market changes every week. If information is outdated or a new tool
 ---
 
 
-### Fact Check Log (2026-12-01)
+### Fact Check Log (2026-12-02)
 
 All pricing information has been directly verified from each service's official website.
 

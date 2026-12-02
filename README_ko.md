@@ -2850,7 +2850,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-02 하이라이트:** OpenAI, ChatGPT·Codex 사용량 한도를 Plus/Pro/Business 대상 하나의 토큰 풀로 통합; 글로벌 리셋 오늘 ~4 PM PST 예정. GitHub Copilot, Claude Fable 5 + Haiku 4.5 12월 14일 퇴역 예고. Claude Managed Agents 베타 Amazon Bedrock에서 출시. Amazon Ergo 오픈 가중치 SE 모델 공개. Cursor OpenAI 차단 21일째(132일 연속 바닥).
+> **2026-12-02 하이라이트:** OpenAI, ChatGPT·Codex 사용량 한도를 Plus/Pro/Business 대상 하나의 토큰 풀로 통합; 글로벌 리셋 오늘 ~4 PM PST — 개발자 커뮤니티 강하게 반발 중. GitHub Copilot, Claude Fable 5 + Haiku 4.5 12월 14일 퇴역 예고. Claude Managed Agents 베타 Amazon Bedrock에서 출시. AWS Reflection Beam 에이전틱 코딩용 오픈 가중치 MoE 모델 공개. Cursor OpenAI 차단 21일째(132일 연속 바닥).
 
 ---
 

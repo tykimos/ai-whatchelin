@@ -36,7 +36,7 @@ Starting this month, Plus, Pro, and Business subscribers draw both ChatGPT and C
 | Tool | Score | Δ | Signal |
 |---|---|---|---|
 | ChatGPT | 99 | — | Token pool merge live, pool size undisclosed |
-| Claude Code | 99 | — | v2.1.332 MCP skills beta |
+| Claude Code | 99 | — | v2.1.333 REVIEW.md, mod streaming |
 | Codex CLI | 99 | — | v0.172.0, shared limits controversy continues |
 | Antigravity | 99 | — | Steady |
 | Claude AI | 99 | — | Opus 4.8 (fast) deprecated from Copilot |

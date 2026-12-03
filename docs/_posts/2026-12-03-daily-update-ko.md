@@ -36,7 +36,7 @@ Cloud Security Alliance가 11월 26일 발표한 연구 노트에 따르면, 코
 | 도구 | 점수 | 변동 | 시그널 |
 |---|---|---|---|
 | ChatGPT | 99 | — | 토큰 풀 통합 시행 중, 풀 크기 미공개 |
-| Claude Code | 99 | — | v2.1.332 MCP 스킬 베타 |
+| Claude Code | 99 | — | v2.1.333 REVIEW.md, 모드 스트리밍 |
 | Codex CLI | 99 | — | v0.172.0, 공유 한도 논란 지속 |
 | Antigravity | 99 | — | 안정 |
 | Claude AI | 99 | — | Opus 4.8 (fast) Copilot에서 퇴역 |

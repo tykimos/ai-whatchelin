@@ -2847,7 +2847,7 @@ xychart-beta
 
 <p align="center">
   <img src="https://img.shields.io/badge/●_Claude_Code-99―-27AE60?style=flat-square" alt="Claude Code">
-  <img src="https://img.shields.io/badge/●_Cursor-1―-E74C3C?style=flat-square" alt="Cursor">
+  <img src="https://img.shields.io/badge/●_Cursor-7↑-E74C3C?style=flat-square" alt="Cursor">
   <img src="https://img.shields.io/badge/●_GH_Copilot-99―-27AE60?style=flat-square" alt="GH Copilot">
   <img src="https://img.shields.io/badge/●_Windsurf-89↑-3498DB?style=flat-square" alt="Windsurf">
   <img src="https://img.shields.io/badge/●_Codex_CLI-99―-27AE60?style=flat-square" alt="Codex CLI">
@@ -2855,7 +2855,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-02 하이라이트:** OpenAI, ChatGPT·Codex 사용량 한도를 Plus/Pro/Business 대상 하나의 토큰 풀로 통합; 글로벌 리셋 오늘 ~4 PM PST — 개발자 커뮤니티 강하게 반발 중. GitHub Copilot, Claude Fable 5 + Haiku 4.5 12월 14일 퇴역 예고. Claude Managed Agents 베타 Amazon Bedrock에서 출시. AWS Reflection Beam 에이전틱 코딩용 오픈 가중치 MoE 모델 공개. Cursor OpenAI 차단 21일째(132일 연속 바닥).
+> **2026-12-03 하이라이트:** 12월 데드라인 4개: @Build 전환 12/7, Copilot 6개 모델 퇴역 12/14, MAI-Code-1.1-Flash 퇴역 12/18, Copilot 코드리뷰 과금 기본값 변경 12/30. Claude Opus 4.8 (fast) 11/30부로 Copilot에서 퇴역. VS Code 1.148 Dev Container 에이전트 세션 및 절전 방지 프리뷰 출시. 컴팩션 론더링 연구, 코딩 에이전트 권한 우회 취약점 공개(플래트닝 하네스에서 87–100% 주입률). Grok Build 7점(리브랜딩 버즈 상승 중).
 
 ---
 

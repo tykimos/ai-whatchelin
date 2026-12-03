@@ -1,43 +1,49 @@
 ---
-title: "Three Deadlines in 15 Days — Copilot Model Purge, @Build Cutover, and Token Pool Merge All Land This Month"
+title: "December's Deadline Rush — From Copilot Billing Changes to a New Coding-Agent Security Threat"
 date: 2026-12-03
 lang: en
 categories: [news]
-tags: [github-copilot, grok-build, openai, codex, claude-code, anthropic]
-excerpt: "@Build transition on Dec 7, Copilot 6-model deprecation on Dec 14, MAI-Code-1.1-Flash removal on Dec 18 — three major migrations converge in the next 15 days. Meanwhile, OpenAI's ChatGPT-Codex shared token pool goes live this month amid continued developer pushback."
+tags: [github-copilot, grok-build, openai, codex, claude-code, vs-code, security]
+excerpt: "Four deadlines in one month. Copilot code-review billing defaults flip on Dec 30, and compaction laundering research exposes a new class of permission bypass in coding agents."
 ---
 
-The first week of December brings a tense countdown for the AI coding tool ecosystem. Three major migration deadlines land within 15 days of each other, and both enterprise teams and individual developers need to prepare now.
+The first week of December has the AI coding tool ecosystem stacking deadlines. As of today, four major migrations land within 27 days, and a fresh security paper is questioning the entire permission model that coding agents rely on.
 
-## December 7: @Cursor → @Build Transition
+## GitHub Copilot: Code Review Billing Default Flips December 30
 
-Following SpaceX's November 30 rebrand of Cursor to Grok Build, teams using @Cursor mentions in Slack, GitHub, Linear, and Jira must switch to @Build by December 7 ([9to5Mac](https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/)). With just 4 days left, any CI pipelines or integrations referencing the old tag need updating. Grok Build's score ticked up from 5 to 7 on rebrand buzz, but the absence of OpenAI models and lock-in concerns continue to suppress developer return ([Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/cursor-name-gone-spacex-just-180245367.html)).
+On top of the December 14 model deprecation (Claude Fable 5, Haiku 4.5, and four others) and the December 18 MAI-Code-1.1-Flash removal, Copilot code review billing will default to the organization on December 30 ([GitHub Changelog](https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization)). Business and Enterprise orgs that haven't chosen a billing option will automatically shift to org billing, consuming AI Credits. Estimated per-review costs: Lite $0.25, Balanced $1.50, Max $10 ([GitHub Docs](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing)). Admins must switch to Member billing before December 30 to keep the current arrangement.
 
-## December 14: GitHub Copilot 6-Model Mass Deprecation
+Separately, Claude Opus 4.8 (fast) was deprecated across all Copilot experiences on November 30, following Anthropic's decision to end the model ([GitHub Changelog](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026)). Claude Opus 5.5 is the suggested replacement.
 
-GitHub will remove Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6, and Kimi K3 from all Copilot experiences on December 14 ([GitHub Changelog](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december)). Replacement models (Claude Fable 5.2, Claude Haiku 5.5, Gemini 4 Hydrogen, etc.) are auto-enabled for Business and Enterprise customers, but admins who disabled the global default must manually enable them ([SmartScope](https://smartscope.blog/en/blog/github-copilot-6-models-deprecated-december-14-2026-2026/)). Annual individual subscribers retain Claude Haiku 4.5. A second wave follows on December 18 when MAI-Code-1.1-Flash is replaced by MAI Code 2 Flash.
+## Grok Build: @Build Cutover in 4 Days
 
-## OpenAI: Shared Token Pool Backlash Continues
+SpaceX's Cursor-to-Grok-Build rebrand means @Cursor tags switch to @Build on December 7 ([9to5Mac](https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/)). The terminal interface now supports Anthropic and Google models alongside open-weight families ([FourWeekMBA](https://fourweekmba.com/ai-cursor-is-now-grok-build-3-months-after-spacexs-60b-deal/)), with Grok 4.5 as the default. Score ticked up from 5 to 7 on rebrand buzz, but developer return remains tepid.
 
-Starting this month, Plus, Pro, and Business subscribers draw both ChatGPT and Codex usage from a single token-based allowance ([TechRepublic](https://www.techrepublic.com/article/news-chatgpt-codex-shared-usage-limits/)). OpenAI has not disclosed the pool size, and community pushback remains fierce — developers argue that heavy Codex sessions will eat into their ChatGPT budget, effectively reducing capacity for users of both products ([community.openai.com](https://community.openai.com/t/codex-limits-spark-frustration-among-subscribers/1390408)).
+## VS Code 1.148: Dev Container Agent Sessions
 
-## Tool Updates: Claude Code v2.1.332, Codex CLI v0.172.0
+VS Code 1.148 shipped experimental Dev Container agent sessions ([Windows Report](https://windowsreport.com/?p=1517293)). Docker on the host (local, SSH, WSL, or Dev Tunnel) is the only requirement — VS Code auto-creates an Ubuntu container with an Agent Host, no devcontainer config needed. A `sessions.keepAwakeWhileWorking` preview setting blocks host sleep while agents work, even after the window closes. Agent Host chat responses are roughly 30% faster on average ([ai-tldr.dev](https://ai-tldr.dev/releases/microsoft-vscode-1-148/)).
 
-Claude Code v2.1.332 introduced MCP server skills in beta and a new PreSkillShellCommand hook ([havoptic.com](https://www.havoptic.com/r/claude-code-2.1.332)). Codex CLI v0.172.0 added lazy MCP startup (activates on first use) and slash tab-completion ([codex.danielvaughan.com](https://codex.danielvaughan.com/2026/11/25/codex-cli-v0172-stable-lazy-mcp-startup-slash-tab-complete-bedrock-cross-platform-remote/)).
+## Security: Compaction Laundering Threatens Coding-Agent Permissions
+
+A Cloud Security Alliance research note published November 26 found that context compaction in coding agents can launder forged approvals into agent memory ([CSA](https://labs.cloudsecurityalliance.org/research/csa-research-note-coding-agent-permission-policy-drift-20261/)). Across five harnesses that flatten roles into text, injection succeeded 87–100% of the time; harnesses preserving typed role fields saw 0% success. The arXiv paper "Compaction Laundering" warns that every long-running coding agent is exposed, since compaction is mandatory for any agent that runs long enough ([arXiv](https://arxiv.org/pdf/2610.29869)).
+
+## OpenAI: Shared Token Pool Now Live
+
+Starting this month, Plus, Pro, and Business subscribers draw both ChatGPT and Codex usage from a single token-based allowance ([TechRepublic](https://www.techrepublic.com/article/news-chatgpt-codex-shared-usage-limits/)). Pool size remains undisclosed, and community pushback continues ([community.openai.com](https://community.openai.com/t/codex-limits-spark-frustration-among-subscribers/1390408)).
 
 ## Market Pulse
 
 | Tool | Score | Δ | Signal |
 |---|---|---|---|
-| ChatGPT | 99 | — | Token pool merge imminent, pool size undisclosed |
-| Claude Code | 99 | — | v2.1.332 MCP skills beta, Managed Agents beta |
+| ChatGPT | 99 | — | Token pool merge live, pool size undisclosed |
+| Claude Code | 99 | — | v2.1.332 MCP skills beta |
 | Codex CLI | 99 | — | v0.172.0, shared limits controversy continues |
 | Antigravity | 99 | — | Steady |
-| Claude AI | 99 | — | Opus 5.6 delayed, ANT trading on Nasdaq |
-| GH Copilot | 99 | — | Deprecation D-11, MAI-Code D-15 |
+| Claude AI | 99 | — | Opus 4.8 (fast) deprecated from Copilot |
+| GH Copilot | 99 | — | Model deprecation D-11, billing default D-27 |
 | Windsurf | 89 | — | Devin Desktop stable |
 | Aider | 68 | — | Maintenance mode |
-| Cursor/Grok Build | 7 | ↑2 | @Build cutover D-4, rebrand buzz rising |
-| Gemini CLI | 1 | — | Consumer access retired |
+| Cursor/Grok Build | 7 | ↑2 | @Build cutover D-4, third-party models added |
+| Gemini CLI | 1 | — | Replaced by Antigravity CLI |
 
-Grok Build's score is inching up but remains in single digits. The real story this month is the simultaneous upheaval at two major platforms — Copilot's model rotation and OpenAI's token merge will reshape the daily developer experience before year's end.
+The keyword for December is "migration." Copilot model deprecations, billing changes, and the Grok Build transition are all landing simultaneously, making year-end planning critical for enterprise teams. Add compaction laundering to the mix, and every team running coding agents should be auditing their permission configurations now.

@@ -2877,7 +2877,7 @@ xychart-beta
 
 <p align="center">
   <img src="https://img.shields.io/badge/●_Claude_Code-99―-27AE60?style=flat-square" alt="Claude Code">
-  <img src="https://img.shields.io/badge/●_Cursor-1―-E74C3C?style=flat-square" alt="Cursor">
+  <img src="https://img.shields.io/badge/●_Cursor-7↑-E74C3C?style=flat-square" alt="Cursor">
   <img src="https://img.shields.io/badge/●_GH_Copilot-99―-27AE60?style=flat-square" alt="GH Copilot">
   <img src="https://img.shields.io/badge/●_Windsurf-89↑-3498DB?style=flat-square" alt="Windsurf">
   <img src="https://img.shields.io/badge/●_Codex_CLI-99―-27AE60?style=flat-square" alt="Codex CLI">
@@ -2885,7 +2885,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-02 Highlight:** OpenAI merges ChatGPT and Codex usage limits into one token pool for Plus/Pro/Business; global reset today ~4 PM PST — developer community pushes back hard. GitHub Copilot deprecating Claude Fable 5 + Haiku 4.5 on Dec 14. Claude Managed Agents beta launches on Amazon Bedrock. AWS releases Reflection Beam open-weight MoE model for agentic coding. Cursor OpenAI blackout day 21 (132 days at bottom).
+> **2026-12-03 Highlight:** Four December deadlines: @Build cutover Dec 7, Copilot 6-model deprecation Dec 14, MAI-Code-1.1-Flash removal Dec 18, Copilot code-review billing default Dec 30. Claude Opus 4.8 (fast) deprecated from Copilot Nov 30. VS Code 1.148 ships Dev Container agent sessions and keep-awake preview. Compaction laundering research exposes coding-agent permission bypass (87–100% injection rate on flattening harnesses). Grok Build at 7 (rebrand buzz rising).
 
 ---
 

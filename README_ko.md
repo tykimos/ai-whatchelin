@@ -78,7 +78,7 @@
 <a href="https://github.com/tykimos/ai-whatchelin/issues"><img src="https://img.shields.io/github/issues/tykimos/ai-whatchelin?style=for-the-badge&label=Issues" alt="Issues"></a>
 <a href="https://github.com/tykimos/ai-whatchelin/pulls"><img src="https://img.shields.io/github/issues-pr/tykimos/ai-whatchelin?style=for-the-badge&label=PRs" alt="PRs"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License"></a>
-<img src="https://img.shields.io/badge/팩트체크-2026.12.03-brightgreen?style=for-the-badge" alt="Fact Check">
+<img src="https://img.shields.io/badge/팩트체크-2026.12.04-brightgreen?style=for-the-badge" alt="Fact Check">
 <img src="https://img.shields.io/badge/도구_수-46+-orange?style=for-the-badge" alt="Tools">
 
 </td>
@@ -2833,12 +2833,12 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "바이브코더 도구 일자별 인기도 (최근 14일)"
-    x-axis ["11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03"]
+    x-axis ["11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04"]
     y-axis "인기 점수" 1 --> 100
     line "Claude Code" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "GH Copilot" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
-    line "Cursor" [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 7]
-    line "Windsurf" [88, 88, 88, 88, 88, 89, 89, 89, 89, 89, 89, 89, 89, 89]
+    line "Cursor" [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 7, 9]
+    line "Windsurf" [88, 88, 88, 88, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89]
     line "Codex CLI" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "Gemini CLI" [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
     line "Antigravity" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
@@ -2847,7 +2847,7 @@ xychart-beta
 
 <p align="center">
   <img src="https://img.shields.io/badge/●_Claude_Code-99―-27AE60?style=flat-square" alt="Claude Code">
-  <img src="https://img.shields.io/badge/●_Cursor-7↑-E74C3C?style=flat-square" alt="Cursor">
+  <img src="https://img.shields.io/badge/●_Cursor-9↑-E74C3C?style=flat-square" alt="Cursor">
   <img src="https://img.shields.io/badge/●_GH_Copilot-99―-27AE60?style=flat-square" alt="GH Copilot">
   <img src="https://img.shields.io/badge/●_Windsurf-89↑-3498DB?style=flat-square" alt="Windsurf">
   <img src="https://img.shields.io/badge/●_Codex_CLI-99―-27AE60?style=flat-square" alt="Codex CLI">
@@ -2855,7 +2855,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-03 하이라이트:** 12월 데드라인 4개: @Build 전환 12/7, Copilot 6개 모델 퇴역 12/14, MAI-Code-1.1-Flash 퇴역 12/18, Copilot 코드리뷰 과금 기본값 변경 12/30. Claude Opus 4.8 (fast) 11/30부로 Copilot에서 퇴역. VS Code 1.148 Dev Container 에이전트 세션 및 절전 방지 프리뷰 출시. 컴팩션 론더링 연구, 코딩 에이전트 권한 우회 취약점 공개(플래트닝 하네스에서 87–100% 주입률). Grok Build 7점(리브랜딩 버즈 상승 중).
+> **2026-12-04 하이라이트:** Copilot 멀티 에이전트 코드리뷰 출시 — Max 티어, PR당 복수 AI 리뷰어 투입. Lite는 4개 리뷰어 투표 방식. GPT-6.2 Astra·Sol ChatGPT Work/Codex에 배포 완료; Astra API 가격 $8/$40(백만 토큰)으로 인하. OpenAI Plus/Pro/Business 토큰 풀 통합 시행. Copilot Fusion, Coding Agent Index 60점(Claude Code 62점 1위, 비용은 절반). @Build 전환 D-3. Copilot 모델 퇴역 D-10. Grok Build 9점(리브랜딩 버즈 지속).
 
 ---
 
@@ -3309,7 +3309,7 @@ AI 도구 시장은 매주 바뀝니다. 정보가 오래됐거나 새 도구가
 ---
 
 
-### 팩트 체크 로그 (2026-12-03)
+### 팩트 체크 로그 (2026-12-04)
 
 모든 가격 정보는 각 서비스의 공식 웹사이트에서 직접 검증했습니다.
 

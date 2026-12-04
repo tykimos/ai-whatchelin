@@ -78,7 +78,7 @@ Popularity scores are recorded daily, keeping the **daily competition chart** au
 <a href="https://github.com/tykimos/ai-whatchelin/issues"><img src="https://img.shields.io/github/issues/tykimos/ai-whatchelin?style=for-the-badge&label=Issues" alt="Issues"></a>
 <a href="https://github.com/tykimos/ai-whatchelin/pulls"><img src="https://img.shields.io/github/issues-pr/tykimos/ai-whatchelin?style=for-the-badge&label=PRs" alt="PRs"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License"></a>
-<img src="https://img.shields.io/badge/Fact_Check-2026.12.03-brightgreen?style=for-the-badge" alt="Fact Check">
+<img src="https://img.shields.io/badge/Fact_Check-2026.12.04-brightgreen?style=for-the-badge" alt="Fact Check">
 <img src="https://img.shields.io/badge/Tools-46+-orange?style=for-the-badge" alt="Tools">
 
 </td>
@@ -2863,12 +2863,12 @@ Enterprise Security= Tabnine + Amazon Q                          = $58/user/mo
 ```mermaid
 xychart-beta
     title "Vibe Coder Tool Daily Popularity (Last 14 Days)"
-    x-axis ["11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03"]
+    x-axis ["11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04"]
     y-axis "Popularity Score" 1 --> 100
     line "Claude Code" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "GH Copilot" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
-    line "Cursor" [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 7]
-    line "Windsurf" [88, 88, 88, 88, 88, 89, 89, 89, 89, 89, 89, 89, 89, 89]
+    line "Cursor" [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 7, 9]
+    line "Windsurf" [88, 88, 88, 88, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89]
     line "Codex CLI" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "Gemini CLI" [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
     line "Antigravity" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
@@ -2877,7 +2877,7 @@ xychart-beta
 
 <p align="center">
   <img src="https://img.shields.io/badge/●_Claude_Code-99―-27AE60?style=flat-square" alt="Claude Code">
-  <img src="https://img.shields.io/badge/●_Cursor-7↑-E74C3C?style=flat-square" alt="Cursor">
+  <img src="https://img.shields.io/badge/●_Cursor-9↑-E74C3C?style=flat-square" alt="Cursor">
   <img src="https://img.shields.io/badge/●_GH_Copilot-99―-27AE60?style=flat-square" alt="GH Copilot">
   <img src="https://img.shields.io/badge/●_Windsurf-89↑-3498DB?style=flat-square" alt="Windsurf">
   <img src="https://img.shields.io/badge/●_Codex_CLI-99―-27AE60?style=flat-square" alt="Codex CLI">
@@ -2885,7 +2885,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-03 Highlight:** Four December deadlines: @Build cutover Dec 7, Copilot 6-model deprecation Dec 14, MAI-Code-1.1-Flash removal Dec 18, Copilot code-review billing default Dec 30. Claude Opus 4.8 (fast) deprecated from Copilot Nov 30. VS Code 1.148 ships Dev Container agent sessions and keep-awake preview. Compaction laundering research exposes coding-agent permission bypass (87–100% injection rate on flattening harnesses). Grok Build at 7 (rebrand buzz rising).
+> **2026-12-04 Highlight:** Copilot launches multi-agent code review — Max tier deploys multiple AI reviewers per PR, Lite uses 4-reviewer voting. GPT-6.2 Astra & Sol now live in ChatGPT Work and Codex; Astra API price cut to $8/$40 per million tokens. OpenAI shared token pool active for Plus/Pro/Business. Copilot Fusion scores 60 on Coding Agent Index (Claude Code leads at 62, but Fusion costs half). @Build cutover D-3. Copilot model deprecation D-10. Grok Build at 9 (rebrand buzz continuing).
 
 ---
 
@@ -3349,7 +3349,7 @@ The AI tools market changes every week. If information is outdated or a new tool
 ---
 
 
-### Fact Check Log (2026-12-03)
+### Fact Check Log (2026-12-04)
 
 All pricing information has been directly verified from each service's official website.
 

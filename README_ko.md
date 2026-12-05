@@ -2855,7 +2855,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-05 하이라이트:** OpenAI, ChatGPT/Codex 사용 한도 12월부터 통합 — Plus/Pro/Business 단일 토큰 풀 공유, 풀 크기 미공개, Pro 200 절반 삭감은 반발 후 철회. Copilot Fusion 30% 프로모 할인 12/1 종료 — 표준 AI 크레딧 단가 적용. Codex CLI v0.173.0 — 커스텀 상태 라인, 공유 MCP 연결, 클라우드 대화형 세션. Anthropic 차기 프론티어 모델 훈련 2027년 1월 연기. GPT-5.6 Sol 퇴역 12/23. @Build 전환 D-2. Copilot 모델 퇴역 D-9. Grok Build 11점(느린 회복 지속).
+> **2026-12-05 하이라이트:** Amazon, Ergo 공개 — 1.1조 파라미터 오픈 웨이트 코딩 모델(입력 $1/출력 $3 per M 토큰), Claude Code·Codex·Kiro 호환. OpenAI, ChatGPT/Codex 사용 한도 통합 시행. Copilot Fusion 30% 프로모 할인 12/1 종료. Codex CLI v0.173.0 공유 MCP 연결. Claude Code v2.1.335 출시. FileMaker Pro, AI 코딩 에이전트용 Agentic Development Kit 공개. @Build 전환 D-2. GPT-5.6 Sol 퇴역 12/23.
 
 ---
 

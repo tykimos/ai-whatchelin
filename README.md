@@ -2885,7 +2885,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-05 Highlight:** OpenAI merges ChatGPT and Codex into shared usage pool for Plus/Pro/Business — pool size undisclosed, Pro 200 halving reversed after backlash. Copilot Fusion 30% promo discount ended Dec 1 — standard AI Credit rates now apply. Codex CLI v0.173.0 ships customizable status lines, shared MCP connections, cloud interactive sessions. Anthropic delays next frontier model training to Jan 2027. GPT-5.6 Sol retirement Dec 23. @Build cutover D-2. Copilot model deprecation D-9. Grok Build at 11 (slow recovery continues).
+> **2026-12-05 Highlight:** Amazon releases Ergo — 1.1T parameter open-weight coding model ($1/$3 per M tokens), compatible with Claude Code, Codex, Kiro. OpenAI merges ChatGPT/Codex into shared usage pool for Plus/Pro/Business. Copilot Fusion 30% promo discount ended Dec 1. Codex CLI v0.173.0 ships shared MCP connections. Claude Code v2.1.335 out. FileMaker Pro opens Agentic Development Kit for AI coding agents. @Build cutover D-2. GPT-5.6 Sol retirement Dec 23.
 
 ---
 

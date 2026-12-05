@@ -1,17 +1,21 @@
 ---
-title: "OpenAI Token Pool Merge Goes Live as Copilot Accelerates Model Cleanup"
+title: "Amazon Drops Ergo, a 1.1T Open-Weight Coding Model, as OpenAI Merges Token Pools"
 date: 2026-12-05
 lang: en
 categories: [news]
-tags: [openai, codex-cli, github-copilot, anthropic, claude-code, grok-build]
-excerpt: "ChatGPT and Codex now share a single usage pool, Copilot removes Claude Opus 4.8 fast and prepares for MAI Code 2 Flash, and Claude Code ships two releases in two days."
+tags: [amazon, ergo, openai, codex-cli, github-copilot, anthropic, claude-code, grok-build, filemaker]
+excerpt: "Amazon releases Ergo — a 1.1 trillion parameter open-weight coding model — while OpenAI unifies ChatGPT and Codex usage limits. Copilot Fusion's promo discount expires, and the @Build cutover is two days away."
 ---
 
-The theme of the first week of December is cost restructuring. OpenAI's merged usage pool for ChatGPT and Codex is now active ([NewsBytes](https://www.newsbytesapp.com/news/science/openai-merges-chatgpt-codex-limits-for-subscribers-in-december-2026/tldr)), GitHub Copilot is simultaneously ending promotional pricing and retiring models, and the tools themselves are mostly stable — it's the economics that are moving.
+The first week of December brought both a new entrant and cost restructuring. Amazon released Ergo, a massive open-weight coding model anyone can download, while OpenAI merged ChatGPT and Codex into a single usage pool ([NewsBytes](https://www.newsbytesapp.com/news/science/openai-merges-chatgpt-codex-limits-for-subscribers-in-december-2026/tldr)). Open-weight model competition and billing overhauls are reshaping the landscape simultaneously.
+
+## Amazon Ergo: 1.1 Trillion Parameter Open-Weight Coding Model
+
+Amazon released Ergo on December 1 ([Decrypt](https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding)). It's a mixture-of-experts model with 1.1 trillion total parameters and 55 billion active per token. Amazon claims it ranks first among U.S. open-weight models on all seven coding benchmarks it reported ([Analytics India Mag](https://analyticsindiamag.com/ai-news/anthropic-investor-amazon-unveils-ergo-a-11-trillion-parameter-open-weights-model)). Available on Bedrock and SageMaker AI, with weights downloadable from Hugging Face for self-hosting via SGLang or vLLM. API pricing sits at $1/M input tokens and $3/M output tokens ([Neowin](https://neowin.net/news/amazon-releases-ergo-its-first-open-weight-ai-model-with-over-1t-parameters)). It's compatible with Claude Code, Codex, OpenCode, and Kiro.
 
 ## OpenAI: Shared Token Pool and Pro 200 Reversal
 
-Plus, Pro, and Business subscribers now share a single usage allowance across ChatGPT and Codex ([TechRepublic](https://www.techrepublic.com/article/chatgpt-codex-shared-usage-limits/)). Instant chat is exempt, but heavy Codex agent sessions can now eat into ChatGPT budgets. The pool size and reset schedule remain undisclosed. After backlash, OpenAI reversed plans to halve Pro 200 limits ([OpenAI Community](https://community.openai.com/t/codex-rate-limits-discussion-thread/1378553)). GPT-5.6 Sol retires from Chat, Work, and Codex on December 23, though it stays accessible via Daybreak Blue ([Releasebot](https://releasebot.io/updates/openai)).
+Plus, Pro, and Business subscribers now share a single usage allowance across ChatGPT and Codex ([TechRepublic](https://www.techrepublic.com/article/chatgpt-codex-shared-usage-limits/)). Instant chat is exempt, but heavy Codex agent sessions can now eat into ChatGPT budgets. After backlash, OpenAI reversed plans to halve Pro 200 limits ([OpenAI Community](https://community.openai.com/t/codex-rate-limits-discussion-thread/1378553)). GPT-5.6 Sol retires from Chat, Work, and Codex on December 23, though it stays accessible via Daybreak Blue ([Releasebot](https://releasebot.io/updates/openai)).
 
 ## Codex CLI v0.173.0: Shared MCP and Cloud Sessions
 
@@ -27,7 +31,11 @@ Anthropic shipped Claude Code v2.1.334 on December 1 and v2.1.335 on December 2 
 
 ## Grok Build: @Build Cutover in 2 Days
 
-The @Cursor to @Build tag transition fires December 7 across Slack, GitHub, Linear, and Jira ([247 Wall St.](https://247wallst.com/investing/2026/12/01/the-cursor-name-is-gone-spacex-just-renamed-it-grok-build/)). Grok Build continues its slow recovery at score 11, as the platform rebuilds without OpenAI models.
+The @Cursor to @Build tag transition fires December 7 across Slack, GitHub, Linear, and Jira ([247 Wall St.](https://247wallst.com/investing/2026/12/01/the-cursor-name-is-gone-spacex-just-renamed-it-grok-build/)). SpaceX completed the Cursor acquisition on August 14 and this is the first major brand transition. The platform continues rebuilding without OpenAI models ([The Next Web](https://thenextweb.com/news/grok-build-cursor-rename-spacexsi-agents-window)).
+
+## FileMaker Pro: AI Coding Agents Move Into Low-Code
+
+On December 2, Claris opened early access to an Agentic Development Kit that lets tools like Claude Code, Codex, and Grok Build build and modify custom business apps within FileMaker projects ([9to5Mac](https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/)). It's a signal that the AI coding agent surface area is expanding beyond traditional IDEs.
 
 ## Market Pulse
 
@@ -36,12 +44,12 @@ The @Cursor to @Build tag transition fires December 7 across Slack, GitHub, Line
 | ChatGPT | 99 | — | GPT-6.2 Astra/Sol deployed, token pool merge active |
 | Claude Code | 99 | — | v2.1.335 shipped, Coding Agent Index #1 |
 | Codex CLI | 99 | — | v0.173.0 released, shared limits controversy |
+| GH Copilot | 99 | — | Fusion promo ended, Opus 4.8 fast removed |
 | Antigravity | 99 | — | Gemini 4 Neon stable |
 | Claude AI | 99 | — | Opus 5.5 established, next model training Jan 2027 |
-| GH Copilot | 99 | — | Fusion promo ended, Opus 4.8 fast removed, MAI Code 2 transition |
 | Windsurf | 89 | — | Devin Desktop stable operations |
 | Aider | 68 | — | Maintenance mode |
 | Grok Build | 11 | ↑2 | @Build cutover D-2 |
 | Gemini CLI | 1 | — | Replaced by Antigravity CLI |
 
-December's wave of model retirements, promo expirations, and usage pool merges is forcing developers to audit their spending more than their tooling. The instruments are stable — it's the billing that's in flux.
+Amazon Ergo's arrival opens a new front in the open-weight coding model race. Combined with billing restructuring across OpenAI and GitHub, developers face an expanding matrix of model choices and cost structures to navigate.

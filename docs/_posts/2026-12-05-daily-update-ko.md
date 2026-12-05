@@ -1,17 +1,21 @@
 ---
-title: "OpenAI 토큰 풀 통합 시행, Copilot 모델 정리 가속 — 12월 비용 대개편"
+title: "Amazon Ergo 1.1T 오픈소스 코딩 모델 공개, OpenAI 토큰 풀 통합 — 12월 비용 대개편"
 date: 2026-12-05
 lang: ko
 categories: [news]
-tags: [openai, codex-cli, github-copilot, anthropic, claude-code, grok-build]
-excerpt: "ChatGPT·Codex 한도 통합이 시작됐고, Copilot은 Claude Opus 4.8 fast를 제거하며 MAI Code 2 Flash 전환을 준비한다. Claude Code는 v2.1.335까지 빠르게 갱신 중."
+tags: [amazon, ergo, openai, codex-cli, github-copilot, anthropic, claude-code, grok-build, filemaker]
+excerpt: "Amazon이 1.1조 파라미터 오픈 웨이트 코딩 모델 Ergo를 공개했고, OpenAI는 ChatGPT·Codex 한도 통합을 시행했다. Copilot Fusion 프로모 할인 종료, @Build 전환 D-2."
 ---
 
-12월 첫째 주, AI 코딩 도구 시장의 화두는 '비용 구조 재편'이다. OpenAI가 ChatGPT와 Codex의 사용 한도를 하나의 토큰 풀로 통합했고([NewsBytes](https://www.newsbytesapp.com/news/science/openai-merges-chatgpt-codex-limits-for-subscribers-in-december-2026/tldr)), GitHub Copilot은 프로모션 할인 종료와 모델 정리를 동시에 진행하고 있다. 도구 자체는 크게 바뀌지 않았지만, 쓰는 비용은 확실히 달라지고 있다.
+12월 첫째 주, AI 코딩 도구 시장에 굵직한 소식이 겹쳤다. Amazon이 오픈 웨이트 코딩 모델 Ergo를 공개하며 모델 경쟁에 본격 참전했고, OpenAI는 ChatGPT·Codex 사용 한도를 하나의 토큰 풀로 통합했다([NewsBytes](https://www.newsbytesapp.com/news/science/openai-merges-chatgpt-codex-limits-for-subscribers-in-december-2026/tldr)). 비용 구조 재편과 오픈소스 모델 경쟁이 동시에 진행되는 국면이다.
+
+## Amazon Ergo: 1.1조 파라미터 오픈 웨이트 코딩 모델
+
+Amazon이 12월 1일 Ergo를 공개했다([Decrypt](https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding)). 총 파라미터 1.1조, 토큰당 활성 파라미터 550억의 MoE(Mixture-of-Experts) 구조로, 미국 오픈 웨이트 모델 중 7개 코딩 벤치마크에서 1위를 기록했다고 Amazon은 주장한다([Analytics India Mag](https://analyticsindiamag.com/ai-news/anthropic-investor-amazon-unveils-ergo-a-11-trillion-parameter-open-weights-model)). Bedrock·SageMaker AI에서 제공되며, Hugging Face에서 가중치를 다운로드해 SGLang·vLLM으로 자체 호스팅도 가능하다. API 가격은 입력 100만 토큰당 $1, 출력 100만 토큰당 $3으로 경쟁력 있는 수준이다([Neowin](https://neowin.net/news/amazon-releases-ergo-its-first-open-weight-ai-model-with-over-1t-parameters)). Claude Code, Codex, OpenCode, Kiro와 호환된다.
 
 ## OpenAI: ChatGPT·Codex 한도 통합과 Pro 200 한도 유지
 
-Plus, Pro, Business 구독자의 ChatGPT와 Codex가 이제 하나의 사용량 풀을 공유한다([TechRepublic](https://www.techrepublic.com/article/chatgpt-codex-shared-usage-limits/)). 인스턴트 채팅은 제외되지만, Codex 에이전트 세션이 ChatGPT 예산을 잠식할 수 있다는 우려가 커지고 있다. 풀 크기와 리셋 주기는 여전히 미공개다. Pro 200 한도 절반 삭감 계획은 사용자 반발 후 철회됐다([OpenAI Community](https://community.openai.com/t/codex-rate-limits-discussion-thread/1378553)). GPT-5.6 Sol은 12월 23일 Chat·Work·Codex에서 퇴역 예정이며, Daybreak Blue에서는 유지된다([Releasebot](https://releasebot.io/updates/openai)).
+Plus, Pro, Business 구독자의 ChatGPT와 Codex가 하나의 사용량 풀을 공유하게 됐다([TechRepublic](https://www.techrepublic.com/article/chatgpt-codex-shared-usage-limits/)). 인스턴트 채팅은 제외되지만, Codex 에이전트 세션이 ChatGPT 예산을 잠식할 수 있다는 우려가 커지고 있다. Pro 200 한도 절반 삭감 계획은 사용자 반발 후 철회됐다([OpenAI Community](https://community.openai.com/t/codex-rate-limits-discussion-thread/1378553)). GPT-5.6 Sol은 12월 23일 Chat·Work·Codex에서 퇴역 예정이며, Daybreak Blue에서는 유지된다([Releasebot](https://releasebot.io/updates/openai)).
 
 ## Codex CLI v0.173.0: 공유 MCP와 클라우드 세션
 
@@ -27,7 +31,11 @@ Anthropic의 Claude Code가 12월 1일 v2.1.334, 12월 2일 v2.1.335를 연달�
 
 ## Grok Build: @Build 전환 D-2
 
-12월 7일 @Build 태그 전환을 이틀 앞두고 있다([247 Wall St.](https://247wallst.com/investing/2026/12/01/the-cursor-name-is-gone-spacex-just-renamed-it-grok-build/)). Slack·GitHub·Linear·Jira 전반에서 @Cursor가 @Build로 바뀌며, OpenAI 모델 없이 재편한 생태계의 실전 성능이 시험대에 오른다.
+12월 7일 @Build 태그 전환을 이틀 앞두고 있다([247 Wall St.](https://247wallst.com/investing/2026/12/01/the-cursor-name-is-gone-spacex-just-renamed-it-grok-build/)). Slack·GitHub·Linear·Jira 전반에서 @Cursor가 @Build로 바뀐다. SpaceX가 Cursor를 인수 완료한 후 첫 대규모 브랜드 전환으로, OpenAI 모델 없이 재편한 생태계의 실전 성능이 시험대에 오른다([The Next Web](https://thenextweb.com/news/grok-build-cursor-rename-spacexsi-agents-window)).
+
+## FileMaker Pro: AI 코딩 에이전트 연동 개시
+
+Claris가 12월 2일 Agentic Development Kit의 얼리 액세스를 공개했다([9to5Mac](https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/)). Claude Code, Codex, Grok Build 등이 FileMaker 프로젝트 내에서 직접 비즈니스 앱을 빌드·수정할 수 있게 됐다. 로우코드와 AI 에이전트의 접점이 확대되는 신호다.
 
 ## 마켓 펄스
 
@@ -36,12 +44,12 @@ Anthropic의 Claude Code가 12월 1일 v2.1.334, 12월 2일 v2.1.335를 연달�
 | ChatGPT | 99 | — | GPT-6.2 Astra/Sol 배포, 토큰 풀 통합 시행 |
 | Claude Code | 99 | — | v2.1.335 출시, 에이전트 지수 1위 유지 |
 | Codex CLI | 99 | — | v0.173.0 출시, 공유 한도 논란 |
+| GH Copilot | 99 | — | Fusion 프로모 종료, Opus 4.8 fast 제거 |
 | Antigravity | 99 | — | Gemini 4 Neon 안정 |
 | Claude AI | 99 | — | Opus 5.5 정착, 차기 모델 1월 |
-| GH Copilot | 99 | — | Fusion 프로모 종료, Opus 4.8 fast 제거, MAI Code 2 전환 중 |
 | Windsurf | 89 | — | Devin Desktop 안정 운영 |
 | Aider | 68 | — | 유지보수 모드 |
 | Grok Build | 11 | ↑2 | @Build 전환 D-2 |
 | Gemini CLI | 1 | — | Antigravity CLI로 대체 완료 |
 
-12월은 모델 퇴역, 프로모 종료, 한도 통합이 겹치는 비용 대격변 시기다. 도구를 바꾸기보다 기존 도구의 과금 구조가 바뀌고 있어, 사용량 패턴 점검이 그 어느 때보다 중요하다.
+Amazon Ergo의 등장으로 오픈 웨이트 코딩 모델 시장이 본격 경쟁 국면에 진입했다. 비용 대격변과 함께, 모델 선택지가 넓어지며 개발자들의 도구 운영 전략이 더욱 복잡해지고 있다.

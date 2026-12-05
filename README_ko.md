@@ -2855,7 +2855,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-04 하이라이트:** Copilot 멀티 에이전트 코드리뷰 출시 — Max 티어, PR당 복수 AI 리뷰어 투입. Lite는 4개 리뷰어 투표 방식. GPT-6.2 Astra·Sol ChatGPT Work/Codex에 배포 완료; Astra API 가격 $8/$40(백만 토큰)으로 인하. OpenAI Plus/Pro/Business 토큰 풀 통합 시행. Copilot Fusion, Coding Agent Index 60점(Claude Code 62점 1위, 비용은 절반). @Build 전환 D-3. Copilot 모델 퇴역 D-10. Grok Build 9점(리브랜딩 버즈 지속).
+> **2026-12-05 하이라이트:** OpenAI, ChatGPT/Codex 사용 한도 12월부터 통합 — Plus/Pro/Business 단일 토큰 풀 공유, 풀 크기 미공개, Pro 200 절반 삭감은 반발 후 철회. Copilot Fusion 30% 프로모 할인 12/1 종료 — 표준 AI 크레딧 단가 적용. Codex CLI v0.173.0 — 커스텀 상태 라인, 공유 MCP 연결, 클라우드 대화형 세션. Anthropic 차기 프론티어 모델 훈련 2027년 1월 연기. GPT-5.6 Sol 퇴역 12/23. @Build 전환 D-2. Copilot 모델 퇴역 D-9. Grok Build 11점(느린 회복 지속).
 
 ---
 
@@ -3309,7 +3309,7 @@ AI 도구 시장은 매주 바뀝니다. 정보가 오래됐거나 새 도구가
 ---
 
 
-### 팩트 체크 로그 (2026-12-04)
+### 팩트 체크 로그 (2026-12-05)
 
 모든 가격 정보는 각 서비스의 공식 웹사이트에서 직접 검증했습니다.
 
@@ -3503,6 +3503,11 @@ AI 도구 시장은 매주 바뀝니다. 정보가 오래됐거나 새 도구가
 | 2026/12/02 | **Cursor → Grok Build 리브랜딩 완료** — SpaceX가 Cursor를 공식적으로 Grok Build로 리네이밍; 데스크톱+터미널 하나의 브랜드로 통합; 12/7부터 @Cursor → @Build 전환; Anthropic/Google/오픈 모델 추가, OpenAI 부재; 병렬 에이전트 워크스페이스 오픈 베타; 리브랜딩 버즈로 1→5 상승 | [grok.com](https://grok.com/news/cursor-is-now-grok-build) |
 | 2026/12/02 | **OpenAI ChatGPT-Codex 토큰 풀 통합** — Plus/Pro/Business 구독자 공유 한도; 인스턴트 채팅 면제; 풀 크기 미공개; 용도가 다른 도구의 한도 통합에 개발자 반발 | [thenewstack.io](https://thenewstack.io/openai-chatgpt-codex-shared-limits/) |
 | 2026/12/02 | **Claude Managed Agents 베타** — Claude Platform on AWS; 관리형 샌드박스 서버 호스팅 에이전트; 엔터프라이즈 에이전틱 워크플로 도입 장벽 완화; Bedrock Managed Agents(OpenAI)와 별개 | [platform.claude.com](https://platform.claude.com/docs/en/managed-agents/overview) |
+| 2026/12/02 | **Codex CLI v0.173.0** — 커스터마이징 가능한 터미널 상태 라인, 풍부한 마크다운 렌더링, 공유 MCP 연결, 훅·데몬 제어 강화, 클라우드 대화형 세션 플래그 | [releasebot.io](https://releasebot.io/updates/openai/chatgpt) |
+| 2026/12/02 | **Devin Desktop 업데이트** — 인앱 브라우저 추가, 탭·터미널 워크플로 개선, 엔터프라이즈 로그인 정책 지원, 클라우드 MCP 서버 중복 제거 | [windsurf.com](https://windsurf.com/changelog) |
+| 2026/12/02 | **Gemini CLI v0.72.0** — 중첩 .gitignore 규칙 수정, Windows 홈 상대 경로 처리, 세션 재개 개선 | [releasebot.io](https://releasebot.io/updates/google/gemini-cli) |
+| 2026/12/01 | **Copilot Fusion 30% 프로모 할인 종료** — 모든 유료 Copilot 플랜 표준 토큰당 AI 크레딧 단가 적용; Gemini 4 Argon·Carbon 프로모도 종료 | [theoptimist.news](https://theoptimist.news/github-microsoft-copilot-december-1-billing-changes/) |
+| 2026/11/30 | **Anthropic 차기 프론티어 모델 훈련 2027년 1월 연기** — Dario Amodei 에세이, 차세대 사전훈련 연기; 기존 Claude 모델과 무관; 모델명·출시일 미공개 | [applescoop.org](https://applescoop.org/story/anthropic-delays-next-claude-model-opus-5-6-pace-frontier-what-we-know) |
 | 2026/11/23 | **나델라 "VS Code가 Claude Code 때문에 밀렸다"** — Pragmatic Engineer 인터뷰(11/16 공개) 대규모 보도; "우리를 덮친 것(the thing that hit us)"; SO 2026 설문: VS Code 70.9%(전년 75.9%↓), Claude Code AI 에이전트 65.5% 점유율; IDE 역할이 문서화 허브로 전환 가능 | [windowslatest.com](https://www.windowslatest.com/2026/11/23/the-thing-that-hit-us-satya-nadella-admits-vs-code-faded-in-six-months-after-a-decade-on-top-because-of-claude-code-and-some-developers-say-theyve-stopped-opening-it/) |
 | 2026/11/20 | **Codex CLI v0.171.0** — TUI 워크스페이스 기본 활성화, 리치 미리보기, 실행취소/다시실행 설정, 원격 세션 제어 | [developers.openai.com](https://developers.openai.com/codex/changelog) |
 | 2026/11/19 | **Anthropic ANT Nasdaq 거래 개시** — AI 역대 최대 IPO 첫 거래일; $83/주 공모가($70-78 범위 상회); 풀리 딜루티드 ~$1.5조 밸류에이션 | [finance.yahoo.com](https://finance.yahoo.com/technology/live/anthropic-ipo-live-company-said-to-price-stock-at-83-begin-trading-thursday-212656452.html) |

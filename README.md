@@ -2885,7 +2885,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-06 Highlight:** Grok Build @Build cutover D-1 — @Cursor tags switch to @Build across Slack/GitHub/Linear/Jira tomorrow Dec 7. Copilot code review gains dependency vulnerability + license compliance scans (public preview). Claude Managed Agents live on Bedrock (no extra fee). Claude Sonnet 4.6 leaves model selector Dec 8. Copilot Fusion tops Coding Agent Index at $5.59/task. MAI-Code-1.1-Flash retires Dec 18. Code review billing defaults to org Dec 30.
+> **2026-12-06 Highlight:** Grok Build @Build cutover D-1 — @Cursor tags switch to @Build across Slack/GitHub/Linear/Jira tomorrow Dec 7. Copilot retiring 6 models Dec 14 (Claude Fable 5, Gemini 3.8 Flash, Grok 4.6, Kimi K3) + 17 new MCP connectors added. OpenAI merges ChatGPT/Codex usage limits into single pool. Codex CLI v0.174.0 adds Agent Command Center. Claude Managed Agents live on Bedrock (no extra fee). Sonnet 4.6 exits model selector Dec 8. Copilot Fusion tops Coding Agent Index at $5.59/task.
 
 ---
 

@@ -2855,7 +2855,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-06 하이라이트:** Grok Build @Build 전환 D-1 — 내일(12/7) Slack·GitHub·Linear·Jira에서 @Cursor→@Build 일괄 전환. Copilot 코드 리뷰에 의존성 취약점·라이선스 준수 스캔 추가(퍼블릭 프리뷰). Claude Managed Agents Bedrock 운영 중(추가 비용 없음). Claude Sonnet 4.6 모델 선택기 제거 12/8. Copilot Fusion 에이전트 지수 1위($5.59/작업). MAI-Code-1.1-Flash 퇴역 12/18. 코드 리뷰 과금 조직 기본값 전환 12/30.
+> **2026-12-06 하이라이트:** Grok Build @Build 전환 D-1 — 내일(12/7) Slack·GitHub·Linear·Jira에서 @Cursor→@Build 일괄 전환. Copilot 12/14 모델 6종 퇴역(Claude Fable 5·Gemini 3.8 Flash·Grok 4.6·Kimi K3) + MCP 커넥터 17종 추가. OpenAI ChatGPT·Codex 사용량 한도 단일 풀 통합. Codex CLI v0.174.0 Agent Command Center 추가. Claude Managed Agents Bedrock 운영 중(추가 비용 없음). Sonnet 4.6 모델 선택기 제거 12/8. Copilot Fusion 에이전트 지수 1위($5.59/작업).
 
 ---
 

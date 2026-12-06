@@ -21,9 +21,13 @@ Claude Managed Agents launched on Amazon Bedrock as a public preview on December
 
 Claude Sonnet 4.6 leaves the model selector for Free, Pro, Max, and Ultra plans on December 8 ([noder.ai](https://noder.ai/blog/claude-releases-2026/)). Anthropic has pushed pretraining of its next frontier model to January 2027, citing misuse classifier improvements as a prerequisite ([AppleScoop](https://applescoop.org/story/anthropic-delays-next-claude-model-opus-5-6-pace-frontier-what-we-know)).
 
+## Claude Code v2.1.336: Enterprise Admin Console Integration
+
+Claude Code v2.1.336 shipped December 3 with Enterprise Admin Console hooks and status line integration, Bedrock sign-in, and faster subagent starts ([claudekit](https://claudekit.io/en/updates/claude-code-2-1-336/)). Context percentage display and the base URL passed to managed hooks have changed — existing hook users should verify. Separately, Apple subsidiary Claris released early access to a FileMaker Pro Agentic Development Kit on December 2, enabling Claude Code, Codex, and Grok Build to build and modify FileMaker apps ([9to5Mac](https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/)).
+
 ## Copilot Fusion: Tops the Coding Agent Index
 
-Artificial Analysis's Coding Agent Index v2.0 puts Copilot Fusion Max at 60 points and $5.59 per task — first place by cost-efficiency ([Artificial Analysis](https://artificialanalysis.ai/articles/github-copilot-fusion-orchestrates-anthropic-and-openai-models-to-balance-performance-and-cost)). Claude Code with Opus 5.5 Max scored 62 but costs $11.42 per task. The index equally weights Terminal-Bench 4.0, FrontierCode, and SWE-Atlas-QnA-AA. Worth noting: GitHub funded the evaluation.
+Artificial Analysis's Coding Agent Index v2.0 puts Copilot Fusion Max at 60 points and $5.59 per task — first place by cost-efficiency ([Artificial Analysis](https://artificialanalysis.ai/articles/github-copilot-fusion-orchestrates-anthropic-and-openai-models-to-balance-performance-and-cost)). Claude Code with Opus 5.5 Max scored 62 but costs $11.42 per task. The index equally weights Terminal-Bench 4.0, FrontierCode, and SWE-Atlas-QnA-AA. Worth noting: GitHub funded the evaluation. On Terminal-Bench 4.1 specifically, Copilot Fusion Max achieved a 71.2% resolution rate, 5.4 percentage points ahead of leading frontier models Opus 5.5 and Fable 5.2 ([GitHub Blog](https://github.blog/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models)).
 
 ## Market Pulse
 

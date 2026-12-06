@@ -21,9 +21,13 @@ excerpt: "SpaceX의 Cursor→Grok Build 브랜드 전환이 내일 완료된다.
 
 Claude Sonnet 4.6이 12월 8일 Free·Pro·Max·Ultra 플랜의 모델 선택기에서 제거된다([noder.ai](https://noder.ai/blog/claude-releases-2026/)). Anthropic은 차기 프론티어 모델 사전학습을 2027년 1월로 연기한 상태이며, 미사용 분류기 개선이 선행 조건이라고 밝혔다([AppleScoop](https://applescoop.org/story/anthropic-delays-next-claude-model-opus-5-6-pace-frontier-what-we-know)).
 
+## Claude Code v2.1.336: 엔터프라이즈 관리 콘솔 통합
+
+12월 3일 출시된 Claude Code v2.1.336에 엔터프라이즈 관리 콘솔 훅·상태 표시줄 연동, Bedrock 로그인, 서브에이전트 기동 속도 개선이 포함됐다([claudekit](https://claudekit.io/en/updates/claude-code-2-1-336/)). 상태 표시줄의 컨텍스트 비율 표시와 관리형 훅에 전달되는 베이스 URL이 변경됐으므로 기존 훅 사용자는 확인이 필요하다. 한편, Apple 자회사 Claris가 12월 2일 FileMaker Pro용 에이전트 개발 키트 얼리 액세스를 공개해 Claude Code·Codex·Grok Build로 FileMaker 앱을 빌드할 수 있게 됐다([9to5Mac](https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/)).
+
 ## Copilot Fusion: 에이전트 지수 1위 등극
 
-Artificial Analysis 코딩 에이전트 지수 v2.0에서 Copilot Fusion Max가 60점·$5.59/작업으로 1위를 차지했다([Artificial Analysis](https://artificialanalysis.ai/articles/github-copilot-fusion-orchestrates-anthropic-and-openai-models-to-balance-performance-and-cost)). Claude Code(Opus 5.5 Max)는 62점이지만 비용이 $11.42로 두 배 이상이다. Terminal-Bench 4.0·FrontierCode·SWE-Atlas-QnA-AA 세 벤치마크 균등 가중이며, GitHub이 평가를 후원했다는 점은 감안해야 한다.
+Artificial Analysis 코딩 에이전트 지수 v2.0에서 Copilot Fusion Max가 60점·$5.59/작업으로 1위를 차지했다([Artificial Analysis](https://artificialanalysis.ai/articles/github-copilot-fusion-orchestrates-anthropic-and-openai-models-to-balance-performance-and-cost)). Claude Code(Opus 5.5 Max)는 62점이지만 비용이 $11.42로 두 배 이상이다. Terminal-Bench 4.0·FrontierCode·SWE-Atlas-QnA-AA 세 벤치마크 균등 가중이며, GitHub이 평가를 후원했다는 점은 감안해야 한다. Terminal-Bench 4.1에서는 Copilot Fusion Max가 71.2% 해결률로 Opus 5.5·Fable 5.2를 5.4%포인트 앞섰다([GitHub Blog](https://github.blog/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models)).
 
 ## 마켓 펄스
 

@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>AI WhatChelin — AI 코딩 & 생산성 도구, 진짜 뭐 써야 돼?</strong><br>
-  <sub>마지막 업데이트: 2026-12-05</sub>
+  <sub>마지막 업데이트: 2026-12-06</sub>
 </p>
 
 <p align="center">
@@ -78,7 +78,7 @@
 <a href="https://github.com/tykimos/ai-whatchelin/issues"><img src="https://img.shields.io/github/issues/tykimos/ai-whatchelin?style=for-the-badge&label=Issues" alt="Issues"></a>
 <a href="https://github.com/tykimos/ai-whatchelin/pulls"><img src="https://img.shields.io/github/issues-pr/tykimos/ai-whatchelin?style=for-the-badge&label=PRs" alt="PRs"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License"></a>
-<img src="https://img.shields.io/badge/팩트체크-2026.12.05-brightgreen?style=for-the-badge" alt="Fact Check">
+<img src="https://img.shields.io/badge/팩트체크-2026.12.06-brightgreen?style=for-the-badge" alt="Fact Check">
 <img src="https://img.shields.io/badge/도구_수-46+-orange?style=for-the-badge" alt="Tools">
 
 </td>
@@ -2833,12 +2833,12 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "바이브코더 도구 일자별 인기도 (최근 14일)"
-    x-axis ["11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05"]
+    x-axis ["11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06"]
     y-axis "인기 점수" 1 --> 100
     line "Claude Code" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "GH Copilot" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
-    line "Cursor" [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 7, 9, 11]
-    line "Windsurf" [88, 88, 88, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89]
+    line "Cursor" [1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 7, 9, 11, 13]
+    line "Windsurf" [88, 88, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89]
     line "Codex CLI" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "Gemini CLI" [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
     line "Antigravity" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
@@ -2847,15 +2847,15 @@ xychart-beta
 
 <p align="center">
   <img src="https://img.shields.io/badge/●_Claude_Code-99―-27AE60?style=flat-square" alt="Claude Code">
-  <img src="https://img.shields.io/badge/●_Cursor-9↑-E74C3C?style=flat-square" alt="Cursor">
+  <img src="https://img.shields.io/badge/●_Cursor-13↑-E74C3C?style=flat-square" alt="Cursor">
   <img src="https://img.shields.io/badge/●_GH_Copilot-99―-27AE60?style=flat-square" alt="GH Copilot">
-  <img src="https://img.shields.io/badge/●_Windsurf-89↑-3498DB?style=flat-square" alt="Windsurf">
+  <img src="https://img.shields.io/badge/●_Windsurf-89―-3498DB?style=flat-square" alt="Windsurf">
   <img src="https://img.shields.io/badge/●_Codex_CLI-99―-27AE60?style=flat-square" alt="Codex CLI">
   <img src="https://img.shields.io/badge/●_Gemini_CLI-1―-E74C3C?style=flat-square" alt="Gemini CLI">
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-05 하이라이트:** Amazon, Ergo 공개 — 1.1조 파라미터 오픈 웨이트 코딩 모델(입력 $1/출력 $3 per M 토큰), Claude Code·Codex·Kiro 호환. OpenAI, ChatGPT/Codex 사용 한도 통합 시행. Copilot Fusion 30% 프로모 할인 12/1 종료. Codex CLI v0.173.0 공유 MCP 연결. Claude Code v2.1.335 출시. FileMaker Pro, AI 코딩 에이전트용 Agentic Development Kit 공개. @Build 전환 D-2. GPT-5.6 Sol 퇴역 12/23.
+> **2026-12-06 하이라이트:** Grok Build @Build 전환 D-1 — 내일(12/7) Slack·GitHub·Linear·Jira에서 @Cursor→@Build 일괄 전환. Copilot 코드 리뷰에 의존성 취약점·라이선스 준수 스캔 추가(퍼블릭 프리뷰). Claude Managed Agents Bedrock 운영 중(추가 비용 없음). Claude Sonnet 4.6 모델 선택기 제거 12/8. Copilot Fusion 에이전트 지수 1위($5.59/작업). MAI-Code-1.1-Flash 퇴역 12/18. 코드 리뷰 과금 조직 기본값 전환 12/30.
 
 ---
 
@@ -3309,7 +3309,7 @@ AI 도구 시장은 매주 바뀝니다. 정보가 오래됐거나 새 도구가
 ---
 
 
-### 팩트 체크 로그 (2026-12-05)
+### 팩트 체크 로그 (2026-12-06)
 
 모든 가격 정보는 각 서비스의 공식 웹사이트에서 직접 검증했습니다.
 

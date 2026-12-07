@@ -78,7 +78,7 @@
 <a href="https://github.com/tykimos/ai-whatchelin/issues"><img src="https://img.shields.io/github/issues/tykimos/ai-whatchelin?style=for-the-badge&label=Issues" alt="Issues"></a>
 <a href="https://github.com/tykimos/ai-whatchelin/pulls"><img src="https://img.shields.io/github/issues-pr/tykimos/ai-whatchelin?style=for-the-badge&label=PRs" alt="PRs"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License"></a>
-<img src="https://img.shields.io/badge/팩트체크-2026.12.06-brightgreen?style=for-the-badge" alt="Fact Check">
+<img src="https://img.shields.io/badge/팩트체크-2026.12.07-brightgreen?style=for-the-badge" alt="Fact Check">
 <img src="https://img.shields.io/badge/도구_수-46+-orange?style=for-the-badge" alt="Tools">
 
 </td>
@@ -2833,12 +2833,12 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "바이브코더 도구 일자별 인기도 (최근 14일)"
-    x-axis ["11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06"]
+    x-axis ["11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07"]
     y-axis "인기 점수" 1 --> 100
     line "Claude Code" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "GH Copilot" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
-    line "Cursor" [1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 7, 9, 11, 13]
-    line "Windsurf" [88, 88, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89]
+    line "Cursor" [1, 1, 1, 1, 1, 1, 1, 1, 5, 7, 9, 11, 13, 15]
+    line "Windsurf" [88, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89]
     line "Codex CLI" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "Gemini CLI" [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
     line "Antigravity" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
@@ -2847,7 +2847,7 @@ xychart-beta
 
 <p align="center">
   <img src="https://img.shields.io/badge/●_Claude_Code-99―-27AE60?style=flat-square" alt="Claude Code">
-  <img src="https://img.shields.io/badge/●_Cursor-13↑-E74C3C?style=flat-square" alt="Cursor">
+  <img src="https://img.shields.io/badge/●_Cursor-15↑-E74C3C?style=flat-square" alt="Cursor">
   <img src="https://img.shields.io/badge/●_GH_Copilot-99―-27AE60?style=flat-square" alt="GH Copilot">
   <img src="https://img.shields.io/badge/●_Windsurf-89―-3498DB?style=flat-square" alt="Windsurf">
   <img src="https://img.shields.io/badge/●_Codex_CLI-99―-27AE60?style=flat-square" alt="Codex CLI">
@@ -2855,7 +2855,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-06 하이라이트:** Grok Build @Build 전환 D-1 — 내일(12/7) Slack·GitHub·Linear·Jira에서 @Cursor→@Build 일괄 전환. Copilot 12/14 모델 6종 퇴역(Claude Fable 5·Gemini 3.8 Flash·Grok 4.6·Kimi K3) + MCP 커넥터 17종 추가. OpenAI ChatGPT·Codex 사용량 한도 단일 풀 통합. Codex CLI v0.174.0 Agent Command Center 추가. Claude Managed Agents Bedrock 운영 중(추가 비용 없음). Sonnet 4.6 모델 선택기 제거 12/8. Copilot Fusion 에이전트 지수 1위($5.59/작업).
+> **2026-12-07 하이라이트:** Grok Build @Build 전환 D-Day — Slack·GitHub·Linear·Jira에서 @Cursor→@Build 전환 완료. Sonnet 4.6 내일(12/8) Claude 모델 선택기에서 제거, Claude Code 선택기 제거는 12/17. Copilot 12/14 모델 퇴역 임박(Claude Fable 5·Gemini 3.8 Flash·Grok 4.6·Kimi K3 + MAI-Code-1.1-Flash 12/18). OpenAI ChatGPT·Codex 통합 사용량 한도 적용 중. Claude Managed Agents Bedrock 퍼블릭 프리뷰 운영 중.
 
 ---
 

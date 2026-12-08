@@ -2885,7 +2885,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-08 Highlight:** Sonnet 4.6 D-Day — removed from Claude model selector on Free/Pro/Max/Ultra plans today. Claude Code keeps access until Dec 17; API retirement no earlier than Feb 17, 2027. Copilot's 6-model deprecation D-6 (Dec 14). ChatGPT Voice retiring Advanced & Standard modes Dec 11. ChatGPT added Tax Checkup, Sales/Marketing Cloud, movie showtimes, and gift card purchases this week. Grok Build @Build cutover completed; slow climb continues (17, ↑2).
+> **2026-12-08 Highlight:** Sonnet 4.6 D-Day — removed from Claude model selector on Free/Pro/Max/Ultra plans today. Claude Code v2.1.337 ships git plugin installs and background skills; API retirement no earlier than Feb 17, 2027. AWS Kiro Crew multi-agent coding workspace goes team-level at re:Invent. Copilot's 6-model deprecation D-6 (Dec 14). ChatGPT Voice retiring Advanced & Standard modes Dec 11. Grok Build @Build cutover completed; slow climb continues (17, ↑2).
 
 ---
 

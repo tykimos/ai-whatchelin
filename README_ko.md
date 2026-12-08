@@ -2855,7 +2855,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-08 하이라이트:** Sonnet 4.6 D-Day — 오늘부로 Free·Pro·Max·Ultra 플랜 모델 선택기에서 제거. Claude Code는 12/17까지 유지, API 퇴역은 2027년 2/17 이전 없음. Copilot 모델 6종 퇴역 D-6(12/14). ChatGPT Voice 12/11 Advanced·Standard 모드 종료 예정. 이번 주 ChatGPT에 Tax Checkup·Sales/Marketing Cloud·영화 상영시간·기프트카드 구매 기능 추가. Grok Build @Build 전환 완료 후 완만한 상승세 지속(17, ↑2).
+> **2026-12-08 하이라이트:** Sonnet 4.6 D-Day — 오늘부로 Free·Pro·Max·Ultra 플랜 모델 선택기에서 제거. Claude Code v2.1.337 git 플러그인 설치·백그라운드 스킬 도입; API 퇴역은 2027년 2/17 이전 없음. AWS Kiro Crew 멀티에이전트 코딩 워크스페이스 re:Invent에서 팀 버전 공개. Copilot 모델 6종 퇴역 D-6(12/14). ChatGPT Voice 12/11 Advanced·Standard 모드 종료 예정. Grok Build @Build 전환 완료 후 완만한 상승세 지속(17, ↑2).
 
 ---
 

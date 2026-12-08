@@ -11,7 +11,7 @@ Anthropic released Claude Code v2.1.337 on December 4, adding direct git address
 
 ## Claude Sonnet 4.6: Model Selector Exit Day
 
-December 8 is the day Anthropic removes Claude Sonnet 4.6 from the model selector on Free, Pro, Max, and Ultra plans ([Anthropic Support](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list)). Sonnet 5.5 is the recommended replacement. Claude Code retains access until December 17, and the API won't retire the model before February 17, 2027 ([Anthropic Platform](https://platform.claude.com/docs/en/models/sonnet-4-6/overview)).
+December 8 is the day Anthropic removes Claude Sonnet 4.6 from the model selector on Free, Pro, Max, and Ultra plans ([Anthropic Support](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list)). Sonnet 5.5 is the recommended replacement. Claude Code retains access until December 17, and the API won't retire the model before February 17, 2027 ([Anthropic Platform](https://platform.claude.com/docs/en/models/sonnet-4-6/overview)). Active Sonnet 4.6 sessions in Claude Code won't auto-switch — use `/model` to migrate to Sonnet 5.5 before the cutoff ([Anthropic Support](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list)).
 
 ## AWS Kiro Crew: Multi-Agent Coding Workspace Goes Team-Level
 

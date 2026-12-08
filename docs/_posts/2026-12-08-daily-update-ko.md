@@ -11,7 +11,7 @@ Anthropic이 12월 4일 Claude Code v2.1.337을 출시하며 `/plugin install`�
 
 ## Claude Sonnet 4.6: 오늘부로 모델 선택기에서 퇴장
 
-12월 8일, Anthropic이 예고한 대로 Claude Sonnet 4.6이 Free·Pro·Max·Ultra 플랜의 모델 선택기에서 공식 제거됐다([Anthropic 지원](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list)). Sonnet 5.5가 대체 모델로 권고되며, Claude Code에서는 12월 17일까지, API에서는 2027년 2월 17일 이전까지 사용 가능하다([Anthropic 플랫폼](https://platform.claude.com/docs/en/models/sonnet-4-6/overview)).
+12월 8일, Anthropic이 예고한 대로 Claude Sonnet 4.6이 Free·Pro·Max·Ultra 플랜의 모델 선택기에서 공식 제거됐다([Anthropic 지원](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list)). Sonnet 5.5가 대체 모델로 권고되며, Claude Code에서는 12월 17일까지, API에서는 2027년 2월 17일 이전까지 사용 가능하다([Anthropic 플랫폼](https://platform.claude.com/docs/en/models/sonnet-4-6/overview)). Claude Code의 Sonnet 4.6 세션은 자동 전환되지 않으므로 `/model` 명령으로 Sonnet 5.5로 직접 전환해야 한다([Anthropic 지원](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list)).
 
 ## AWS Kiro Crew: 멀티에이전트 코딩 워크스페이스 공개
 

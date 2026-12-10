@@ -19,7 +19,7 @@ excerpt: "내일 ChatGPT Voice 모드 2종이 사라진다. Codex CLI는 v0.175.
 
 ## GitHub Copilot: 코드 리뷰에 보안 스캔 추가, MCP 커넥터 17종 확대
 
-Copilot 코드 리뷰가 12월 3일부터 의존성 취약점·라이선스 준수 스캔을 퍼블릭 프리뷰로 제공하기 시작했다([Help Net Security](https://helpnetsecurity.com/2026/12/03/github-pull-request-security-checks)). PR이 패키지를 추가·업데이트할 때 GitHub Advisory Database를 조회해 위험 패키지를 플래그한다. 12월 9일에는 심각도 필터도 추가됐다([GitHub Changelog](https://github.blog/changelog/label/copilot/)). 같은 주에 Azure DevOps·Trello·Cypress 등 17개 서비스를 연결하는 GitHub 인증 MCP 서버가 퍼블릭 프리뷰로 공개됐다([GitHub Changelog](https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/)). 모델 6종 퇴역까지는 D-4(12월 14일).
+Copilot 코드 리뷰가 12월 3일부터 의존성 취약점·라이선스 준수 스캔을 퍼블릭 프리뷰로 제공하기 시작했다([Help Net Security](https://helpnetsecurity.com/2026/12/03/github-pull-request-security-checks)). PR이 패키지를 추가·업데이트할 때 GitHub Advisory Database를 조회해 위험 패키지를 플래그한다. 12월 9일에는 심각도 필터도 추가됐다([GitHub Changelog](https://github.blog/changelog/label/copilot/)). 같은 주에 Azure DevOps·Trello·Cypress 등 17개 서비스를 연결하는 GitHub 인증 MCP 서버가 퍼블릭 프리뷰로 공개됐다([GitHub Changelog](https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/)). 한편 Copilot CLI 1.0.122는 allow-all 모드에 대한 샌드박스 의무 적용과 MCP 도구 가용성 개선을 적용했다([Releasebot](https://releasebot.io/updates/github)). 모델 6종 퇴역까지는 D-4(12월 14일).
 
 ## Claude Code: Sonnet 4.6 마감 D-7
 

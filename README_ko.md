@@ -2847,7 +2847,7 @@ xychart-beta
 
 <p align="center">
   <img src="https://img.shields.io/badge/●_Claude_Code-99―-27AE60?style=flat-square" alt="Claude Code">
-  <img src="https://img.shields.io/badge/●_Cursor-21↑-E74C3C?style=flat-square" alt="Cursor">
+  <img src="https://img.shields.io/badge/●_Cursor-23↑-E74C3C?style=flat-square" alt="Cursor">
   <img src="https://img.shields.io/badge/●_GH_Copilot-99―-27AE60?style=flat-square" alt="GH Copilot">
   <img src="https://img.shields.io/badge/●_Windsurf-89―-3498DB?style=flat-square" alt="Windsurf">
   <img src="https://img.shields.io/badge/●_Codex_CLI-99―-27AE60?style=flat-square" alt="Codex CLI">
@@ -2855,7 +2855,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-10 하이라이트:** ChatGPT Voice D-1 — 내일 Advanced·Standard 모드 퇴역, GPT-Live 기본 전환. Codex CLI v0.175.0 `codex exec --cloud` 스크립트 클라우드 작업 실행 도입. Copilot 코드 리뷰에 의존성 취약점·라이선스 준수 스캔 추가; MCP 커넥터 17종 퍼블릭 프리뷰. Copilot 모델 6종 퇴역 D-4(12/14). Claude Code Sonnet 4.6 마감 D-7(12/17). Grok Build 꾸준한 상승세 지속(21, ↑2).
+> **2026-12-11 하이라이트:** ChatGPT Voice D-Day — 오늘 Advanced·Standard 모드 퇴역 완료, GPT-Live 기본 전환. 커스텀 GPT도 동시 실행 중단, 플러그인 마이그레이션 필수. Copilot 모델 6종 퇴역 D-3(12/14). Claude Code Sonnet 4.6 마감 D-6(12/17). Cursor SpaceXAI 시대 상승세 지속(23, ↑2). Grok Build 꾸준한 상승(23, ↑2).
 
 ---
 

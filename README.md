@@ -2877,7 +2877,7 @@ xychart-beta
 
 <p align="center">
   <img src="https://img.shields.io/badge/●_Claude_Code-99―-27AE60?style=flat-square" alt="Claude Code">
-  <img src="https://img.shields.io/badge/●_Cursor-21↑-E74C3C?style=flat-square" alt="Cursor">
+  <img src="https://img.shields.io/badge/●_Cursor-23↑-E74C3C?style=flat-square" alt="Cursor">
   <img src="https://img.shields.io/badge/●_GH_Copilot-99―-27AE60?style=flat-square" alt="GH Copilot">
   <img src="https://img.shields.io/badge/●_Windsurf-89―-3498DB?style=flat-square" alt="Windsurf">
   <img src="https://img.shields.io/badge/●_Codex_CLI-99―-27AE60?style=flat-square" alt="Codex CLI">
@@ -2885,7 +2885,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-10 Highlight:** ChatGPT Voice D-1 — Advanced & Standard modes retire tomorrow; GPT-Live becomes default. Codex CLI v0.175.0 ships `codex exec --cloud` for scripted Cloud tasks. Copilot code review gains dependency vulnerability + license compliance scans; 17 new MCP connectors in public preview. Copilot model cleanup D-4 (Dec 14). Claude Code Sonnet 4.6 deadline D-7 (Dec 17). Grok Build steady climb continues (21, ↑2).
+> **2026-12-11 Highlight:** ChatGPT Voice D-Day — Advanced & Standard modes retired today; GPT-Live now default. Custom GPTs also stopped executing; plugin migration required. Copilot 6-model cleanup D-3 (Dec 14). Claude Code Sonnet 4.6 deadline D-6 (Dec 17). Cursor's SpaceXAI-era climb continues (23, ↑2). Grok Build steady rise (23, ↑2).
 
 ---
 

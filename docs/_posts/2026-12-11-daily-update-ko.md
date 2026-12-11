@@ -17,9 +17,11 @@ excerpt: "오늘 ChatGPT의 Advanced·Standard Voice와 커스텀 GPT가 동시�
 
 같은 날 커스텀 GPT도 퇴역한다([OpenAI Help Center](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq)). 오늘부터 커스텀 GPT는 실행이 중단되며, 기존 대화 기록은 열람 가능하지만 새 대화는 불가능하다. OpenAI는 플러그인으로의 마이그레이션을 권장하고 있으며, 커스텀 액션은 자동 이전되지 않으므로 수동 재설정이 필요하다. FedRAMP 및 승인된 Enterprise 워크스페이스는 2027년 2월 11일까지 유예 기간이 적용된다.
 
-## GitHub Copilot: 모델 6종 퇴역 D-3
+## GitHub Copilot: 모델 6종 퇴역 D-3, MAI-Code-1.1-Flash는 D-7
 
 12월 14일(일요일) Copilot에서 6개 모델이 제거된다([GitHub Blog](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december)). Claude Fable 5 → Fable 5.2, Claude Haiku 4.5 → Haiku 5.5, Gemini 3.8 Flash → Gemini 4 Hydrogen, Gemini 4 Argon → Gemini 4 Carbon, Grok 4.6 → Grok 4.7, Kimi K3 → 대체 모델 미정으로 전환된다. 연간 구독 개인 사용자의 경우 Haiku 4.5는 예외적으로 유지된다. Enterprise·Business 고객은 관리자가 대체 모델 정책을 미리 활성화해 두는 것이 권장된다.
+
+여기서 끝이 아니다. 12월 18일에는 MAI-Code-1.1-Flash도 모든 Copilot 경험에서 퇴역한다([GitHub Blog](https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december)). 대체 모델은 MAI Code 2 Flash이며, 프로모션 가격은 2027년 5월 17일까지 유지된다. 12월 셋째 주까지 Copilot에서만 총 7개 모델이 사라지는 셈이다.
 
 ## Claude Code: Sonnet 4.6 마감 D-6
 
@@ -40,4 +42,4 @@ Claude Code의 Sonnet 4.6 모델 선택기 제거가 12월 17일로 6일 앞으�
 | Grok Build | 23 | ↑2 | 리브랜딩 후 10일 연속 상승 |
 | Gemini CLI | 1 | — | Antigravity CLI로 대체 완료 |
 
-오늘 하루에만 ChatGPT에서 Voice 2종과 커스텀 GPT가 동시에 퇴역하며, 3일 뒤 Copilot 모델 대청소, 6일 뒤 Claude Code Sonnet 4.6 마감까지 — 12월 둘째 주는 AI 코딩 도구 역사상 가장 밀도 높은 레거시 정리 주간이 되고 있다.
+오늘 하루에만 ChatGPT에서 Voice 2종과 커스텀 GPT가 동시에 퇴역하며, 3일 뒤 Copilot 모델 6종 대청소(12/14), 6일 뒤 Claude Code Sonnet 4.6 마감(12/17), 7일 뒤 Copilot MAI-Code-1.1-Flash 추가 퇴역(12/18)까지 — 12월 둘째·셋째 주는 AI 코딩 도구 역사상 가장 밀도 높은 레거시 정리 기간이 되고 있다.

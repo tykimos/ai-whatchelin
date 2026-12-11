@@ -17,9 +17,11 @@ Today (December 11), ChatGPT's Advanced and Standard Voice modes officially reti
 
 Custom GPTs also retire on the same day ([OpenAI Help Center](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq)). Starting today, Custom GPTs stop running — existing conversations remain viewable but new ones cannot be started. OpenAI recommends migrating to plugins, though custom actions do not transfer automatically and require manual reconfiguration. FedRAMP and approved Enterprise workspaces get a grace period until February 11, 2027.
 
-## GitHub Copilot: 6-Model Deprecation D-3
+## GitHub Copilot: 6-Model Deprecation D-3, MAI-Code-1.1-Flash D-7
 
 Six models leave Copilot on Sunday, December 14 ([GitHub Blog](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december)). The replacements: Claude Fable 5 → Fable 5.2, Claude Haiku 4.5 → Haiku 5.5, Gemini 3.8 Flash → Gemini 4 Hydrogen, Gemini 4 Argon → Gemini 4 Carbon, Grok 4.6 → Grok 4.7, and Kimi K3 → replacement TBA. Annual individual subscribers keep Haiku 4.5 as an exception. Enterprise and Business admins should pre-enable replacement model policies now.
+
+That's not all. On December 18, MAI-Code-1.1-Flash also retires from all Copilot experiences ([GitHub Blog](https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december)). The replacement is MAI Code 2 Flash, with promotional pricing running until May 17, 2027. By the third week of December, a total of seven models will have been removed from Copilot alone.
 
 ## Claude Code: Sonnet 4.6 Deadline D-6
 
@@ -40,4 +42,4 @@ Claude Code's Sonnet 4.6 model removal is now six days away, set for December 17
 | Grok Build | 23 | ↑2 | 10-day post-rebrand climb |
 | Gemini CLI | 1 | — | Replaced by Antigravity CLI |
 
-In a single day, ChatGPT loses two Voice modes and Custom GPTs simultaneously. Three days later, Copilot's model cleanup arrives; six days after that, Claude Code's Sonnet 4.6 deadline hits. The second week of December 2026 is shaping up to be the densest legacy cleanup period in AI coding tool history.
+In a single day, ChatGPT loses two Voice modes and Custom GPTs simultaneously. Three days later, Copilot's 6-model cleanup arrives (12/14); six days out, Claude Code's Sonnet 4.6 deadline hits (12/17); and on 12/18, Copilot loses MAI-Code-1.1-Flash too. The second and third weeks of December 2026 are shaping up to be the densest legacy cleanup period in AI coding tool history.

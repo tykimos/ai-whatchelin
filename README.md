@@ -2885,7 +2885,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-11 Highlight:** ChatGPT Voice D-Day — Advanced & Standard modes retired today; GPT-Live now default. Custom GPTs also stopped executing; plugin migration required. Copilot 6-model cleanup D-3 (Dec 14). Claude Code Sonnet 4.6 deadline D-6 (Dec 17). Cursor's SpaceXAI-era climb continues (23, ↑2). Grok Build steady rise (23, ↑2).
+> **2026-12-11 Highlight:** ChatGPT Voice D-Day — Advanced & Standard modes retired today; GPT-Live now default. Custom GPTs also stopped executing; plugin migration required. Copilot 6-model cleanup D-3 (Dec 14) + MAI-Code-1.1-Flash D-7 (Dec 18). Claude Code Sonnet 4.6 deadline D-6 (Dec 17). Cursor's SpaceXAI-era climb continues (23, ↑2). Grok Build steady rise (23, ↑2).
 
 ---
 

@@ -2855,7 +2855,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-11 하이라이트:** ChatGPT Voice D-Day — 오늘 Advanced·Standard 모드 퇴역 완료, GPT-Live 기본 전환. 커스텀 GPT도 동시 실행 중단, 플러그인 마이그레이션 필수. Copilot 모델 6종 퇴역 D-3(12/14). Claude Code Sonnet 4.6 마감 D-6(12/17). Cursor SpaceXAI 시대 상승세 지속(23, ↑2). Grok Build 꾸준한 상승(23, ↑2).
+> **2026-12-11 하이라이트:** ChatGPT Voice D-Day — 오늘 Advanced·Standard 모드 퇴역 완료, GPT-Live 기본 전환. 커스텀 GPT도 동시 실행 중단, 플러그인 마이그레이션 필수. Copilot 모델 6종 퇴역 D-3(12/14) + MAI-Code-1.1-Flash D-7(12/18). Claude Code Sonnet 4.6 마감 D-6(12/17). Cursor SpaceXAI 시대 상승세 지속(23, ↑2). Grok Build 꾸준한 상승(23, ↑2).
 
 ---
 

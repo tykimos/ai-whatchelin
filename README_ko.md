@@ -2855,7 +2855,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-12 하이라이트:** 퇴역 여파 — 어제부로 ChatGPT Voice·커스텀 GPT 공식 종료, GPT-Live가 유일한 음성 옵션으로 전환 완료. Copilot 모델 6종 퇴역 D-2(12/14) — 주말 전 관리자 대체 모델 정책 확인 필수. Claude Code Sonnet 4.6 마감 D-5(12/17). MAI-Code-1.1-Flash D-6(12/18). Cursor SpaceXAI 시대 상승세 지속(25, ↑2). Grok Build 꾸준한 상승 유지(25, ↑2).
+> **2026-12-12 하이라이트:** Copilot Fusion이 전 플랜 GA — 자동 모델 라우팅 정식 가동. Azure Resiliency Agent Copilot 프리뷰 출시. Codex CLI v0.176.0 승인(approvals) 기본 활성화. Claude Code Enterprise Admin Console에 Effort Level 잠금 추가. 모델 6종 퇴역 D-2(12/14), Sonnet 4.6 D-5(12/17), MAI-Code-1.1-Flash D-6(12/18). Grok Build 상승세 지속(25, ↑2).
 
 ---
 

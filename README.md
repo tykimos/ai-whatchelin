@@ -2885,7 +2885,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-12 Highlight:** Post-retirement aftermath — ChatGPT Voice & Custom GPTs officially gone since yesterday; GPT-Live is now the only voice option. Copilot 6-model deprecation D-2 (Dec 14) — admins must finalize replacement model policies this weekend. Claude Code Sonnet 4.6 deadline D-5 (Dec 17). MAI-Code-1.1-Flash D-6 (Dec 18). Cursor's SpaceXAI-era climb continues (25, ↑2). Grok Build holds steady (25, ↑2).
+> **2026-12-12 Highlight:** Copilot Fusion GA across all plans — automatic model routing live. Azure Resiliency Agent debuts in Copilot (limited preview). Codex CLI v0.176.0 flips approvals on by default. Claude Code Enterprise Admin Console adds effort-level lock. 6-model deprecation D-2 (12/14), Sonnet 4.6 D-5 (12/17), MAI-Code-1.1-Flash D-6 (12/18). Grok Build climb continues (25, ↑2).
 
 ---
 

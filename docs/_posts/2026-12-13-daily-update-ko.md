@@ -7,11 +7,11 @@ tags: [openai, codex, github-copilot, chatgpt, claude-code, ai-market, cursor]
 excerpt: "OpenAI가 GPT-6.3 Astra를 Codex 기본 모델로 밀어넣었다. 내일은 Copilot에서 6종 모델이 사라지고, AI 앱 빌더 두 곳이 같은 주에 문을 닫았다 — 12월 셋째 주가 올해 최대 전환기다."
 ---
 
-OpenAI가 12월 11일부터 GPT-6.3 Astra를 Codex에 본격 배포하기 시작했다([Releasebot](https://releasebot.io/updates/openai/codex)). 소프트웨어 엔지니어링, 비주얼 디자인, 에이전트 코딩 역량이 대폭 강화된 이 모델은 Codex 카탈로그 기본값으로 설정됐으며, Amazon Bedrock과 Google Vertex AI를 통한 접근도 열렸다. 같은 날 GitHub Copilot도 GPT-6.3 Astra를 에이전트 코딩·장기 작업·터미널 환경용으로 도입했다([GitHub Changelog](https://blog.github.com/changelog/?label=copilot)). 대형 랩들이 최신 모델을 자체 코딩 도구에 동시 투입하는 패턴이 한층 뚜렷해졌다.
+OpenAI가 12월 11일부터 GPT-6.3 Astra를 Codex에 본격 배포하기 시작했다([OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/)). 소프트웨어 엔지니어링, 비주얼 디자인, 에이전트 코딩 역량이 대폭 강화된 이 모델은 Codex 카탈로그 기본값으로 설정됐으며, Amazon Bedrock과 Google Vertex AI를 통한 접근도 열렸다. 벤치마크 성적도 인상적이다 — Terminal-Bench 4.1에서 67.3%를 기록해 Claude Fable 5.2(65.8%)와 Gemini 4 Neon(61.2%)을 모두 앞섰다([SD Times](https://sdtimes.com/ai/openai-unveils-gpt-6-3-astra-a-faster-smarter-ai-partner-for-complex-work/)). 같은 날 GitHub Copilot도 GPT-6.3 Astra를 에이전트 코딩·장기 작업·터미널 환경용으로 도입했다([GitHub Changelog](https://blog.github.com/changelog/?label=copilot)).
 
 ## OpenAI Codex: GPT-6.3 Astra 기본 탑재, 가격 프로모션 연장
 
-GPT-6.3 Astra가 12월 12일부터 ChatGPT Plus, Pro, Business, Enterprise, Edu 계정으로 순차 확대되고 있다([BeInsure](https://beinsure.com/news/openai-updates-codex-with-gpt-6-3-astra/)). Business Standard·Premium 구독자는 12월 31일까지 Fast 모드를 표준 사용 요금으로 쓸 수 있다. 한편 GPT-5.6 Sol과 GPT-5.6 Terra는 12월 23일 Codex와 ChatGPT Work에서 퇴역 예정이다([Releasebot](https://releasebot.io/updates/openai)). Codex CLI는 v0.177.0에서 Cloud 플러그인 검색과 Vim 모드, 자동화 리뷰 디스플레이를 추가했다.
+GPT-6.3 Astra가 12월 12일부터 ChatGPT Plus, Pro, Business, Enterprise, Edu 계정으로 순차 확대되고 있다([BeInsure](https://beinsure.com/news/openai-updates-codex-with-gpt-6-3-astra/)). 가격은 $8/$40/MTok으로 GPT-6.2 Astra 대비 20% 인하됐고, 1.05M 컨텍스트 윈도우를 유지한다([Vercel](https://vercel.com/ai-gateway/models/openai/gpt-6.3-astra.md)). 특히 단일 요청으로 수시간 연속 작업이 가능한 Persistent 모드가 추가됐다([CryptoBriefing](https://cryptobriefing.com/openai-gpt-6-3-astra-chatgpt-codex/)). Business Standard·Premium 구독자는 12월 31일까지 Fast 모드를 표준 사용 요금으로 쓸 수 있다. 한편 GPT-5.6 Sol과 GPT-5.6 Terra는 12월 23일 Codex와 ChatGPT Work에서 퇴역 예정이다([Releasebot](https://releasebot.io/updates/openai)). Codex CLI는 v0.177.0에서 Cloud 플러그인 검색과 Vim 모드, 자동화 리뷰 디스플레이를 추가했다.
 
 ## GitHub Copilot: 내일 모델 6종 퇴역 + 신기능 대거 출시
 

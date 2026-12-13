@@ -3180,7 +3180,7 @@ flowchart TD
 |---|---|---|---|---|---|---|
 | **제공사** | OpenAI | Anthropic | Google | Microsoft | xAI | Perplexity AI |
 | **사이트** | [chatgpt.com](https://chatgpt.com) | [claude.com](https://claude.com) | [gemini.google.com](https://gemini.google.com) | [microsoft.com](https://www.microsoft.com/en-us/microsoft-365-copilot) | [x.ai](https://x.ai) | [perplexity.ai](https://www.perplexity.ai) |
-| **최신 모델** | GPT-6.2 Sol | Claude Fable 5.2 | Gemini 3.1 Pro | GPT-6.2 + Claude | Grok 4.20 | Sonar Pro |
+| **최신 모델** | GPT-6.3 Astra | Claude Fable 5.2 | Gemini 3.1 Pro | GPT-6.3 + Claude | Grok 4.20 | Sonar Pro |
 | **무료** | O | O | O | O | O | O |
 | **시작가** | $8/월 (Go) | $20/월 (Pro) | $19.99/월 | $18/월 | $30/월 | $20/월 |
 | **최고가** | $200/월 (Pro) | $200/월 (Max) | $249.99/월 (Ultra) | $30/월 | $30/월 | $325/seat/월 |
@@ -3506,6 +3506,17 @@ AI 도구 시장은 매주 바뀝니다. 정보가 오래됐거나 새 도구가
 | 2026/12/02 | **Codex CLI v0.173.0** — 커스터마이징 가능한 터미널 상태 라인, 풍부한 마크다운 렌더링, 공유 MCP 연결, 훅·데몬 제어 강화, 클라우드 대화형 세션 플래그 | [releasebot.io](https://releasebot.io/updates/openai/chatgpt) |
 | 2026/12/02 | **Devin Desktop 업데이트** — 인앱 브라우저 추가, 탭·터미널 워크플로 개선, 엔터프라이즈 로그인 정책 지원, 클라우드 MCP 서버 중복 제거 | [windsurf.com](https://windsurf.com/changelog) |
 | 2026/12/02 | **Gemini CLI v0.72.0** — 중첩 .gitignore 규칙 수정, Windows 홈 상대 경로 처리, 세션 재개 개선 | [releasebot.io](https://releasebot.io/updates/google/gemini-cli) |
+| 2026/12/05 | **Antigravity 5M WAU 돌파** — Google, Antigravity 주간 활성 사용자 500만 명 돌파 발표; 전체 사용자 Gemini 쿼터 초기화 | [9to5google.com](https://9to5google.com/2026/12/05/google-antigravity-5-million-users/) |
+| 2026/12/08 | **Sonnet 4.6 채팅 선택기에서 제거** — Anthropic, Claude 채팅 모델 선택기에서 Sonnet 4.6 제거; Claude Code에서는 12월 17일 제거 예정 | [support.claude.com](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list) |
+| 2026/12/09 | **Copilot 코드 리뷰 심각도 필터** — Copilot 코드 리뷰 결과에 심각도 필터링 추가 | [github.blog](https://blog.github.com/changelog/?label=copilot) |
+| 2026/12/09 | **Copilot Evals 공개 프리뷰** — Copilot 모델 성능 프로그래매틱 평가 프레임워크 공개 | [github.blog](https://blog.github.com/changelog/?label=copilot) |
+| 2026/12/10 | **Copilot 이미지 생성 GA** — Copilot 전체 환경에서 이미지 생성 기능 정식 출시 | [github.blog](https://blog.github.com/changelog/?label=copilot) |
+| 2026/12/11 | **GPT-6.3 Astra 출시** — OpenAI 새 플래그십; $8/$40/MTok, 1.05M 컨텍스트; Terminal-Bench 4.1 67.3%(Fable 5.2 65.8%, Gemini 4 Neon 61.2% 대비); 네이티브 오디오/비디오 이해; 수시간 연속 작업 가능한 Persistent 모드; Plus/Pro/Business/Enterprise/Edu 순차 배포 | [openai.com](https://openai.com/index/introducing-gpt-6-3-astra/) |
+| 2026/12/11 | **Copilot GPT-6.3 Astra 도입** — 에이전트 코딩·장기 작업·터미널 환경용으로 GPT-6.3 Astra 추가 | [github.blog](https://blog.github.com/changelog/?label=copilot) |
+| 2026/12/11 | **Copilot 프로그래매틱 도구 호출 공개 프리뷰** — 에이전트가 외부 도구를 프로그래밍 방식으로 호출 가능 | [github.blog](https://blog.github.com/changelog/?label=copilot) |
+| 2026/12/11 | **Codex CLI v0.177.0** — Cloud 플러그인 검색, Vim 모드 제어, 자동화 리뷰 디스플레이 | [releasebot.io](https://releasebot.io/updates/openai/codex) |
+| 2026/12/12 | **Anything AI 앱 빌더 폐업** — 1억 달러 가치 평가 받던 스타트업, AI 앱 빌딩 사업 종료; Rocket.new 이후 2주 만에 두 번째 폐업; 대형 랩 직접 판매로 독립 플레이어 시장 위축 | [fortune.com](https://fortune.com/2026/12/12/anything-rocket-ai-app-builders-shut-down/) |
+| 2026/12/14 | **Copilot 모델 6종 퇴역** — Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6, Kimi K3 전면 제거; Kimi K3는 대체 모델 미지정 | [github.blog](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december) |
 | 2026/12/01 | **Copilot Fusion 30% 프로모 할인 종료** — 모든 유료 Copilot 플랜 표준 토큰당 AI 크레딧 단가 적용; Gemini 4 Argon·Carbon 프로모도 종료 | [theoptimist.news](https://theoptimist.news/github-microsoft-copilot-december-1-billing-changes/) |
 | 2026/11/30 | **Anthropic 차기 프론티어 모델 훈련 2027년 1월 연기** — Dario Amodei 에세이, 차세대 사전훈련 연기; 기존 Claude 모델과 무관; 모델명·출시일 미공개 | [applescoop.org](https://applescoop.org/story/anthropic-delays-next-claude-model-opus-5-6-pace-frontier-what-we-know) |
 | 2026/11/23 | **나델라 "VS Code가 Claude Code 때문에 밀렸다"** — Pragmatic Engineer 인터뷰(11/16 공개) 대규모 보도; "우리를 덮친 것(the thing that hit us)"; SO 2026 설문: VS Code 70.9%(전년 75.9%↓), Claude Code AI 에이전트 65.5% 점유율; IDE 역할이 문서화 허브로 전환 가능 | [windowslatest.com](https://www.windowslatest.com/2026/11/23/the-thing-that-hit-us-satya-nadella-admits-vs-code-faded-in-six-months-after-a-decade-on-top-because-of-claude-code-and-some-developers-say-theyve-stopped-opening-it/) |

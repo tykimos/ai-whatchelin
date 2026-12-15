@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>AI WhatChelin — AI Coding & Productivity Tools, What Should You Really Use?</strong><br>
-  <sub>Last updated: 2026-12-14</sub>
+  <sub>Last updated: 2026-12-15</sub>
 </p>
 
 <p align="center">
@@ -2885,7 +2885,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-15 Highlight:** First weekday post-Copilot 6-model purge — legacy models fully removed. Sonnet 4.6 D-2 (12/17), MAI-Code-1.1-Flash D-3 (12/18), GPT-5.6 Sol/Terra D-8 (12/23). GPT-6.3 Astra continuing rollout at $8/$40/MTok. Programmatic tool calling preview gaining traction. Cursor slow climb continues (31, ↑2).
+> **2026-12-15 Highlight:** ⚠️ AI Hulud supply-chain attack planted credential stealers in 400+ GitHub repos via AI coding agent config files — audit `.claude/`, `.gemini/`, `.cursor/` dirs immediately. Copilot 6-model purge complete. Sonnet 4.6 D-2 (12/17), MAI-Code-1.1-Flash D-3 (12/18), GPT-5.6 Sol/Terra D-8 (12/23). OpenAI shared ChatGPT+Codex usage limits spark backlash. Grok Build (Cursor) launches multiplayer cloud agents.
 
 ---
 

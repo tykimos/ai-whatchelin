@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>AI WhatChelin — AI 코딩 & 생산성 도구, 진짜 뭐 써야 돼?</strong><br>
-  <sub>마지막 업데이트: 2026-12-14</sub>
+  <sub>마지막 업데이트: 2026-12-15</sub>
 </p>
 
 <p align="center">
@@ -2855,7 +2855,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-15 하이라이트:** Copilot 6종 퇴역 후 첫 평일 — 레거시 모델 완전 제거. Sonnet 4.6 D-2(12/17), MAI-Code-1.1-Flash D-3(12/18), GPT-5.6 Sol·Terra D-8(12/23). GPT-6.3 Astra $8/$40/MTok 순차 배포 계속. 프로그래매틱 도구 호출 프리뷰 확산 중. Cursor 느린 상승세 지속(31, ↑2).
+> **2026-12-15 하이라이트:** ⚠️ AI Hulud 공급망 공격 — AI 코딩 에이전트 설정 파일을 악용해 400+ GitHub 저장소에 크리덴셜 스틸러 주입. `.claude/`, `.gemini/`, `.cursor/` 디렉터리 즉시 감사 필요. Copilot 6종 퇴역 완료. Sonnet 4.6 D-2(12/17), MAI-Code D-3(12/18), GPT-5.6 D-8(12/23). OpenAI ChatGPT+Codex 공유 한도 논란. Grok Build(Cursor) 멀티플레이어 에이전트 출시.
 
 ---
 

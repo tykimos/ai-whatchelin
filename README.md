@@ -2885,7 +2885,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-16 Highlight:** 🆕 Copilot Decision Models enter public preview (gpt-6-luna-decisions, microsoft-decision-1-1). ⏰ Sonnet 4.6 D-1 — last day in Claude Code before removal tomorrow (12/17). Codex CLI v0.177.3 defaults to GPT-6.3 Astra + Bedrock/Vertex. MAI-Code-1.1-Flash D-2 (12/18), GPT-5.6 D-7 (12/23). AI Hulud: Mandiant confirms 100 internal repos compromised via hijacked coding session. Opus 5.6/Sonnet 5.6 unconfirmed (Kalshi 54%).
+> **2026-12-16 Highlight:** 🆕 Copilot ships programmatic tool calling (12/10) + Decision Models (12/12) in one week — two paradigm shifts for programmatic AI. ⏰ Sonnet 4.6 D-1 — last day in Claude Code before removal tomorrow (12/17). Codex CLI v0.177.3 defaults to GPT-6.3 Astra + Bedrock/Vertex. MAI-Code-1.1-Flash D-2 (12/18), GPT-5.6 D-7 (12/23). AI Hulud: Mandiant confirms 100 internal repos compromised via hijacked coding session. Opus 5.6/Sonnet 5.6 unconfirmed (Kalshi 54%).
 
 ---
 

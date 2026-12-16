@@ -2855,7 +2855,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-16 하이라이트:** 🆕 Copilot 결정 모델 공개 프리뷰(gpt-6-luna-decisions, microsoft-decision-1-1). ⏰ Sonnet 4.6 D-1 — Claude Code에서 내일(12/17) 제거. Codex CLI v0.177.3 GPT-6.3 Astra 기본 전환 + Bedrock/Vertex. MAI-Code-1.1-Flash D-2(12/18), GPT-5.6 D-7(12/23). AI Hulud: Mandiant, 내부 저장소 100개 감염 확인. Opus 5.6/Sonnet 5.6 미확인(Kalshi 54%).
+> **2026-12-16 하이라이트:** 🆕 Copilot, 프로그래매틱 도구 호출(12/10) + 결정 모델(12/12) 한 주에 연달아 공개 — 프로그래매틱 AI의 두 가지 패러다임 전환. ⏰ Sonnet 4.6 D-1 — Claude Code에서 내일(12/17) 제거. Codex CLI v0.177.3 GPT-6.3 Astra 기본 전환 + Bedrock/Vertex. MAI-Code-1.1-Flash D-2(12/18), GPT-5.6 D-7(12/23). AI Hulud: Mandiant, 내부 저장소 100개 감염 확인. Opus 5.6/Sonnet 5.6 미확인(Kalshi 54%).
 
 ---
 

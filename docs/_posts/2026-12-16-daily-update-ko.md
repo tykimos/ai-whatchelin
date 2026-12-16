@@ -1,17 +1,17 @@
 ---
-title: "Copilot 결정 모델 공개 프리뷰 돌입 — Sonnet 4.6 D-1, 연말 퇴역 러시 본격화"
+title: "Copilot, 한 주에 프로그래매틱 도구 호출·결정 모델 연달아 공개 — Sonnet 4.6 D-1, 연말 퇴역 러시"
 date: 2026-12-16
 lang: ko
 categories: [news]
-tags: [github-copilot, anthropic, claude-code, openai, codex-cli, ai-hulud, decision-models]
-excerpt: "GitHub Copilot이 결정 모델(Decision Models)을 공개 프리뷰로 출시하며 프로그래매틱 AI 판단의 새 장을 열었다. Sonnet 4.6은 Claude Code 퇴장까지 하루, Codex CLI는 GPT-6.3 Astra를 기본 모델로 전환했고, AI Hulud은 Mandiant 보고서에서 내부 저장소 100개 감염 사례까지 확인됐다."
+tags: [github-copilot, anthropic, claude-code, openai, codex-cli, ai-hulud, decision-models, programmatic-tool-calling]
+excerpt: "GitHub Copilot이 결정 모델과 프로그래매틱 도구 호출을 연달아 공개 프리뷰로 출시하며 AI 코딩 도구의 패러다임을 넓히고 있다. Sonnet 4.6은 Claude Code 퇴장까지 하루, Codex CLI는 GPT-6.3 Astra를 기본 모델로 전환했고, AI Hulud은 Mandiant 보고서에서 내부 저장소 100개 감염 사례까지 확인됐다."
 ---
 
-GitHub Copilot이 12월 12일 결정 모델(Decision Models)을 공개 프리뷰로 출시했다([Let's Data Science](https://letsdatascience.com/news/github-copilot-adds-decision-models-in-public-preview-0ecde84f)). 예/아니오, 객관식, 점수 판정을 한 번에 처리하고 확률값을 반환하는 이 모델은 AI 코딩 도구의 프로그래매틱 활용 범위를 한 단계 넓힌다. 한편 Sonnet 4.6 퇴장까지 하루, Codex CLI는 GPT-6.3 Astra 기본 전환을 완료했다.
+GitHub Copilot이 12월 한 주 사이에 두 가지 대형 프리뷰를 연달아 공개했다. 12월 10일 프로그래매틱 도구 호출(Programmatic Tool Calling)이 모든 유료 플랜에 공개 프리뷰로 출시됐고([GitHub Docs](https://docs.github.com/en/copilot/concepts/prompting-and-context/programmatic-tool-calling)), 12월 12일에는 결정 모델(Decision Models)이 뒤따랐다([Let's Data Science](https://letsdatascience.com/news/github-copilot-adds-decision-models-in-public-preview-0ecde84f)). AI 코딩 도구가 단순 코드 생성을 넘어 도구 호출 체이닝과 프로그래매틱 판단 영역까지 한꺼번에 확장되고 있다. 한편 Sonnet 4.6 퇴장까지 하루, Codex CLI는 GPT-6.3 Astra 기본 전환을 완료했다.
 
-## GitHub Copilot: 결정 모델 공개 프리뷰 — 프로그래매틱 AI 판단의 시작
+## GitHub Copilot: 프로그래매틱 도구 호출 + 결정 모델 — 한 주에 두 번의 패러다임 확장
 
-GitHub이 `gpt-6-luna-decisions`와 `microsoft-decision-1-1` 두 개 결정 모델을 모든 Copilot 유료 플랜에 공개했다([FourWeekMBA](https://fourweekmba.com/ai-github-copilot-adds-decision-models-32-questions-per-call/)). SDK 경로는 요청당 최대 32개 질문을 받으며, CLI 경로에는 이 제한이 없다([Neoteo](https://neoteo.com/en/github-announces-copilot-decision-models-in-public-preview)). 대화형 모델 피커에는 나타나지 않고 프로그래매틱 용도로만 사용할 수 있다. 가격은 아직 공개되지 않았다. MAI-Code-1.1-Flash D-2(12/18) 퇴역도 이틀 앞으로 다가왔다([GitHub Blog](https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december)).
+12월 10일 출시된 프로그래매틱 도구 호출은 Copilot이 짧은 JavaScript 프로그램을 작성해 여러 도구 호출을 체이닝·루프·필터링하는 기능이다([GitHub Docs](https://docs.github.com/en/copilot/concepts/prompting-and-context/programmatic-tool-calling)). Copilot 앱, CLI, VS Code, SDK 기반 앱에서 사용 가능하며, 기본 비활성 상태로 모든 유료 플랜에 적용된다([GCN](https://gcn.com/github-copilot-lets-write-code-instead/23930/)). 이틀 뒤 12월 12일에는 `gpt-6-luna-decisions`와 `microsoft-decision-1-1` 결정 모델이 공개됐다([FourWeekMBA](https://fourweekmba.com/ai-github-copilot-adds-decision-models-32-questions-per-call/)). SDK 경로는 요청당 최대 32개 질문, CLI 경로에는 제한이 없다([Neoteo](https://neoteo.com/en/github-announces-copilot-decision-models-in-public-preview)). 두 기능 모두 대화형 모델 피커에는 나타나지 않는 프로그래매틱 전용이다. MAI-Code-1.1-Flash D-2(12/18) 퇴역도 이틀 앞으로 다가왔다([GitHub Blog](https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december)).
 
 ## Anthropic: Sonnet 4.6 D-1 — Claude Code에서 마지막 하루
 
@@ -32,7 +32,7 @@ AI Hulud 공급망 공격의 피해 규모가 확대되고 있다. Mandiant는 �
 | ChatGPT | 99 | — | GPT-6.3 Astra 안정, 공유 한도 미해결 |
 | Claude Code | 99 | — | Sonnet 4.6 D-1, v2.1.341 샌드박스 강화 |
 | Codex CLI | 99 | — | GPT-6.3 Astra 기본 전환 완료, Bedrock/Vertex |
-| GH Copilot | 99 | — | 결정 모델 프리뷰, MAI-Code D-2 |
+| GH Copilot | 99 | — | 도구 호출 + 결정 모델 프리뷰, MAI-Code D-2 |
 | Antigravity | 99 | — | Gemini 4 Neon 안정 |
 | Claude AI | 99 | — | Opus 5.6 미확인, Kalshi 54% |
 | Windsurf | 89 | — | Devin Desktop 안정 운영 |
@@ -40,4 +40,4 @@ AI Hulud 공급망 공격의 피해 규모가 확대되고 있다. Mandiant는 �
 | Cursor | 33 | ↑2 | Grok Build 멀티플레이어 안착 중 |
 | Gemini CLI | 1 | — | Antigravity CLI로 대체 완료 |
 
-Copilot 결정 모델의 등장으로 AI 코딩 도구가 단순 코드 생성을 넘어 프로그래매틱 판단 영역으로 확장되기 시작했다. 모델 퇴역 러시(Sonnet 4.6 내일, MAI-Code 모레, GPT-5.6 다음 주)와 AI Hulud 보안 위기가 겹치며, 개발자들은 마이그레이션·보안 감사·새 기능 적응을 동시에 처리해야 하는 연말을 보내고 있다.
+Copilot이 한 주 사이에 프로그래매틱 도구 호출과 결정 모델을 연달아 공개하며 AI 코딩 도구가 단순 코드 생성을 넘어 도구 체이닝과 프로그래매틱 판단 영역으로 동시에 확장되고 있다. 모델 퇴역 러시(Sonnet 4.6 내일, MAI-Code 모레, GPT-5.6 다음 주)와 AI Hulud 보안 위기가 겹치며, 개발자들은 마이그레이션·보안 감사·새 기능 적응을 동시에 처리해야 하는 연말을 보내고 있다.

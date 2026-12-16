@@ -1,17 +1,17 @@
 ---
-title: "Copilot Decision Models Enter Public Preview — Sonnet 4.6 D-1, Year-End Retirements Peak"
+title: "Copilot Ships Programmatic Tool Calling and Decision Models in One Week — Sonnet 4.6 D-1, Year-End Retirements Peak"
 date: 2026-12-16
 lang: en
 categories: [news]
-tags: [github-copilot, anthropic, claude-code, openai, codex-cli, ai-hulud, decision-models]
-excerpt: "GitHub Copilot launched Decision Models in public preview, opening a new chapter for programmatic AI judgment. Sonnet 4.6 has one day left in Claude Code, Codex CLI has fully switched to GPT-6.3 Astra as default, and Mandiant confirmed AI Hulud spread to 100 internal repositories via a hijacked coding assistant session."
+tags: [github-copilot, anthropic, claude-code, openai, codex-cli, ai-hulud, decision-models, programmatic-tool-calling]
+excerpt: "GitHub Copilot shipped programmatic tool calling and Decision Models in the same week, expanding AI coding tools into tool chaining and programmatic judgment simultaneously. Sonnet 4.6 has one day left in Claude Code, Codex CLI has fully switched to GPT-6.3 Astra as default, and Mandiant confirmed AI Hulud spread to 100 internal repositories via a hijacked coding assistant session."
 ---
 
-GitHub Copilot launched Decision Models in public preview on December 12, enabling yes/no, multiple-choice, and scoring judgments that return probability values in a single pass ([Let's Data Science](https://letsdatascience.com/news/github-copilot-adds-decision-models-in-public-preview-0ecde84f)). This expands AI coding tools beyond code generation into programmatic decision-making. Meanwhile, Sonnet 4.6 has one day left in Claude Code, and Codex CLI completed its switch to GPT-6.3 Astra as the default model.
+GitHub Copilot shipped two major public previews in a single week. On December 10, programmatic tool calling went live across all paid plans, letting the model write short JavaScript programs that chain dependent tool calls, loop over items, and filter large outputs ([GitHub Docs](https://docs.github.com/en/copilot/concepts/prompting-and-context/programmatic-tool-calling)). Two days later, Decision Models followed, enabling yes/no, multiple-choice, and scoring judgments that return probability values in a single pass ([Let's Data Science](https://letsdatascience.com/news/github-copilot-adds-decision-models-in-public-preview-0ecde84f)). AI coding tools are expanding beyond code generation into tool chaining and programmatic judgment simultaneously. Meanwhile, Sonnet 4.6 has one day left in Claude Code, and Codex CLI completed its switch to GPT-6.3 Astra as the default model.
 
-## GitHub Copilot: Decision Models Public Preview — Programmatic AI Judgment Arrives
+## GitHub Copilot: Programmatic Tool Calling + Decision Models — Two Paradigm Shifts in One Week
 
-GitHub released two decision models — `gpt-6-luna-decisions` and `microsoft-decision-1-1` — across all paid Copilot plans ([FourWeekMBA](https://fourweekmba.com/ai-github-copilot-adds-decision-models-32-questions-per-call/)). The SDK route accepts up to 32 questions per request, while the CLI route has no such cap ([Neoteo](https://neoteo.com/en/github-announces-copilot-decision-models-in-public-preview)). These models are programmatic-only and do not appear in interactive model pickers. Pricing has not been disclosed yet. The MAI-Code-1.1-Flash retirement on December 18 (D-2) is also two days away ([GitHub Blog](https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december)).
+Programmatic tool calling, released December 10, lets Copilot write and execute short JavaScript programs that chain multiple tool calls, loop over items, and filter large outputs in a single pass ([GitHub Docs](https://docs.github.com/en/copilot/concepts/prompting-and-context/programmatic-tool-calling)). It is available in the Copilot app, CLI, VS Code, and SDK-built apps, off by default on all paid plans ([GCN](https://gcn.com/github-copilot-lets-write-code-instead/23930/)). Two days later on December 12, GitHub released `gpt-6-luna-decisions` and `microsoft-decision-1-1` decision models across all paid Copilot plans ([FourWeekMBA](https://fourweekmba.com/ai-github-copilot-adds-decision-models-32-questions-per-call/)). The SDK route accepts up to 32 questions per request, while the CLI route has no such cap ([Neoteo](https://neoteo.com/en/github-announces-copilot-decision-models-in-public-preview)). Both features are programmatic-only and do not appear in interactive model pickers. The MAI-Code-1.1-Flash retirement on December 18 (D-2) is also two days away ([GitHub Blog](https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december)).
 
 ## Anthropic: Sonnet 4.6 D-1 — Last Day in Claude Code
 
@@ -32,7 +32,7 @@ The AI Hulud supply-chain attack scope continues to grow. Mandiant reported that
 | ChatGPT | 99 | — | GPT-6.3 Astra stable, shared limits unresolved |
 | Claude Code | 99 | — | Sonnet 4.6 D-1, v2.1.341 sandbox hardening |
 | Codex CLI | 99 | — | GPT-6.3 Astra default, Bedrock/Vertex available |
-| GH Copilot | 99 | — | Decision models preview, MAI-Code D-2 |
+| GH Copilot | 99 | — | Tool calling + decision models preview, MAI-Code D-2 |
 | Antigravity | 99 | — | Gemini 4 Neon stable |
 | Claude AI | 99 | — | Opus 5.6 unconfirmed, Kalshi 54% |
 | Windsurf | 89 | — | Devin Desktop stable ops |
@@ -40,4 +40,4 @@ The AI Hulud supply-chain attack scope continues to grow. Mandiant reported that
 | Cursor | 33 | ↑2 | Grok Build multiplayer settling in |
 | Gemini CLI | 1 | — | Fully replaced by Antigravity CLI |
 
-The arrival of Copilot Decision Models signals AI coding tools expanding beyond code generation into programmatic judgment. Combined with the model retirement rush (Sonnet 4.6 tomorrow, MAI-Code the day after, GPT-5.6 next week) and the ongoing AI Hulud security crisis, developers face a year-end that demands simultaneous migration, security auditing, and adaptation to entirely new tool capabilities.
+Copilot shipping programmatic tool calling and Decision Models in the same week signals AI coding tools expanding beyond code generation into both tool chaining and programmatic judgment simultaneously. Combined with the model retirement rush (Sonnet 4.6 tomorrow, MAI-Code the day after, GPT-5.6 next week) and the ongoing AI Hulud security crisis, developers face a year-end that demands simultaneous migration, security auditing, and adaptation to entirely new tool capabilities.

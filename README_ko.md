@@ -1723,6 +1723,16 @@ timeline
          : OpenAI ChatGPT-Codex 토큰 풀 통합 시행 — Plus/Pro/Business 공유 한도, 풀 크기 미공개 (12/2)
          : GH Copilot 12/14 퇴역 — 6개 모델: Claude Fable 5, Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6, Kimi K3 (12/2)
          : Claude Managed Agents 베타 — Claude Platform on AWS, 관리형 샌드박스 에이전트 (12/2)
+         : Claude Duet 정식 출시 — 리서치 프리뷰 졸업, 150개국, 대기 명단 없음, Opus 5.5 (12/10)
+         : Copilot 프로그래매틱 도구 호출 공개 프리뷰 — JavaScript로 도구 호출 체이닝 (12/10)
+         : GPT-6.3 Astra 출시 — OpenAI 플래그십, $8/$40/MTok, 1.05M 컨텍스트, Terminal-Bench 67.3% (12/11)
+         : Copilot 결정 모델 프리뷰 — gpt-6-luna-decisions + microsoft-decision-1-1 (12/12)
+         : Copilot 모델 6종 퇴역 — Fable 5, Haiku 4.5, Gemini 3.8 Flash, Argon, Grok 4.6, Kimi K3 제거 (12/14)
+         : Claude Design 메인 채팅 통합 — 독립 화면에서 메인 인터페이스로 이동 (12/14)
+         : ChatGPT Chat/Work 탭 통합 — Instant에서 고성능 추론 자동 전환 (12/14)
+         : ChatGPT + Codex 사용량 통합 — Plus/Pro/Business 공유 한도 롤아웃 (12/16)
+         : Sonnet 4.6 D-1 — Claude Code 마지막 날, 12/17 제거 (12/16)
+         : Codex CLI v0.178.0 — GPT-6.3 Astra 적격 계정 기본 모델 (12/16)
 ```
 
 ### 바이브코더들이 실제로 쓰는 조합
@@ -2855,7 +2865,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-16 하이라이트:** 🆕 Copilot, 프로그래매틱 도구 호출(12/10) + 결정 모델(12/12) 한 주에 연달아 공개 — 프로그래매틱 AI의 두 가지 패러다임 전환. ⏰ Sonnet 4.6 D-1 — Claude Code에서 내일(12/17) 제거. Codex CLI v0.177.3 GPT-6.3 Astra 기본 전환 + Bedrock/Vertex. MAI-Code-1.1-Flash D-2(12/18), GPT-5.6 D-7(12/23). AI Hulud: Mandiant, 내부 저장소 100개 감염 확인. Opus 5.6/Sonnet 5.6 미확인(Kalshi 54%).
+> **2026-12-16 하이라이트:** 🆕 OpenAI ChatGPT + Codex 사용량 통합 — 수퍼앱 비전 공식화, 한도 공유 논란 미해결. Claude Duet 정식 출시(12/10) — 150개국, 대기 명단 없음. Claude Design → 메인 채팅(12/14). ⏰ Sonnet 4.6 D-1 — Claude Code 내일(12/17) 제거. Copilot 프로그래매틱 도구 호출(12/10) + 결정 모델(12/12). Codex CLI v0.178.0 GPT-6.3 Astra 기본. MAI-Code D-2(12/18), GPT-5.6 D-7(12/23). AI Hulud: 내부 저장소 100개 감염.
 
 ---
 
@@ -3517,6 +3527,11 @@ AI 도구 시장은 매주 바뀝니다. 정보가 오래됐거나 새 도구가
 | 2026/12/11 | **Codex CLI v0.177.0** — Cloud 플러그인 검색, Vim 모드 제어, 자동화 리뷰 디스플레이 | [releasebot.io](https://releasebot.io/updates/openai/codex) |
 | 2026/12/12 | **Anything AI 앱 빌더 폐업** — 1억 달러 가치 평가 받던 스타트업, AI 앱 빌딩 사업 종료; Rocket.new 이후 2주 만에 두 번째 폐업; 대형 랩 직접 판매로 독립 플레이어 시장 위축 | [fortune.com](https://fortune.com/2026/12/12/anything-rocket-ai-app-builders-shut-down/) |
 | 2026/12/14 | **Copilot 모델 6종 퇴역** — Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6, Kimi K3 전면 제거; Kimi K3는 대체 모델 미지정 | [github.blog](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december) |
+| 2026/12/14 | **Claude Design 메인 채팅 통합** — Claude Design이 독립 화면에서 메인 Claude 채팅 인터페이스로 이동; 전 유료 플랜 사용 가능 | [claude.com](https://claude.com/changelog/claude-design-in-main-chat) |
+| 2026/12/14 | **ChatGPT Chat/Work 탭 통합** — 별도 Chat·Work 탭 제거; 복잡한 작업 시 ChatGPT가 Instant에서 고성능 추론으로 자동 전환 | [help.openai.com](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026/12/16 | **ChatGPT + Codex 사용량 통합** — ChatGPT와 Codex가 하나의 사용량 한도 공유; Plus/Pro/Business 모바일·웹·데스크톱 롤아웃 중; Codex는 데스크톱 앱 내 별도 경험 유지 | [help.openai.com](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026/12/16 | **Codex CLI v0.178.0** — GPT-6.3 Astra 기본 모델 적용(적격 계정); /plugins Cloud 검색; 설치된 ChatGPT 플러그인 자동완성 | [releasebot.io](https://releasebot.io/updates/openai/codex) |
+| 2026/12/10 | **Claude Duet 정식 출시** — 리서치 프리뷰 종료; Pro/Max/Ultra/Team 150개국 이상 사용 가능; 대기 명단 없음; Opus 5.5 기반 실행; Enterprise 프라이빗 베타(영업팀 통해); Team 플랜 12/17 기본 활성화 | [claude.com](https://claude.com/changelog/claude-duet-out-of-research-preview) |
 | 2026/12/01 | **Copilot Fusion 30% 프로모 할인 종료** — 모든 유료 Copilot 플랜 표준 토큰당 AI 크레딧 단가 적용; Gemini 4 Argon·Carbon 프로모도 종료 | [theoptimist.news](https://theoptimist.news/github-microsoft-copilot-december-1-billing-changes/) |
 | 2026/11/30 | **Anthropic 차기 프론티어 모델 훈련 2027년 1월 연기** — Dario Amodei 에세이, 차세대 사전훈련 연기; 기존 Claude 모델과 무관; 모델명·출시일 미공개 | [applescoop.org](https://applescoop.org/story/anthropic-delays-next-claude-model-opus-5-6-pace-frontier-what-we-know) |
 | 2026/11/23 | **나델라 "VS Code가 Claude Code 때문에 밀렸다"** — Pragmatic Engineer 인터뷰(11/16 공개) 대규모 보도; "우리를 덮친 것(the thing that hit us)"; SO 2026 설문: VS Code 70.9%(전년 75.9%↓), Claude Code AI 에이전트 65.5% 점유율; IDE 역할이 문서화 허브로 전환 가능 | [windowslatest.com](https://www.windowslatest.com/2026/11/23/the-thing-that-hit-us-satya-nadella-admits-vs-code-faded-in-six-months-after-a-decade-on-top-because-of-claude-code-and-some-developers-say-theyve-stopped-opening-it/) |

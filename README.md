@@ -1723,6 +1723,16 @@ timeline
          : OpenAI ChatGPT-Codex token pool merge takes effect — shared allowance for Plus/Pro/Business, pool size undisclosed (Dec 2)
          : GH Copilot Dec 14 deprecation — 6 models: Claude Fable 5, Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6, Kimi K3 (Dec 2)
          : Claude Managed Agents beta — Claude Platform on AWS, server-hosted agents in managed sandbox (Dec 2)
+         : Claude Duet GA — research preview graduates, 150+ countries, no waitlist, Opus 5.5 (Dec 10)
+         : Copilot programmatic tool calling public preview — agents chain tool calls via JavaScript (Dec 10)
+         : GPT-6.3 Astra launched — OpenAI flagship, $8/$40/MTok, 1.05M context, Terminal-Bench 67.3% (Dec 11)
+         : Copilot Decision Models preview — gpt-6-luna-decisions + microsoft-decision-1-1 (Dec 12)
+         : Copilot 6-model retirement — Fable 5, Haiku 4.5, Gemini 3.8 Flash, Argon, Grok 4.6, Kimi K3 removed (Dec 14)
+         : Claude Design enters main chat — standalone surface merged into main Claude interface (Dec 14)
+         : ChatGPT Chat/Work tabs merged — auto-switches Instant to higher reasoning (Dec 14)
+         : ChatGPT + Codex unified usage pool — shared allowance rolling out Plus/Pro/Business (Dec 16)
+         : Sonnet 4.6 D-1 — last day in Claude Code, removed Dec 17 (Dec 16)
+         : Codex CLI v0.178.0 — GPT-6.3 Astra default for eligible accounts (Dec 16)
 ```
 
 ### Tool Combinations Vibe Coders Actually Use
@@ -2885,7 +2895,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-16 Highlight:** 🆕 Copilot ships programmatic tool calling (12/10) + Decision Models (12/12) in one week — two paradigm shifts for programmatic AI. ⏰ Sonnet 4.6 D-1 — last day in Claude Code before removal tomorrow (12/17). Codex CLI v0.177.3 defaults to GPT-6.3 Astra + Bedrock/Vertex. MAI-Code-1.1-Flash D-2 (12/18), GPT-5.6 D-7 (12/23). AI Hulud: Mandiant confirms 100 internal repos compromised via hijacked coding session. Opus 5.6/Sonnet 5.6 unconfirmed (Kalshi 54%).
+> **2026-12-16 Highlight:** 🆕 OpenAI unifies ChatGPT + Codex usage pools — super-app vision formalized, shared-limits controversy unresolved. Claude Duet GA (12/10) — 150+ countries, no waitlist. Claude Design → main chat (12/14). ⏰ Sonnet 4.6 D-1 — last day in Claude Code before removal tomorrow (12/17). Copilot ships programmatic tool calling (12/10) + Decision Models (12/12). Codex CLI v0.178.0 GPT-6.3 Astra default. MAI-Code D-2 (12/18), GPT-5.6 D-7 (12/23). AI Hulud: 100 internal repos compromised.
 
 ---
 
@@ -3560,6 +3570,11 @@ All pricing information has been directly verified from each service's official 
 | 2026/12/11 | **Codex CLI v0.177.0** — Cloud plugin search, Vim mode controls, automation review displays | [releasebot.io](https://releasebot.io/updates/openai/codex) |
 | 2026/12/12 | **Anything shuts down AI app builder** — $100M-valued startup exits AI app-building; second closure in two weeks after Rocket.new; labs selling coding tools directly squeeze independents | [fortune.com](https://fortune.com/2026/12/12/anything-rocket-ai-app-builders-shut-down/) |
 | 2026/12/14 | **Copilot 6-model retirement** — Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6, Kimi K3 removed from all Copilot experiences; Kimi K3 has no named replacement | [github.blog](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december) |
+| 2026/12/14 | **Claude Design enters main chat** — Claude Design moved from standalone surface into the main Claude chat interface; available to all paid plans | [claude.com](https://claude.com/changelog/claude-design-in-main-chat) |
+| 2026/12/14 | **ChatGPT Chat/Work tabs merged** — separate Chat and Work experiences removed; ChatGPT auto-switches from Instant to higher reasoning on complex tasks | [help.openai.com](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026/12/16 | **ChatGPT + Codex unified usage pool** — ChatGPT and Codex now share one usage allowance; rolling out on Plus/Pro/Business across mobile, web, and desktop; Codex remains a separate experience in desktop app | [help.openai.com](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026/12/16 | **Codex CLI v0.178.0** — GPT-6.3 Astra default for eligible accounts; /plugins search in Cloud; autocomplete for installed ChatGPT plugins | [releasebot.io](https://releasebot.io/updates/openai/codex) |
+| 2026/12/10 | **Claude Duet GA** — left research preview; available to Pro/Max/Ultra/Team in 150+ countries; no waitlist; runs on Opus 5.5; Enterprise private beta via sales; Team plans default-on Dec 17 | [claude.com](https://claude.com/changelog/claude-duet-out-of-research-preview) |
 | 2026/12/01 | **Copilot Fusion 30% promotional discount ended** — all paid Copilot plans now billed at standard per-token AI Credit rates; Gemini 4 Argon/Carbon promos also ended | [theoptimist.news](https://theoptimist.news/github-microsoft-copilot-december-1-billing-changes/) |
 | 2026/11/30 | **Anthropic delays next frontier model training to Jan 2027** — Dario Amodei essay pushes back pretraining; covers new generation, not existing Claude models; no model name or launch date announced | [applescoop.org](https://applescoop.org/story/anthropic-delays-next-claude-model-opus-5-6-pace-frontier-what-we-know) |
 | 2026/11/23 | **Nadella admits VS Code "faded" after Claude Code** — Pragmatic Engineer interview (pub. Nov 16) goes viral; "the thing that hit us"; Stack Overflow 2026: VS Code 70.9% (↓ from 75.9%), Claude Code 65.5% AI agent share; Nadella sees IDE role shifting to documentation hub | [windowslatest.com](https://www.windowslatest.com/2026/11/23/the-thing-that-hit-us-satya-nadella-admits-vs-code-faded-in-six-months-after-a-decade-on-top-because-of-claude-code-and-some-developers-say-theyve-stopped-opening-it/) |

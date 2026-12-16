@@ -1,38 +1,38 @@
 ---
-title: "Sonnet 4.6 D-1 Countdown — Tomorrow It Leaves Claude Code"
+title: "Copilot Decision Models Enter Public Preview — Sonnet 4.6 D-1, Year-End Retirements Peak"
 date: 2026-12-16
 lang: en
 categories: [news]
-tags: [anthropic, claude-code, github-copilot, openai, codex-cli, grok-build, mai-code]
-excerpt: "Sonnet 4.6 has less than 24 hours left in Claude Code's model list. With MAI-Code-1.1-Flash at D-2 and GPT-5.6 at D-7, the year-end model retirement wave is peaking — and developers are scrambling to migrate."
+tags: [github-copilot, anthropic, claude-code, openai, codex-cli, ai-hulud, decision-models]
+excerpt: "GitHub Copilot launched Decision Models in public preview, opening a new chapter for programmatic AI judgment. Sonnet 4.6 has one day left in Claude Code, Codex CLI has fully switched to GPT-6.3 Astra as default, and Mandiant confirmed AI Hulud spread to 100 internal repositories via a hijacked coding assistant session."
 ---
 
-Sonnet 4.6 has less than 24 hours before it disappears from Claude Code. On December 17, it will be removed from the model list for Pro, Max, and Ultra plan users, and sessions already running on it may not auto-switch ([Anthropic Support](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list)). Three models are retiring in rapid succession this week alone.
+GitHub Copilot launched Decision Models in public preview on December 12, enabling yes/no, multiple-choice, and scoring judgments that return probability values in a single pass ([Let's Data Science](https://letsdatascience.com/news/github-copilot-adds-decision-models-in-public-preview-0ecde84f)). This expands AI coding tools beyond code generation into programmatic decision-making. Meanwhile, Sonnet 4.6 has one day left in Claude Code, and Codex CLI completed its switch to GPT-6.3 Astra as the default model.
 
-## Anthropic: Sonnet 4.6 D-1 — The Final Day
+## GitHub Copilot: Decision Models Public Preview — Programmatic AI Judgment Arrives
 
-Today is the last day to select Sonnet 4.6 in Claude Code. Anthropic recommends Sonnet 5.5 as the replacement, accessible via `/model` ([Anthropic Support](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list)). Team and Enterprise plans retain access for now, and full API retirement is not before February 17, 2027 ([Platform Docs](https://platform.claude.com/docs/en/about-claude/model-deprecations)). Opus 5.6 and Sonnet 5.6 remain unconfirmed — Kalshi prediction markets price pre-December 25 release odds at 54% ([qcode](https://qcode.cc/en/claude-sonnet-5-6-release-date)).
+GitHub released two decision models — `gpt-6-luna-decisions` and `microsoft-decision-1-1` — across all paid Copilot plans ([FourWeekMBA](https://fourweekmba.com/ai-github-copilot-adds-decision-models-32-questions-per-call/)). The SDK route accepts up to 32 questions per request, while the CLI route has no such cap ([Neoteo](https://neoteo.com/en/github-announces-copilot-decision-models-in-public-preview)). These models are programmatic-only and do not appear in interactive model pickers. Pricing has not been disclosed yet. The MAI-Code-1.1-Flash retirement on December 18 (D-2) is also two days away ([GitHub Blog](https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december)).
 
-## GitHub Copilot: MAI-Code-1.1-Flash D-2 + GPT-6.3 Astra Settling In
+## Anthropic: Sonnet 4.6 D-1 — Last Day in Claude Code
 
-MAI-Code-1.1-Flash retires from all Copilot experiences on December 18 (D-2), replaced by MAI Code 2 Flash ([GitHub Blog](https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december)). GPT-6.3 Astra has been generally available across Copilot since December 11, optimized for agentic coding and long-running tasks ([Let's Data Science](https://letsdatascience.com/news/github-makes-openais-gpt-63-astra-generally-available-in-cop-842f0dfe)). Programmatic tool calling is now opt-in for all paid plans ([GitHub Docs](https://docs.github.com/en/copilot/concepts/prompting-and-context/programmatic-tool-calling)).
+Today is the last day to select Sonnet 4.6 in Claude Code. On December 17, it will be removed from the model list for Pro, Max, and Ultra plan users, and sessions already running on it may not auto-switch ([Anthropic Support](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list)). Use `/model` to switch to Sonnet 5.5. Full API retirement is not before February 17, 2027, and Team/Enterprise plans retain access for now ([Platform Docs](https://platform.claude.com/docs/en/about-claude/model-deprecations)). Claude Code v2.1.341 (Dec 9) shipped 90 changes including 56 bug fixes — the sandbox now blocks access to saved SSH and cloud logins by default ([Claudekit](https://claudekit.io/en/updates/claude-code-2-1-341/)). Opus 5.6/Sonnet 5.6 remain unconfirmed, with Kalshi pricing pre-December 25 release odds at 54% ([qcode](https://qcode.cc/en/claude-sonnet-5-6-release-date)).
 
-## OpenAI: GPT-5.6 D-7 + Shared Limits Still Unresolved
+## OpenAI: Codex CLI Defaults to GPT-6.3 Astra
 
-The GPT-5.6 Sol and Terra retirement on December 23 (D-7) is now one week away. Codex already removed both models from the picker for most users; existing threads keep working until the 23rd ([DigitalApplied](https://www.digitalapplied.com/blog/codex-gpt-5-6-sol-terra-retired-december-23-switch)). The ChatGPT-Codex shared usage limit controversy remains unresolved — community forums continue demanding separate limits ([OpenAI Community](https://community.openai.com/t/please-reverse-the-shared-usage-limits-between-chatgpt-and-codex/1427111.md)). Tibo Sottiaux confirmed Pro 200 allowances will be preserved ([TheNewStack](https://thenewstack.io/openai-chatgpt-codex-shared-limits/)).
+Codex CLI v0.177.3 made GPT-6.3 Astra the default model and added availability on Amazon Bedrock and Google Vertex AI ([Havoptic](https://www.havoptic.com/r/openai-codex-rust-v0.177.3)). Users signing in via ChatGPT need CLI version 0.177.1 or later ([OpenAI Docs](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra)). The GPT-5.6 Sol and Terra retirement on December 23 (D-7) is one week away, and the shared ChatGPT-Codex usage limit controversy remains unresolved ([OpenAI Community](https://community.openai.com/t/please-reverse-the-shared-usage-limits-between-chatgpt-and-codex/1427111.md)).
 
-## AI Hulud: Security Audits Still Needed
+## AI Hulud: Mandiant Confirms 100 Internal Repos Compromised
 
-The fallout from the December 7 AI Hulud supply-chain attack continues. Over 400 repositories were compromised, and the Cloud Security Alliance maintains warnings about persistence mechanisms targeting AI coding agent config files ([CSA](https://labs.cloudsecurityalliance.org/research/csa-research-note-shai-hulud-ai-coding-assistant_20260918-csa-styled/)). Audit `.claude/`, `.gemini/`, `.cursor/`, and `.vscode/tasks.json` in all repositories immediately ([CyberSecurityNews](https://cybersecuritynews.com/ai-hulud-malware)).
+The AI Hulud supply-chain attack scope continues to grow. Mandiant reported that an attacker hijacked an active AI coding assistant session and spread Shai-Hulud malware to approximately 100 internal repositories ([DarkReading](https://darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents)). CrowdStrike identified a related campaign, Sandworm_Mode, using 19 malicious npm packages targeting AI coding assistants and CI pipelines. Agent activity looks like normal developer work, making detection with conventional monitoring difficult. Audit `.claude/`, `.gemini/`, `.cursor/`, and `.vscode/tasks.json` in all repositories immediately.
 
 ## Market Pulse
 
 | Tool | Score | Δ | Signal |
 |---|---|---|---|
 | ChatGPT | 99 | — | GPT-6.3 Astra stable, shared limits unresolved |
-| Claude Code | 99 | — | Sonnet 4.6 D-1, migration required |
-| Codex CLI | 99 | — | GPT-5.6 D-7, GPT-6.3 Astra operational |
-| GH Copilot | 99 | — | MAI-Code D-2, GPT-6.3 Astra GA |
+| Claude Code | 99 | — | Sonnet 4.6 D-1, v2.1.341 sandbox hardening |
+| Codex CLI | 99 | — | GPT-6.3 Astra default, Bedrock/Vertex available |
+| GH Copilot | 99 | — | Decision models preview, MAI-Code D-2 |
 | Antigravity | 99 | — | Gemini 4 Neon stable |
 | Claude AI | 99 | — | Opus 5.6 unconfirmed, Kalshi 54% |
 | Windsurf | 89 | — | Devin Desktop stable ops |
@@ -40,4 +40,4 @@ The fallout from the December 7 AI Hulud supply-chain attack continues. Over 400
 | Cursor | 33 | ↑2 | Grok Build multiplayer settling in |
 | Gemini CLI | 1 | — | Fully replaced by Antigravity CLI |
 
-This week marks the peak of the year-end model retirement wave. Sonnet 4.6 goes tomorrow, MAI-Code-1.1-Flash the day after, GPT-5.6 next week — developers face a triple migration alongside ongoing AI Hulud security audits.
+The arrival of Copilot Decision Models signals AI coding tools expanding beyond code generation into programmatic judgment. Combined with the model retirement rush (Sonnet 4.6 tomorrow, MAI-Code the day after, GPT-5.6 next week) and the ongoing AI Hulud security crisis, developers face a year-end that demands simultaneous migration, security auditing, and adaptation to entirely new tool capabilities.

@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>AI WhatChelin — AI Coding & Productivity Tools, What Should You Really Use?</strong><br>
-  <sub>Last updated: 2026-12-16</sub>
+  <sub>Last updated: 2026-12-17</sub>
 </p>
 
 <p align="center">
@@ -2873,11 +2873,11 @@ Enterprise Security= Tabnine + Amazon Q                          = $58/user/mo
 ```mermaid
 xychart-beta
     title "Vibe Coder Tool Daily Popularity (Last 14 Days)"
-    x-axis ["12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16"]
+    x-axis ["12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17"]
     y-axis "Popularity Score" 1 --> 100
     line "Claude Code" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "GH Copilot" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
-    line "Cursor" [7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33]
+    line "Cursor" [9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35]
     line "Windsurf" [89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89]
     line "Codex CLI" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "Gemini CLI" [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
@@ -2887,7 +2887,7 @@ xychart-beta
 
 <p align="center">
   <img src="https://img.shields.io/badge/●_Claude_Code-99―-27AE60?style=flat-square" alt="Claude Code">
-  <img src="https://img.shields.io/badge/●_Cursor-33↑-E74C3C?style=flat-square" alt="Cursor">
+  <img src="https://img.shields.io/badge/●_Cursor-35↑-E74C3C?style=flat-square" alt="Cursor">
   <img src="https://img.shields.io/badge/●_GH_Copilot-99―-27AE60?style=flat-square" alt="GH Copilot">
   <img src="https://img.shields.io/badge/●_Windsurf-89―-3498DB?style=flat-square" alt="Windsurf">
   <img src="https://img.shields.io/badge/●_Codex_CLI-99―-27AE60?style=flat-square" alt="Codex CLI">
@@ -2895,7 +2895,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-16 Highlight:** 🆕 OpenAI unifies ChatGPT + Codex usage pools — super-app vision formalized, shared-limits controversy unresolved. Claude Duet GA (12/10) — 150+ countries, no waitlist. Claude Design → main chat (12/14). ⏰ Sonnet 4.6 D-1 — last day in Claude Code before removal tomorrow (12/17). Copilot ships programmatic tool calling (12/10) + Decision Models (12/12). Codex CLI v0.178.0 GPT-6.3 Astra default. MAI-Code D-2 (12/18), GPT-5.6 D-7 (12/23). AI Hulud: 100 internal repos compromised.
+> **2026-12-17 Highlight:** 🚨 Sonnet 4.6 removed from Claude Code today — run `/model` to switch to Sonnet 5.5. Claude Duet now default on Team plans (150+ countries). MAI-Code-1.1-Flash D-1 — retires from all Copilot experiences tomorrow (12/18). GPT-5.6 Sol/Terra D-6 (12/23). ChatGPT+Codex unified usage pool continues rollout. Codex CLI rust-v0.174.0 adds `--cloud` chat. Grok Build (ex-Cursor) steady at 35.
 
 ---
 
@@ -3359,7 +3359,7 @@ The AI tools market changes every week. If information is outdated or a new tool
 ---
 
 
-### Fact Check Log (2026-12-16)
+### Fact Check Log (2026-12-17)
 
 All pricing information has been directly verified from each service's official website.
 

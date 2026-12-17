@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>AI WhatChelin — AI 코딩 & 생산성 도구, 진짜 뭐 써야 돼?</strong><br>
-  <sub>마지막 업데이트: 2026-12-16</sub>
+  <sub>마지막 업데이트: 2026-12-17</sub>
 </p>
 
 <p align="center">
@@ -2843,11 +2843,11 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "바이브코더 도구 일자별 인기도 (최근 14일)"
-    x-axis ["12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16"]
+    x-axis ["12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17"]
     y-axis "인기 점수" 1 --> 100
     line "Claude Code" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "GH Copilot" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
-    line "Cursor" [7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33]
+    line "Cursor" [9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35]
     line "Windsurf" [89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89]
     line "Codex CLI" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "Gemini CLI" [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
@@ -2857,7 +2857,7 @@ xychart-beta
 
 <p align="center">
   <img src="https://img.shields.io/badge/●_Claude_Code-99―-27AE60?style=flat-square" alt="Claude Code">
-  <img src="https://img.shields.io/badge/●_Cursor-33↑-E74C3C?style=flat-square" alt="Cursor">
+  <img src="https://img.shields.io/badge/●_Cursor-35↑-E74C3C?style=flat-square" alt="Cursor">
   <img src="https://img.shields.io/badge/●_GH_Copilot-99―-27AE60?style=flat-square" alt="GH Copilot">
   <img src="https://img.shields.io/badge/●_Windsurf-89―-3498DB?style=flat-square" alt="Windsurf">
   <img src="https://img.shields.io/badge/●_Codex_CLI-99―-27AE60?style=flat-square" alt="Codex CLI">
@@ -2865,7 +2865,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-16 하이라이트:** 🆕 OpenAI ChatGPT + Codex 사용량 통합 — 수퍼앱 비전 공식화, 한도 공유 논란 미해결. Claude Duet 정식 출시(12/10) — 150개국, 대기 명단 없음. Claude Design → 메인 채팅(12/14). ⏰ Sonnet 4.6 D-1 — Claude Code 내일(12/17) 제거. Copilot 프로그래매틱 도구 호출(12/10) + 결정 모델(12/12). Codex CLI v0.178.0 GPT-6.3 Astra 기본. MAI-Code D-2(12/18), GPT-5.6 D-7(12/23). AI Hulud: 내부 저장소 100개 감염.
+> **2026-12-17 하이라이트:** 🚨 Sonnet 4.6, 오늘 Claude Code에서 제거 — `/model`로 Sonnet 5.5 전환 필수. Claude Duet, Team 플랜 기본 활성화(150개국). MAI-Code-1.1-Flash D-1 — 내일(12/18) 모든 Copilot 환경 퇴역. GPT-5.6 Sol·Terra D-6(12/23). ChatGPT+Codex 통합 사용량 풀 계속 확산. Codex CLI rust-v0.174.0 `--cloud` 채팅 추가. Grok Build(구 Cursor) 35로 안정.
 
 ---
 
@@ -3319,7 +3319,7 @@ AI 도구 시장은 매주 바뀝니다. 정보가 오래됐거나 새 도구가
 ---
 
 
-### 팩트 체크 로그 (2026-12-16)
+### 팩트 체크 로그 (2026-12-17)
 
 모든 가격 정보는 각 서비스의 공식 웹사이트에서 직접 검증했습니다.
 

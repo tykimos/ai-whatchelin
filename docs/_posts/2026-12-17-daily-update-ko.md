@@ -3,8 +3,8 @@ title: "Sonnet 4.6 퇴장, Copilot Xcode 정식 착륙, Codex에 GPT-6.3 Astra �
 date: 2026-12-17
 lang: ko
 categories: [news]
-tags: [anthropic, claude-code, sonnet-4-6, claude-duet, github-copilot, xcode, openai, codex-cli, gpt-6-3-astra, grok-build]
-excerpt: "Anthropic이 Sonnet 4.6을 Claude Code에서 제거하고 Duet를 Team 기본으로 켰다. GitHub Copilot은 Xcode 27.3 정식에 탑재됐고, OpenAI Codex는 GPT-6.3 Astra를 기본 모델로 전환했다."
+tags: [anthropic, claude-code, sonnet-4-6, claude-duet, github-copilot, xcode, openai, codex-cli, gpt-6-3-astra, grok-build, eval-builder]
+excerpt: "Anthropic이 Sonnet 4.6을 Claude Code에서 제거하고 Duet를 Team 기본으로 켜는 한편, 사흘 연속 세 차례 Claude Code를 릴리스했다. GitHub Copilot은 Xcode 27.3에 탑재, OpenAI Codex는 GPT-6.3 Astra 기본 전환."
 ---
 
 Anthropic이 오늘 Sonnet 4.6을 Claude Code 모델 선택기에서 제거했다([Anthropic Support](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list)). 같은 날 Claude Duet가 Team 플랜에서 기본 활성화됐고, GitHub에서는 Copilot이 Xcode 27.3 정식 릴리스에 착륙했으며, OpenAI는 Codex에서 GPT-6.3 Astra를 기본 모델로 전환했다. 연말 모델 퇴역 러시가 본격화되는 가운데, 주요 도구들이 동시다발적으로 큰 변화를 겪고 있다.
@@ -24,6 +24,10 @@ Claude Duet가 오늘부터 Team 플랜에서 기본 활성화됐다([FourWeekMB
 ## OpenAI: Codex에 GPT-6.3 Astra 기본 탑재
 
 Codex 0.178.0(12월 16일)에서 GPT-6.3 Astra가 자격이 있는 계정의 기본 모델로 전환됐다([Releasebot](https://releasebot.io/updates/openai/codex)). 같은 릴리스에서 Goal 모드와 Persistent 모드, 사용량 알림 기능도 추가됐다. ChatGPT+Codex 통합 사용량 풀은 모바일·웹·데스크톱 전면 롤아웃을 이어가고 있으며([OpenAI Release Notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)), 커뮤니티에서는 코딩 작업이 대화 한도를 잠식한다는 불만이 여전하다. GPT-5.6 Sol·Terra는 12월 23일 퇴역 예정이다.
+
+## Claude Code: 사흘 연속 세 차례 릴리스
+
+Anthropic이 12월 14~16일 사이에 Claude Code v2.1.346부터 v2.1.348까지 세 버전을 연달아 출시했다([ai-tldr.dev](https://ai-tldr.dev/releases/anthropic-claude-code-2-1-347/), [ai-tldr.dev](https://ai-tldr.dev/releases/anthropic-claude-code-2-1-348/)). 주요 추가 기능은 과거 PR을 기반으로 코드 리뷰를 테스트하는 베타 `/eval-builder` 명령(v2.1.347), 파괴적 `rm` 명령을 실행 전에 차단하는 가드(v2.1.347), 프롬프트 훅에서 첨부 파일을 지원하는 기능(v2.1.348)이다([techbytes.app](https://techbytes.app/posts/claude-code-v21347-adds-eval-builder-and-blocks-destructive-rm/)). v2.1.348에서는 자동 모드의 안전성도 강화됐다. 양쪽 릴리스 모두 TLS 인증서 검사·셀프 호스티드 러너·Agent SDK 앱과 GitHub Actions의 Bash 권한 규칙에 관한 브레이킹 체인지가 포함돼 있다([labmemo.com](https://labmemo.com/claude-code-v2-1-347-breaking-changes-eval-builder-2026-12/), [labmemo.com](https://labmemo.com/claude-code-v2-1-348-breaking-changes-console-api-fork-2026-12/)). CI 파이프라인을 운영하는 팀은 버전 업그레이드 전 릴리스 노트를 반드시 확인해야 한다.
 
 ## 마켓 펄스
 

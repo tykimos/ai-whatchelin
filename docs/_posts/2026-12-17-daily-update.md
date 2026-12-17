@@ -3,8 +3,8 @@ title: "Sonnet 4.6 Exits Claude Code, Copilot Lands in Xcode, Codex Defaults to 
 date: 2026-12-17
 lang: en
 categories: [news]
-tags: [anthropic, claude-code, sonnet-4-6, claude-duet, github-copilot, xcode, openai, codex-cli, gpt-6-3-astra, grok-build]
-excerpt: "Anthropic removes Sonnet 4.6 from Claude Code and flips Duet on for Team plans. GitHub Copilot ships in the Xcode 27.3 final release, and OpenAI makes GPT-6.3 Astra the default in Codex."
+tags: [anthropic, claude-code, sonnet-4-6, claude-duet, github-copilot, xcode, openai, codex-cli, gpt-6-3-astra, grok-build, eval-builder]
+excerpt: "Anthropic removes Sonnet 4.6 from Claude Code and flips Duet on for Team plans, while pushing three Claude Code releases in three days. GitHub Copilot ships in Xcode 27.3, and OpenAI makes GPT-6.3 Astra the default in Codex."
 ---
 
 Anthropic removed Sonnet 4.6 from the Claude Code model selector today as scheduled ([Anthropic Support](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list)). On the same day, Claude Duet went default on Team plans, GitHub Copilot landed in the Xcode 27.3 final release, and OpenAI switched Codex to GPT-6.3 Astra by default. The year-end deprecation wave is hitting hard, with multiple major tools going through simultaneous changes.
@@ -24,6 +24,10 @@ The Xcode 27.3 final release on December 14 includes GitHub Copilot as a built-i
 ## OpenAI: Codex Defaults to GPT-6.3 Astra
 
 Codex 0.178.0 (December 16) made GPT-6.3 Astra the default model for eligible accounts ([Releasebot](https://releasebot.io/updates/openai/codex)). The same release added Goal mode, Persistent mode, and spending alerts. The merged ChatGPT + Codex usage allowance continues rolling out across mobile, web, and desktop ([OpenAI Release Notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)), though community pushback over coding tasks consuming conversation limits persists. The GPT-5.6 Sol/Terra retirement is set for December 23.
+
+## Claude Code: Three Releases in Three Days
+
+Anthropic shipped Claude Code v2.1.346 through v2.1.348 between December 14 and 16, an unusually dense release cadence ([ai-tldr.dev](https://ai-tldr.dev/releases/anthropic-claude-code-2-1-347/), [ai-tldr.dev](https://ai-tldr.dev/releases/anthropic-claude-code-2-1-348/)). The headline additions are a beta `/eval-builder` command for testing code review against past pull requests (v2.1.347), a guard that blocks destructive `rm` commands before they execute (v2.1.347), and support for attachments in prompt hooks (v2.1.348) ([techbytes.app](https://techbytes.app/posts/claude-code-v21347-adds-eval-builder-and-blocks-destructive-rm/)). Auto mode also got safety tightening in v2.1.348. Breaking changes in both releases affect TLS certificate inspection, self-hosted runners, and Bash permission rules for Agent SDK apps and GitHub Actions ([labmemo.com](https://labmemo.com/claude-code-v2-1-347-breaking-changes-eval-builder-2026-12/), [labmemo.com](https://labmemo.com/claude-code-v2-1-348-breaking-changes-console-api-fork-2026-12/)). Teams running CI pipelines should review upgrade notes before bumping.
 
 ## Market Pulse
 

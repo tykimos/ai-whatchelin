@@ -78,7 +78,7 @@ Popularity scores are recorded daily, keeping the **daily competition chart** au
 <a href="https://github.com/tykimos/ai-whatchelin/issues"><img src="https://img.shields.io/github/issues/tykimos/ai-whatchelin?style=for-the-badge&label=Issues" alt="Issues"></a>
 <a href="https://github.com/tykimos/ai-whatchelin/pulls"><img src="https://img.shields.io/github/issues-pr/tykimos/ai-whatchelin?style=for-the-badge&label=PRs" alt="PRs"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License"></a>
-<img src="https://img.shields.io/badge/Fact_Check-2026.12.16-brightgreen?style=for-the-badge" alt="Fact Check">
+<img src="https://img.shields.io/badge/Fact_Check-2026.12.17-brightgreen?style=for-the-badge" alt="Fact Check">
 <img src="https://img.shields.io/badge/Tools-46+-orange?style=for-the-badge" alt="Tools">
 
 </td>
@@ -2895,7 +2895,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-17 Highlight:** 🚨 Sonnet 4.6 removed from Claude Code today — run `/model` to switch to Sonnet 5.5. Claude Duet now default on Team plans (150+ countries). MAI-Code-1.1-Flash D-1 — retires from all Copilot experiences tomorrow (12/18). GPT-5.6 Sol/Terra D-6 (12/23). ChatGPT+Codex unified usage pool continues rollout. Codex CLI rust-v0.174.0 adds `--cloud` chat. Grok Build (ex-Cursor) steady at 35.
+> **2026-12-17 Highlight:** 🚨 Sonnet 4.6 removed from Claude Code today — run `/model` to switch to Sonnet 5.5. Claude Duet now default on Team plans (150+ countries). Copilot ships in Xcode 27.3 final; Fusion cost study claims 58% cheaper than Claude Code. Codex 0.178.0 makes GPT-6.3 Astra the default model. MAI-Code-1.1-Flash D-1 (12/18). GPT-5.6 Sol/Terra D-6 (12/23). Grok Build (ex-Cursor) steady at 35.
 
 ---
 

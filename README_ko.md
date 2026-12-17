@@ -78,7 +78,7 @@
 <a href="https://github.com/tykimos/ai-whatchelin/issues"><img src="https://img.shields.io/github/issues/tykimos/ai-whatchelin?style=for-the-badge&label=Issues" alt="Issues"></a>
 <a href="https://github.com/tykimos/ai-whatchelin/pulls"><img src="https://img.shields.io/github/issues-pr/tykimos/ai-whatchelin?style=for-the-badge&label=PRs" alt="PRs"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License"></a>
-<img src="https://img.shields.io/badge/팩트체크-2026.12.16-brightgreen?style=for-the-badge" alt="Fact Check">
+<img src="https://img.shields.io/badge/팩트체크-2026.12.17-brightgreen?style=for-the-badge" alt="Fact Check">
 <img src="https://img.shields.io/badge/도구_수-46+-orange?style=for-the-badge" alt="Tools">
 
 </td>
@@ -2865,7 +2865,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-17 하이라이트:** 🚨 Sonnet 4.6, 오늘 Claude Code에서 제거 — `/model`로 Sonnet 5.5 전환 필수. Claude Duet, Team 플랜 기본 활성화(150개국). MAI-Code-1.1-Flash D-1 — 내일(12/18) 모든 Copilot 환경 퇴역. GPT-5.6 Sol·Terra D-6(12/23). ChatGPT+Codex 통합 사용량 풀 계속 확산. Codex CLI rust-v0.174.0 `--cloud` 채팅 추가. Grok Build(구 Cursor) 35로 안정.
+> **2026-12-17 하이라이트:** 🚨 Sonnet 4.6, 오늘 Claude Code에서 제거 — `/model`로 Sonnet 5.5 전환 필수. Claude Duet, Team 플랜 기본 활성화(150개국). Copilot, Xcode 27.3 정식에 탑재; Fusion 비용 연구에서 Claude Code 대비 58% 절감 주장. Codex 0.178.0, GPT-6.3 Astra 기본 모델 전환. MAI-Code-1.1-Flash D-1(12/18). GPT-5.6 Sol·Terra D-6(12/23). Grok Build(구 Cursor) 35 안정.
 
 ---
 

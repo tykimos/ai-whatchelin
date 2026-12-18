@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>AI WhatChelin — AI 코딩 & 생산성 도구, 진짜 뭐 써야 돼?</strong><br>
-  <sub>마지막 업데이트: 2026-12-17</sub>
+  <sub>마지막 업데이트: 2026-12-18</sub>
 </p>
 
 <p align="center">
@@ -78,7 +78,7 @@
 <a href="https://github.com/tykimos/ai-whatchelin/issues"><img src="https://img.shields.io/github/issues/tykimos/ai-whatchelin?style=for-the-badge&label=Issues" alt="Issues"></a>
 <a href="https://github.com/tykimos/ai-whatchelin/pulls"><img src="https://img.shields.io/github/issues-pr/tykimos/ai-whatchelin?style=for-the-badge&label=PRs" alt="PRs"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License"></a>
-<img src="https://img.shields.io/badge/팩트체크-2026.12.17-brightgreen?style=for-the-badge" alt="Fact Check">
+<img src="https://img.shields.io/badge/팩트체크-2026.12.18-brightgreen?style=for-the-badge" alt="Fact Check">
 <img src="https://img.shields.io/badge/도구_수-46+-orange?style=for-the-badge" alt="Tools">
 
 </td>
@@ -2843,11 +2843,11 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "바이브코더 도구 일자별 인기도 (최근 14일)"
-    x-axis ["12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17"]
+    x-axis ["12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17", "12-18"]
     y-axis "인기 점수" 1 --> 100
     line "Claude Code" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "GH Copilot" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
-    line "Cursor" [9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35]
+    line "Cursor" [11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37]
     line "Windsurf" [89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89]
     line "Codex CLI" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "Gemini CLI" [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
@@ -2857,7 +2857,7 @@ xychart-beta
 
 <p align="center">
   <img src="https://img.shields.io/badge/●_Claude_Code-99―-27AE60?style=flat-square" alt="Claude Code">
-  <img src="https://img.shields.io/badge/●_Cursor-35↑-E74C3C?style=flat-square" alt="Cursor">
+  <img src="https://img.shields.io/badge/●_Cursor-37↑-E74C3C?style=flat-square" alt="Cursor">
   <img src="https://img.shields.io/badge/●_GH_Copilot-99―-27AE60?style=flat-square" alt="GH Copilot">
   <img src="https://img.shields.io/badge/●_Windsurf-89―-3498DB?style=flat-square" alt="Windsurf">
   <img src="https://img.shields.io/badge/●_Codex_CLI-99―-27AE60?style=flat-square" alt="Codex CLI">
@@ -2865,7 +2865,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-17 하이라이트:** 🚨 Sonnet 4.6, 오늘 Claude Code에서 제거 — `/model`로 Sonnet 5.5 전환 필수. Claude Duet, Team 플랜 기본 활성화(150개국). Copilot, Xcode 27.3 정식에 탑재; Fusion 비용 연구에서 Claude Code 대비 58% 절감 주장. Codex 0.178.0, GPT-6.3 Astra 기본 모델 전환. MAI-Code-1.1-Flash D-1(12/18). GPT-5.6 Sol·Terra D-6(12/23). Grok Build(구 Cursor) 35 안정.
+> **2026-12-18 하이라이트:** 🚨 MAI-Code-1.1-Flash, 오늘 모든 Copilot 환경에서 퇴역 — MAI Code 2 Flash로 교체. Claude Code 음성 대화 베타, 웹·데스크톱에서 롤아웃 중(Pro/Max/Ultra/Team). GPT-5.6 Sol·Terra D-5(12/23). Jules D-13(12/31). Grok Build(구 Cursor) 37로 상승.
 
 ---
 

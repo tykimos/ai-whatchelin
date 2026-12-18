@@ -2895,7 +2895,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-18 Highlight:** 🚨 MAI-Code-1.1-Flash retired from all Copilot experiences today — MAI Code 2 Flash takes over. Claude Code voice conversations beta rolling out on web & desktop (Pro/Max/Ultra/Team). GPT-5.6 Sol/Terra D-5 (12/23). Jules D-13 (12/31). Grok Build (ex-Cursor) climbs to 37.
+> **2026-12-18 Highlight:** 🚨 Copilot code review Max & Adaptive GA with 30% off through 12/31. OpenAI merges ChatGPT + Codex usage into one pool. MAI-Code-1.1-Flash retired today — MAI Code 2 Flash takes over. Claude Code voice beta rolling out. GPT-5.6 Sol/Terra D-5 (12/23). Jules D-13 (12/31). Grok Build (ex-Cursor) climbs to 37.
 
 ---
 

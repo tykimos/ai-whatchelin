@@ -2865,7 +2865,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-18 하이라이트:** 🚨 MAI-Code-1.1-Flash, 오늘 모든 Copilot 환경에서 퇴역 — MAI Code 2 Flash로 교체. Claude Code 음성 대화 베타, 웹·데스크톱에서 롤아웃 중(Pro/Max/Ultra/Team). GPT-5.6 Sol·Terra D-5(12/23). Jules D-13(12/31). Grok Build(구 Cursor) 37로 상승.
+> **2026-12-18 하이라이트:** 🚨 Copilot 코드 리뷰 Max·Adaptive GA 전환 + 12/31까지 30% 할인. OpenAI, ChatGPT·Codex 사용량 통합 풀 전환. MAI-Code-1.1-Flash 오늘 퇴역 — MAI Code 2 Flash로 교체. Claude Code 음성 베타 롤아웃 중. GPT-5.6 Sol·Terra D-5(12/23). Jules D-13(12/31). Grok Build(구 Cursor) 37로 상승.
 
 ---
 

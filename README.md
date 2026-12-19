@@ -78,7 +78,7 @@ Popularity scores are recorded daily, keeping the **daily competition chart** au
 <a href="https://github.com/tykimos/ai-whatchelin/issues"><img src="https://img.shields.io/github/issues/tykimos/ai-whatchelin?style=for-the-badge&label=Issues" alt="Issues"></a>
 <a href="https://github.com/tykimos/ai-whatchelin/pulls"><img src="https://img.shields.io/github/issues-pr/tykimos/ai-whatchelin?style=for-the-badge&label=PRs" alt="PRs"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License"></a>
-<img src="https://img.shields.io/badge/Fact_Check-2026.12.18-brightgreen?style=for-the-badge" alt="Fact Check">
+<img src="https://img.shields.io/badge/Fact_Check-2026.12.19-brightgreen?style=for-the-badge" alt="Fact Check">
 <img src="https://img.shields.io/badge/Tools-46+-orange?style=for-the-badge" alt="Tools">
 
 </td>
@@ -2887,7 +2887,7 @@ xychart-beta
 
 <p align="center">
   <img src="https://img.shields.io/badge/●_Claude_Code-99―-27AE60?style=flat-square" alt="Claude Code">
-  <img src="https://img.shields.io/badge/●_Cursor-37↑-E74C3C?style=flat-square" alt="Cursor">
+  <img src="https://img.shields.io/badge/●_Cursor-39↑-E74C3C?style=flat-square" alt="Cursor">
   <img src="https://img.shields.io/badge/●_GH_Copilot-99―-27AE60?style=flat-square" alt="GH Copilot">
   <img src="https://img.shields.io/badge/●_Windsurf-89―-3498DB?style=flat-square" alt="Windsurf">
   <img src="https://img.shields.io/badge/●_Codex_CLI-99―-27AE60?style=flat-square" alt="Codex CLI">
@@ -2895,7 +2895,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-18 Highlight:** 🚨 Copilot code review Max & Adaptive GA with 30% off through 12/31. OpenAI merges ChatGPT + Codex usage into one pool. MAI-Code-1.1-Flash retired today — MAI Code 2 Flash takes over. Claude Code voice beta rolling out. GPT-5.6 Sol/Terra D-5 (12/23). Jules D-13 (12/31). Grok Build (ex-Cursor) climbs to 37.
+> **2026-12-19 Highlight:** 🚨 GPT-5.6 Sol/Terra D-4 (12/23). Copilot code review 30% discount — 12 days left (12/31). Jules D-12 full shutdown (12/31). Copilot default review shifts to Adaptive on 1/14. Claude Code v2.1.346 — bug fixes & reliability. Grok Build (ex-Cursor) climbs to 39.
 
 ---
 
@@ -3359,7 +3359,7 @@ The AI tools market changes every week. If information is outdated or a new tool
 ---
 
 
-### Fact Check Log (2026-12-18)
+### Fact Check Log (2026-12-19)
 
 All pricing information has been directly verified from each service's official website.
 
@@ -3574,6 +3574,9 @@ All pricing information has been directly verified from each service's official 
 | 2026/12/14 | **ChatGPT Chat/Work tabs merged** — separate Chat and Work experiences removed; ChatGPT auto-switches from Instant to higher reasoning on complex tasks | [help.openai.com](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
 | 2026/12/16 | **ChatGPT + Codex unified usage pool** — ChatGPT and Codex now share one usage allowance; rolling out on Plus/Pro/Business across mobile, web, and desktop; Codex remains a separate experience in desktop app | [help.openai.com](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
 | 2026/12/16 | **Codex CLI v0.178.0** — GPT-6.3 Astra default for eligible accounts; /plugins search in Cloud; autocomplete for installed ChatGPT plugins | [releasebot.io](https://releasebot.io/updates/openai/codex) |
+| 2026/12/18 | **MAI-Code-1.1-Flash deprecated from Copilot** — removed from all GitHub Copilot experiences; MAI Code 2 Flash takes over as Microsoft's default coding model | [github.blog](https://github.blog/changelog/) |
+| 2026/12/18 | **Copilot code review Max & Adaptive GA** — new effort levels generally available; 30% promotional discount through Dec 31; default shifts from Balanced to Adaptive on Jan 14 | [opentools.ai](https://opentools.ai/news/ai-tool-updates-december-15-pm-copilot-code-review-max-adaptive) |
+| 2026/12/16 | **Claude Code v2.1.346** — bug fixes and reliability improvements; nine releases in Dec covering review rules, account switching, workflow recovery, worktree cleanup | [code.claude.com](https://code.claude.com/docs/en/changelog) |
 | 2026/12/10 | **Claude Duet GA** — left research preview; available to Pro/Max/Ultra/Team in 150+ countries; no waitlist; runs on Opus 5.5; Enterprise private beta via sales; Team plans default-on Dec 17 | [claude.com](https://claude.com/changelog/claude-duet-out-of-research-preview) |
 | 2026/12/01 | **Copilot Fusion 30% promotional discount ended** — all paid Copilot plans now billed at standard per-token AI Credit rates; Gemini 4 Argon/Carbon promos also ended | [theoptimist.news](https://theoptimist.news/github-microsoft-copilot-december-1-billing-changes/) |
 | 2026/11/30 | **Anthropic delays next frontier model training to Jan 2027** — Dario Amodei essay pushes back pretraining; covers new generation, not existing Claude models; no model name or launch date announced | [applescoop.org](https://applescoop.org/story/anthropic-delays-next-claude-model-opus-5-6-pace-frontier-what-we-know) |

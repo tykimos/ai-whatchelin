@@ -78,7 +78,7 @@
 <a href="https://github.com/tykimos/ai-whatchelin/issues"><img src="https://img.shields.io/github/issues/tykimos/ai-whatchelin?style=for-the-badge&label=Issues" alt="Issues"></a>
 <a href="https://github.com/tykimos/ai-whatchelin/pulls"><img src="https://img.shields.io/github/issues-pr/tykimos/ai-whatchelin?style=for-the-badge&label=PRs" alt="PRs"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License"></a>
-<img src="https://img.shields.io/badge/팩트체크-2026.12.18-brightgreen?style=for-the-badge" alt="Fact Check">
+<img src="https://img.shields.io/badge/팩트체크-2026.12.19-brightgreen?style=for-the-badge" alt="Fact Check">
 <img src="https://img.shields.io/badge/도구_수-46+-orange?style=for-the-badge" alt="Tools">
 
 </td>
@@ -2857,7 +2857,7 @@ xychart-beta
 
 <p align="center">
   <img src="https://img.shields.io/badge/●_Claude_Code-99―-27AE60?style=flat-square" alt="Claude Code">
-  <img src="https://img.shields.io/badge/●_Cursor-37↑-E74C3C?style=flat-square" alt="Cursor">
+  <img src="https://img.shields.io/badge/●_Cursor-39↑-E74C3C?style=flat-square" alt="Cursor">
   <img src="https://img.shields.io/badge/●_GH_Copilot-99―-27AE60?style=flat-square" alt="GH Copilot">
   <img src="https://img.shields.io/badge/●_Windsurf-89―-3498DB?style=flat-square" alt="Windsurf">
   <img src="https://img.shields.io/badge/●_Codex_CLI-99―-27AE60?style=flat-square" alt="Codex CLI">
@@ -2865,7 +2865,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-18 하이라이트:** 🚨 Copilot 코드 리뷰 Max·Adaptive GA 전환 + 12/31까지 30% 할인. OpenAI, ChatGPT·Codex 사용량 통합 풀 전환. MAI-Code-1.1-Flash 오늘 퇴역 — MAI Code 2 Flash로 교체. Claude Code 음성 베타 롤아웃 중. GPT-5.6 Sol·Terra D-5(12/23). Jules D-13(12/31). Grok Build(구 Cursor) 37로 상승.
+> **2026-12-19 하이라이트:** 🚨 GPT-5.6 Sol·Terra D-4(12/23). Copilot 코드 리뷰 30% 할인 잔여 12일(12/31). Jules D-12 완전 종료(12/31). Copilot 기본 리뷰 1/14 Adaptive 전환 예정. Claude Code v2.1.346 — 버그 수정·안정성 개선. Grok Build(구 Cursor) 39로 상승.
 
 ---
 
@@ -3531,6 +3531,9 @@ AI 도구 시장은 매주 바뀝니다. 정보가 오래됐거나 새 도구가
 | 2026/12/14 | **ChatGPT Chat/Work 탭 통합** — 별도 Chat·Work 탭 제거; 복잡한 작업 시 ChatGPT가 Instant에서 고성능 추론으로 자동 전환 | [help.openai.com](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
 | 2026/12/16 | **ChatGPT + Codex 사용량 통합** — ChatGPT와 Codex가 하나의 사용량 한도 공유; Plus/Pro/Business 모바일·웹·데스크톱 롤아웃 중; Codex는 데스크톱 앱 내 별도 경험 유지 | [help.openai.com](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
 | 2026/12/16 | **Codex CLI v0.178.0** — GPT-6.3 Astra 기본 모델 적용(적격 계정); /plugins Cloud 검색; 설치된 ChatGPT 플러그인 자동완성 | [releasebot.io](https://releasebot.io/updates/openai/codex) |
+| 2026/12/18 | **MAI-Code-1.1-Flash Copilot에서 퇴역** — 모든 GitHub Copilot 환경에서 제거; MAI Code 2 Flash가 Microsoft 기본 코딩 모델로 대체 | [github.blog](https://github.blog/changelog/) |
+| 2026/12/18 | **Copilot 코드 리뷰 Max·Adaptive GA** — 새 리뷰 수준 정식 출시; 12월 31일까지 30% 할인; 1월 14일 기본값 Balanced→Adaptive 변경 예정 | [opentools.ai](https://opentools.ai/news/ai-tool-updates-december-15-pm-copilot-code-review-max-adaptive) |
+| 2026/12/16 | **Claude Code v2.1.346** — 버그 수정 및 안정성 개선; 12월 중 9회 릴리스로 리뷰 규칙·계정 전환·워크플로 복구·워크트리 정리 등 개선 | [code.claude.com](https://code.claude.com/docs/en/changelog) |
 | 2026/12/10 | **Claude Duet 정식 출시** — 리서치 프리뷰 종료; Pro/Max/Ultra/Team 150개국 이상 사용 가능; 대기 명단 없음; Opus 5.5 기반 실행; Enterprise 프라이빗 베타(영업팀 통해); Team 플랜 12/17 기본 활성화 | [claude.com](https://claude.com/changelog/claude-duet-out-of-research-preview) |
 | 2026/12/01 | **Copilot Fusion 30% 프로모 할인 종료** — 모든 유료 Copilot 플랜 표준 토큰당 AI 크레딧 단가 적용; Gemini 4 Argon·Carbon 프로모도 종료 | [theoptimist.news](https://theoptimist.news/github-microsoft-copilot-december-1-billing-changes/) |
 | 2026/11/30 | **Anthropic 차기 프론티어 모델 훈련 2027년 1월 연기** — Dario Amodei 에세이, 차세대 사전훈련 연기; 기존 Claude 모델과 무관; 모델명·출시일 미공개 | [applescoop.org](https://applescoop.org/story/anthropic-delays-next-claude-model-opus-5-6-pace-frontier-what-we-know) |

@@ -2895,7 +2895,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-20 Highlight:** 🚨 GPT-5.6 Sol/Terra D-3 (12/23). Claude Code v2.1.353 — MCP Skills GA. Copilot GPT-6.3 Astra rolling out. Copilot code review 30% discount — 11 days left (12/31). Jules D-11 full shutdown (12/31). Grok Build (ex-Cursor) climbs to 41.
+> **2026-12-20 Highlight:** 🚨 GPT-5.6 Sol/Terra D-3 (12/23). GPT-6.3 Astra 24hr persistent mode live in Codex. Claude Code v2.1.353 — MCP Skills GA. Anthropic delays next frontier model training to Jan. Copilot GPT-6.3 Astra GA + MAI-Code swap. Jules D-11 (12/31). Grok Build (ex-Cursor) climbs to 41.
 
 ---
 

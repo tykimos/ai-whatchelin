@@ -2865,7 +2865,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-20 하이라이트:** 🚨 GPT-5.6 Sol·Terra D-3(12/23). Claude Code v2.1.353 — MCP Skills 정식 출시. Copilot GPT-6.3 Astra 순차 배포 중. Copilot 코드 리뷰 30% 할인 잔여 11일(12/31). Jules D-11 완전 종료(12/31). Grok Build(구 Cursor) 41로 상승.
+> **2026-12-20 하이라이트:** 🚨 GPT-5.6 Sol·Terra D-3(12/23). GPT-6.3 Astra 24시간 퍼시스턴트 모드 가동. Claude Code v2.1.353 — MCP Skills GA. Anthropic 차세대 모델 훈련 1월 연기. Copilot GPT-6.3 Astra GA + MAI-Code 교체. Jules D-11(12/31). Grok Build(구 Cursor) 41로 상승.
 
 ---
 

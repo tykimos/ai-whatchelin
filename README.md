@@ -78,7 +78,7 @@ Popularity scores are recorded daily, keeping the **daily competition chart** au
 <a href="https://github.com/tykimos/ai-whatchelin/issues"><img src="https://img.shields.io/github/issues/tykimos/ai-whatchelin?style=for-the-badge&label=Issues" alt="Issues"></a>
 <a href="https://github.com/tykimos/ai-whatchelin/pulls"><img src="https://img.shields.io/github/issues-pr/tykimos/ai-whatchelin?style=for-the-badge&label=PRs" alt="PRs"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License"></a>
-<img src="https://img.shields.io/badge/Fact_Check-2026.12.20-brightgreen?style=for-the-badge" alt="Fact Check">
+<img src="https://img.shields.io/badge/Fact_Check-2026.12.21-brightgreen?style=for-the-badge" alt="Fact Check">
 <img src="https://img.shields.io/badge/Tools-46+-orange?style=for-the-badge" alt="Tools">
 
 </td>
@@ -2873,11 +2873,11 @@ Enterprise Security= Tabnine + Amazon Q                          = $58/user/mo
 ```mermaid
 xychart-beta
     title "Vibe Coder Tool Daily Popularity (Last 14 Days)"
-    x-axis ["12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17", "12-18", "12-19", "12-20"]
+    x-axis ["12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17", "12-18", "12-19", "12-20", "12-21"]
     y-axis "Popularity Score" 1 --> 100
     line "Claude Code" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "GH Copilot" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
-    line "Cursor" [15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41]
+    line "Cursor" [17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]
     line "Windsurf" [89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89]
     line "Codex CLI" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "Gemini CLI" [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
@@ -2887,7 +2887,7 @@ xychart-beta
 
 <p align="center">
   <img src="https://img.shields.io/badge/●_Claude_Code-99―-27AE60?style=flat-square" alt="Claude Code">
-  <img src="https://img.shields.io/badge/●_Cursor-41↑-E74C3C?style=flat-square" alt="Cursor">
+  <img src="https://img.shields.io/badge/●_Cursor-43↑-E74C3C?style=flat-square" alt="Cursor">
   <img src="https://img.shields.io/badge/●_GH_Copilot-99―-27AE60?style=flat-square" alt="GH Copilot">
   <img src="https://img.shields.io/badge/●_Windsurf-89―-3498DB?style=flat-square" alt="Windsurf">
   <img src="https://img.shields.io/badge/●_Codex_CLI-99―-27AE60?style=flat-square" alt="Codex CLI">
@@ -2895,7 +2895,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-20 Highlight:** 🚨 GPT-5.6 Sol/Terra D-3 (12/23). GPT-6.3 Astra 24hr persistent mode live in Codex. Claude Code v2.1.353 — MCP Skills GA. Anthropic delays next frontier model training to Jan. Copilot GPT-6.3 Astra GA + MAI-Code swap. Jules D-11 (12/31). Grok Build (ex-Cursor) climbs to 41.
+> **2026-12-21 Highlight:** 🚨 GPT-5.6 Sol/Terra D-2 (12/23) — last weekend to test. Jules D-10 (12/31). Copilot review 30% discount D-11. Grok Build (ex-Cursor) climbs to 43, day 13 of recovery. Year-end migration deadlines converge this weekend.
 
 ---
 
@@ -3359,7 +3359,7 @@ The AI tools market changes every week. If information is outdated or a new tool
 ---
 
 
-### Fact Check Log (2026-12-20)
+### Fact Check Log (2026-12-21)
 
 All pricing information has been directly verified from each service's official website.
 

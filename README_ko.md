@@ -1733,6 +1733,7 @@ timeline
          : ChatGPT + Codex 사용량 통합 — Plus/Pro/Business 공유 한도 롤아웃 (12/16)
          : Sonnet 4.6 D-1 — Claude Code 마지막 날, 12/17 제거 (12/16)
          : Codex CLI v0.178.0 — GPT-6.3 Astra 적격 계정 기본 모델 (12/16)
+         : Claude Opus 5.6 + Sonnet 5.6 출시 — 가격 동결($4/$20, $2/$10/MTok), Sonnet 5.6 무료 기본, 1/3까지 2x 홀리데이 부스트, 새 안전장치(바이오/사이버/암호/LLM 사전훈련), 3D Builds (12/21)
 ```
 
 ### 바이브코더들이 실제로 쓰는 조합
@@ -2865,7 +2866,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-22 하이라이트:** 🚨 GPT-5.6 Sol·Terra D-1(12/23) — 퇴장 하루 전. Jules D-9(12/31). Copilot 리뷰 30% 할인 D-9. Grok Build(구 Cursor) 45로 상승, 회복 14일차. 내일이 GPT-5.6 마이그레이션 D-Day다.
+> **2026-12-22 하이라이트:** 🚀 Claude Opus 5.6 + Sonnet 5.6 출시(12/21) — 가격 동결, Sonnet 5.6 무료 기본, 1/3까지 2x 홀리데이 부스트. 🚨 GPT-5.6 Sol·Terra D-1(12/23) — 퇴장 하루 전. Jules D-9(12/31). Grok Build 45, 회복 14일차.
 
 ---
 
@@ -3533,6 +3534,7 @@ AI 도구 시장은 매주 바뀝니다. 정보가 오래됐거나 새 도구가
 | 2026/12/16 | **Codex CLI v0.178.0** — GPT-6.3 Astra 기본 모델 적용(적격 계정); /plugins Cloud 검색; 설치된 ChatGPT 플러그인 자동완성 | [releasebot.io](https://releasebot.io/updates/openai/codex) |
 | 2026/12/18 | **MAI-Code-1.1-Flash Copilot에서 퇴역** — 모든 GitHub Copilot 환경에서 제거; MAI Code 2 Flash가 Microsoft 기본 코딩 모델로 대체 | [github.blog](https://github.blog/changelog/) |
 | 2026/12/18 | **Copilot 코드 리뷰 Max·Adaptive GA** — 새 리뷰 수준 정식 출시; 12월 31일까지 30% 할인; 1월 14일 기본값 Balanced→Adaptive 변경 예정 | [opentools.ai](https://opentools.ai/news/ai-tool-updates-december-15-pm-copilot-code-review-max-adaptive) |
+| 2026/12/21 | **Claude Opus 5.6 + Sonnet 5.6 출시** — 5.5와 동일 가격(Opus $4/$20/MTok, Sonnet $2/$10/MTok); Sonnet 5.6 무료 기본 모델; 12/21~1/3 2x 홀리데이 부스트; 3D Builds 아티팩트 타입; 바이오/사이버/암호/LLM 사전훈련 쿼리 구형 모델 리다이렉트; Opus 5.6 LLM 사전훈련 연구 제한 최초 모델; Claude Platform·AWS·Google Cloud·Microsoft Foundry 사용 가능 | [yahoo.com](https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html) |
 | 2026/12/16 | **Claude Code v2.1.346** — 버그 수정 및 안정성 개선; 12월 중 9회 릴리스로 리뷰 규칙·계정 전환·워크플로 복구·워크트리 정리 등 개선 | [code.claude.com](https://code.claude.com/docs/en/changelog) |
 | 2026/12/10 | **Claude Duet 정식 출시** — 리서치 프리뷰 종료; Pro/Max/Ultra/Team 150개국 이상 사용 가능; 대기 명단 없음; Opus 5.5 기반 실행; Enterprise 프라이빗 베타(영업팀 통해); Team 플랜 12/17 기본 활성화 | [claude.com](https://claude.com/changelog/claude-duet-out-of-research-preview) |
 | 2026/12/01 | **Copilot Fusion 30% 프로모 할인 종료** — 모든 유료 Copilot 플랜 표준 토큰당 AI 크레딧 단가 적용; Gemini 4 Argon·Carbon 프로모도 종료 | [theoptimist.news](https://theoptimist.news/github-microsoft-copilot-december-1-billing-changes/) |

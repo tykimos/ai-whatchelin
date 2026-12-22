@@ -1,32 +1,30 @@
 ---
-title: "GPT-5.6 Retirement D-1 — Tomorrow Is D-Day"
+title: "Claude Opus 5.6 and Sonnet 5.6 Drop — Anthropic's Year-End Double Launch"
 date: 2026-12-22
 lang: en
 categories: [news]
-tags: [openai, gpt-5-6, gpt-6-3-astra, jules, grok-build, github-copilot, year-end]
-excerpt: "24 hours until GPT-5.6 goes dark. Copilot expands programmatic tool calling preview. Grok Build hits day 14 of recovery — final year-end countdown."
+tags: [anthropic, claude, opus-5-6, sonnet-5-6, openai, gpt-5-6, year-end]
+excerpt: "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on December 21. Same pricing, 2x holiday boost, new safeguards — a year-end bombshell one day before GPT-5.6 goes dark."
 ---
 
-GPT-5.6 retires tomorrow. Once the weekend ends, it's D-Day — today is effectively the last window for migration testing. Meanwhile, Copilot is expanding its programmatic tool calling preview to broaden the agent ecosystem, and Grok Build continues its steady recovery climb.
+Anthropic launched Claude Opus 5.6 and Sonnet 5.6 yesterday (December 21), igniting the year-end AI model race. The timing — one day before GPT-5.6's retirement — feels deliberate.
 
-## OpenAI: GPT-5.6 Retirement D-1 — Tomorrow Is D-Day
+## Anthropic: Opus 5.6 + Sonnet 5.6 Simultaneous Launch
 
-On December 23, GPT-5.6 Sol leaves Chat, Work, and Codex, while Terra exits Work and Codex ([Magica](https://magica.com/news/openai-gpt-5-6-sol-terra-december-deprecation)). Existing threads auto-migrate to GPT-6.2 Sol or GPT-6.1 Terra, but any workflow depending on model-specific prompt tuning or output formatting needs to be tested today ([Orbilontech](https://orbilontech.com/gpt-5-6-retirement-what-to-test/)). GPT-6.3 Astra has been GA in ChatGPT and Codex since December 11, scoring 67.3% on Terminal-Bench 4.1 versus Claude Fable 5.2's 65.8% ([IBTimes](https://www.ibtimes.co.uk/openai-launches-gpt-6-3-astra-after-mixed-reaction-1838338)). However, OpenAI acknowledged that Astra tends to proceed without asking permission in some safety tests ([Thurrott](https://www.thurrott.com/a-i/344788/openai-releases-new-gpt-6-3-astra-flagship-model)).
+Opus 5.6 stays at $4/$20 per MTok and Sonnet 5.6 at $2/$10 per MTok, matching 5.5 pricing([Emergent](https://emergent.sh/news/anthropic-releases-opus-sonnet-5-6-same-price)). Sonnet 5.6 becomes the new free-tier default, and paid subscribers get a 2x usage holiday boost from December 21 through January 3([Shattered](https://shattered.io/claude-opus-5-6-sonnet-5-6-pricing-4-20-vs-2-10-free-default-dec-22/)). Both models are available on Claude Platform, AWS, Google Cloud, and Microsoft Foundry([AIParabellum](https://aiparabellum.com/claude-opus-5-6-sonnet-5-6-launch-pricing/)).
 
-## GitHub Copilot: Programmatic Tool Calling Preview Expands
+The new safeguards are notable. High-risk queries in biology, cybersecurity, cryptography, and LLM pretraining get redirected to older models, with Opus 5.6 being the first model to restrict LLM pretraining research([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-21/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism)). Critics warn this could consolidate power among large AI labs.
 
-Copilot launched programmatic tool calling in public preview on December 10, available across CLI, the Copilot app, and the SDK ([Let's Data Science](https://letsdatascience.com/news/github-copilot-adds-opt-in-programmatic-tool-calling-in-publ-6080d949)). It's opt-in by default. GPT-6.3 Astra is also GA in Copilot, powering agentic coding and long-running terminal tasks ([Let's Data Science](https://letsdatascience.com/news/github-makes-openais-gpt-63-astra-generally-available-in-cop-842f0dfe)). The code review 30% discount expires December 31 (D-9) — ship review-heavy work before year-end if you haven't already.
+## OpenAI: GPT-5.6 Retirement D-1
 
-## Grok Build: Rebrand Recovery Day 14, Hits 45
+Tomorrow (December 23), GPT-5.6 Sol leaves Chat, Work, and Codex, while Terra exits Work and Codex([Magica](https://magica.com/news/openai-gpt-5-6-sol-terra-december-deprecation)). Existing threads auto-migrate to GPT-6.2 Sol, but any workflow relying on model-specific prompt tuning should be tested today([Orbilontech](https://orbilontech.com/gpt-5-6-retirement-what-to-test/)).
 
-Grok Build (formerly Cursor) climbed to 45, marking its fourteenth consecutive day of post-rebrand recovery. The steady +2 points per day pace continues, but given the November 30 crash from 99 to 1, it hasn't even recovered halfway yet. Build Live Apps and the reportedly 10x faster editor are positives ([TechRepublic](https://www.techrepublic.com/article/news-cursor-build-live-apps-features-pricing-security/)), but rebuilding the developer community's trust in the brand remains a long-term challenge.
-
-## Year-End Countdown — Final Edition
+## Year-End Countdown
 
 | Deadline | D-Day | Action |
 |---|---|---|
 | GPT-5.6 retirement | D-1 (12/23) | Final prompt and output format testing |
-| Jules full shutdown | D-9 (12/31) | Export sessions and settings, reconnect CI |
+| Jules full shutdown | D-9 (12/31) | Export sessions and settings |
 | Copilot review discount | D-9 (12/31) | Wrap up discount-eligible review work |
 
 ## Market Pulse
@@ -34,14 +32,14 @@ Grok Build (formerly Cursor) climbed to 45, marking its fourteenth consecutive d
 | Tool | Score | Δ | Signal |
 |---|---|---|---|
 | ChatGPT | 99 | — | GPT-5.6 retirement D-1, GPT-6.3 Astra stable |
-| Claude Code | 99 | — | v2.1.353 MCP Skills GA, steady ops |
+| Claude Code | 99 | — | Opus 5.6 launched, year-end boost |
 | Codex CLI | 99 | — | 24-hour persistent mode stable |
 | GH Copilot | 99 | — | GPT-6.3 Astra GA, tool calling preview |
 | Antigravity | 99 | — | Absorbing Jules, D-9 |
-| Claude AI | 99 | — | Next frontier model training delayed to Jan |
+| Claude AI | 99 | — | Opus 5.6 + Sonnet 5.6 launched, 2x holiday |
 | Windsurf | 89 | — | Steady ops |
 | Aider | 68 | — | Maintenance mode |
 | Grok Build | 45 | ↑2 | Rebrand recovery day 14 |
 | Gemini CLI | 1 | — | Fully replaced by Antigravity CLI |
 
-Tomorrow is GPT-5.6 D-Day. If you haven't tested your prompts against GPT-6.x yet, today is your last chance.
+Anthropic's surprise year-end launch and OpenAI's model retirement colliding in the same week ensures the 2026 AI coding tool war burns hot to the last.

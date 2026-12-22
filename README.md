@@ -1733,6 +1733,7 @@ timeline
          : ChatGPT + Codex unified usage pool — shared allowance rolling out Plus/Pro/Business (Dec 16)
          : Sonnet 4.6 D-1 — last day in Claude Code, removed Dec 17 (Dec 16)
          : Codex CLI v0.178.0 — GPT-6.3 Astra default for eligible accounts (Dec 16)
+         : Claude Opus 5.6 + Sonnet 5.6 launched — same pricing ($4/$20, $2/$10/MTok), Sonnet 5.6 free default, 2x holiday usage through Jan 3, new safeguards (bio/cyber/crypto/LLM pretraining), 3D Builds (Dec 21)
 ```
 
 ### Tool Combinations Vibe Coders Actually Use
@@ -2895,7 +2896,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-22 Highlight:** 🚨 GPT-5.6 Sol/Terra D-1 (12/23) — final day before retirement. Jules D-9 (12/31). Copilot review 30% discount D-9. Grok Build (ex-Cursor) climbs to 45, day 14 of recovery. Tomorrow is D-Day for GPT-5.6 migration.
+> **2026-12-22 Highlight:** 🚀 Claude Opus 5.6 + Sonnet 5.6 launched (12/21) — same pricing, Sonnet 5.6 free default, 2x holiday boost through Jan 3. 🚨 GPT-5.6 Sol/Terra D-1 (12/23) — final day before retirement. Jules D-9 (12/31). Grok Build 45, recovery day 14.
 
 ---
 
@@ -3576,6 +3577,7 @@ All pricing information has been directly verified from each service's official 
 | 2026/12/16 | **Codex CLI v0.178.0** — GPT-6.3 Astra default for eligible accounts; /plugins search in Cloud; autocomplete for installed ChatGPT plugins | [releasebot.io](https://releasebot.io/updates/openai/codex) |
 | 2026/12/18 | **MAI-Code-1.1-Flash deprecated from Copilot** — removed from all GitHub Copilot experiences; MAI Code 2 Flash takes over as Microsoft's default coding model | [github.blog](https://github.blog/changelog/) |
 | 2026/12/18 | **Copilot code review Max & Adaptive GA** — new effort levels generally available; 30% promotional discount through Dec 31; default shifts from Balanced to Adaptive on Jan 14 | [opentools.ai](https://opentools.ai/news/ai-tool-updates-december-15-pm-copilot-code-review-max-adaptive) |
+| 2026/12/21 | **Claude Opus 5.6 + Sonnet 5.6 launched** — same pricing as 5.5 (Opus $4/$20/MTok, Sonnet $2/$10/MTok); Sonnet 5.6 new free-tier default; 2x holiday usage boost Dec 21–Jan 3; 3D Builds artifact type; new safeguards redirect bio/cyber/crypto/LLM-pretraining queries to older models; Opus 5.6 first model to restrict LLM pretraining research; available on Claude Platform, AWS, Google Cloud, Microsoft Foundry | [yahoo.com](https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html) |
 | 2026/12/16 | **Claude Code v2.1.346** — bug fixes and reliability improvements; nine releases in Dec covering review rules, account switching, workflow recovery, worktree cleanup | [code.claude.com](https://code.claude.com/docs/en/changelog) |
 | 2026/12/10 | **Claude Duet GA** — left research preview; available to Pro/Max/Ultra/Team in 150+ countries; no waitlist; runs on Opus 5.5; Enterprise private beta via sales; Team plans default-on Dec 17 | [claude.com](https://claude.com/changelog/claude-duet-out-of-research-preview) |
 | 2026/12/01 | **Copilot Fusion 30% promotional discount ended** — all paid Copilot plans now billed at standard per-token AI Credit rates; Gemini 4 Argon/Carbon promos also ended | [theoptimist.news](https://theoptimist.news/github-microsoft-copilot-december-1-billing-changes/) |

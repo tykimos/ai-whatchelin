@@ -1,31 +1,34 @@
 ---
-title: "GPT-5.6 Sol Retires Today — OpenAI's Generational Model Swap Is Live"
+title: "GPT-5.6 Sol Exits Today as Claude Code Quietly Crowns Opus 5.6"
 date: 2026-12-23
 lang: en
 categories: [news]
-tags: [openai, gpt-5-6, gpt-6-2, retirement, anthropic, claude, github-copilot]
-excerpt: "GPT-5.6 Sol officially leaves ChatGPT, Work, and Codex today. GPT-6.2 Sol takes over as the default — an era ends."
+tags: [openai, gpt-5-6, gpt-6-2, retirement, anthropic, claude-code, opus-5-6, github-copilot]
+excerpt: "GPT-5.6 Sol is officially gone from ChatGPT. Meanwhile, Claude Code v2.1.354 makes Opus 5.6 its default model — a new era begins."
 ---
 
-Today is D-Day for GPT-5.6 Sol. As announced on November 23, OpenAI is removing GPT-5.6 Sol from ChatGPT Chat, Work, and Codex, and Terra from Work and Codex([OpenAI Community](https://community.openai.com/t/deprecation-notice-upcoming-model-shutdowns-in-2026/1379553)). GPT-6.2 Sol becomes the Chat tab default, with Luna the sole 5.6-era survivor in Work and Codex([AndroidHeadlines](https://www.androidheadlines.com/2026/11/openai-rolls-out-gpt-6-2-sol-retires-gpt-5-6.html)).
+Two big shifts happened at once today. OpenAI pulled GPT-5.6 Sol on schedule, completing a generational model swap, while Anthropic quietly promoted Opus 5.6 to Claude Code's default model.
 
-## OpenAI: GPT-5.6 Retirement D-Day
+## OpenAI: GPT-5.6 Sol Gone After Just 167 Days
 
-User pushback has been vocal. On Reddit and the OpenAI Community forum, many users argue GPT-5.6 Sol was superior for writing and cybersecurity analysis([OpenAI Community](https://community.openai.com/t/please-dont-retire-gpt-5-6-sol/1420807)). Existing conversation threads auto-migrate to GPT-6.2 Sol, but any workflow relying on model-specific prompt tuning may break starting today([Orbilontech](https://orbilontech.com/gpt-5-6-retirement-what-to-test/)). API access remains unconfirmed, adding to developer confusion([Emergent](https://emergent.sh/news/gpt-5-6-sol-deprecating-december-23-2026-what)).
+As announced on November 23, OpenAI removed GPT-5.6 Sol from ChatGPT Chat, Work, and Codex, along with Terra from Work and Codex([OpenAI Community](https://community.openai.com/t/deprecation-notice-upcoming-model-shutdowns-in-2026/1379553)). GPT-6.2 Sol is now the Chat tab default, with Luna the sole 5.6-era survivor in Work and Codex([AndroidHeadlines](https://www.androidheadlines.com/2026/11/openai-rolls-out-gpt-6-2-sol-retires-gpt-5-6.html)).
 
-## Anthropic: Claude Holiday Boost Day 3
+Community reactions are fierce. One user posted "Goodbye GPT-5.6 Sol — and Goodbye, OpenAI," saying the retirement removes their last reason to stay([OpenAI Community](https://community.openai.com/t/goodbye-gpt-5-6-sol-and-goodbye-openai/1421932)). Others questioned the "retire two generations back" policy that gave GPT-5.6 just 167 days from launch to shutdown([OpenAI Community](https://community.openai.com/t/last-time-it-was-gpt-4o-this-time-it-s-gpt-5-6-next-time-it-could-be-the-model-you-use/1422912)). Users who preferred GPT-5.6 for writing and cybersecurity analysis are demanding at least a legacy opt-in for paying subscribers([OpenAI Community](https://community.openai.com/t/please-dont-retire-gpt-5-6-sol/1420807)).
 
-The 2x usage holiday boost for Claude Opus 5.6 and Sonnet 5.6 subscribers enters its third day (runs through January 3)([Shattered](https://shattered.io/claude-opus-5-6-sonnet-5-6-pricing-4-20-vs-2-10-free-default-dec-22/)). Claude Code v2.1.353 also shipped MCP server skills as GA, strengthening its agentic capabilities([Havoptic](https://www.havoptic.com/r/claude-code-2.1.353)).
+## Claude Code: v2.1.354 Makes Opus 5.6 the Default
 
-## GitHub Copilot: Fusion Discount D-8
+Claude Code v2.1.354 hit npm around December 22([labmemo](https://labmemo.com/claude-code-v2-1-354-opus56-sonnet56-default-2026-12/)). The headline change: Opus 5.6 (claude-opus-5-6) and Sonnet 5.6 are now the default models([Havoptic](https://www.havoptic.com/r/claude-code-2.1.354)). The update brings 1M token context and $4/$20 per million token pricing, plus connector file transfer support. With the 2x holiday usage boost running through January 3([Shattered](https://shattered.io/claude-opus-5-6-sonnet-5-6-pricing-4-20-vs-2-10-free-default-dec-22/)), this is the perfect time to test-drive Opus 5.6.
 
-GPT-6.3 Astra continues stable GA operations, with the 30% Fusion model discount ending December 31([LetDataScience](https://letsdatascience.com/news/github-makes-openais-gpt-63-astra-generally-available-in-cop-842f0dfe)). Teams are rushing to maximize the discount before year-end.
+## GitHub Copilot: Code Review Billing Change in D-7
+
+GPT-6.3 Astra GA is running smoothly, but org admins need to watch the December 30 billing change. Starting that date, Copilot code review costs for licensed members will default to organization billing([GitHub Blog](https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization)). To keep the current member-pays behavior, go to org Settings > Copilot > Policies and select "Member" before the deadline. The Fusion model 30% discount also ends December 31([LetDataScience](https://letsdatascience.com/news/github-makes-openais-gpt-63-astra-generally-available-in-cop-842f0dfe)).
 
 ## Year-End Countdown
 
 | Deadline | D-Day | Action |
 |---|---|---|
 | GPT-5.6 retirement | **Today** (12/23) | Verify workflow transitions |
+| Copilot code review billing | D-7 (12/30) | Check org billing settings |
 | Jules full shutdown | D-8 (12/31) | Export sessions and settings |
 | Copilot Fusion discount | D-8 (12/31) | Finish discount-eligible work |
 
@@ -34,9 +37,9 @@ GPT-6.3 Astra continues stable GA operations, with the 30% Fusion model discount
 | Tool | Score | Δ | Signal |
 |---|---|---|---|
 | ChatGPT | 99 | — | GPT-5.6 D-Day, GPT-6.2 Sol now default |
-| Claude Code | 99 | — | Opus 5.6 day 3, MCP skills GA |
+| Claude Code | 99 | — | v2.1.354 Opus 5.6 default, MCP skills GA |
 | Codex CLI | 99 | — | 24-hour persistent mode stable |
-| GH Copilot | 99 | — | GPT-6.3 Astra GA, Fusion discount D-8 |
+| GH Copilot | 99 | — | GPT-6.3 Astra GA, code review billing D-7 |
 | Antigravity | 99 | — | Absorbing Jules, D-8 |
 | Claude AI | 99 | — | 2x holiday boost day 3 |
 | Windsurf | 89 | — | Steady ops |
@@ -44,4 +47,4 @@ GPT-6.3 Astra continues stable GA operations, with the 30% Fusion model discount
 | Cursor | 47 | ↑2 | Post-SpaceX recovery continues |
 | Gemini CLI | 1 | — | Fully replaced by Antigravity CLI |
 
-GPT-5.6's retirement isn't just a model swap — it's a reminder of the vendor lock-in risk every developer building on proprietary AI faces.
+OpenAI's accelerating model retirement cycle — just 167 days for GPT-5.6 — is pushing users to question vendor lock-in. Meanwhile, Anthropic is quietly strengthening its position by making each new model the default. With billing changes and discount expirations piling up before year-end, admins have a full checklist to get through this week.

@@ -2881,7 +2881,7 @@ xychart-beta
     y-axis "Popularity Score" 1 --> 100
     line "Claude Code" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "GH Copilot" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
-    line "Cursor" [21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 45, 47]
+    line "Cursor" [21, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43, 45, 49]
     line "Windsurf" [89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89]
     line "Codex CLI" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "Gemini CLI" [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
@@ -2891,7 +2891,7 @@ xychart-beta
 
 <p align="center">
   <img src="https://img.shields.io/badge/●_Claude_Code-99―-27AE60?style=flat-square" alt="Claude Code">
-  <img src="https://img.shields.io/badge/●_Cursor-47↑-E74C3C?style=flat-square" alt="Cursor">
+  <img src="https://img.shields.io/badge/●_Cursor-49↑-E74C3C?style=flat-square" alt="Cursor">
   <img src="https://img.shields.io/badge/●_GH_Copilot-99―-27AE60?style=flat-square" alt="GH Copilot">
   <img src="https://img.shields.io/badge/●_Windsurf-89―-3498DB?style=flat-square" alt="Windsurf">
   <img src="https://img.shields.io/badge/●_Codex_CLI-99―-27AE60?style=flat-square" alt="Codex CLI">
@@ -2899,7 +2899,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-23 Highlight:** 🚨 GPT-5.6 Sol/Terra retire TODAY — GPT-6.2 Sol now ChatGPT default. Test workflows now. 🚀 Claude 2x holiday boost day 3 (through Jan 3). Copilot Fusion 30% off ends D-8 (12/31). Jules D-8 (12/31). Cursor 47, recovery day 15.
+> **2026-12-23 Highlight:** 🚨 GPT-5.6 Sol/Terra retire TODAY — GPT-6.2 Sol now ChatGPT default. Test workflows now. 🚀 Claude 2x holiday boost day 3 (through Jan 3). Copilot Fusion 30% off ends D-8 (12/31). Jules D-8 (12/31). Cursor 49, recovery day 15.
 
 ---
 

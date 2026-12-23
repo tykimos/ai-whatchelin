@@ -48,7 +48,7 @@ GPT-6.3 Astra GA is running smoothly, but org admins need to watch the December 
 | Claude AI | 99 | — | 2x holiday boost day 3 |
 | Windsurf | 89 | — | Steady ops |
 | Aider | 68 | — | Maintenance mode |
-| Cursor | 47 | ↑2 | Post-SpaceX recovery continues |
+| Cursor | 49 | ↑4 | Post-SpaceX recovery accelerating |
 | Gemini CLI | 1 | — | Fully replaced by Antigravity CLI |
 
-OpenAI's accelerating model retirement cycle — just 167 days for GPT-5.6 — is pushing users to question vendor lock-in. Meanwhile, Anthropic is quietly strengthening its position by making each new model the default. With billing changes and discount expirations piling up before year-end, admins have a full checklist to get through this week.
+OpenAI's accelerating model retirement cycle — just 167 days for GPT-5.6 — is pushing users to question vendor lock-in. Meanwhile, Anthropic is quietly strengthening its position by making each new model the default and graduating MCP skills to general availability in v2.1.353([Remio](https://www.remio.ai/articles/claude-code-v2-1-353-makes-mcp-skills-generally-available)). A Black Duck study reports AI coding adoption has hit 97% among enterprise engineers, while governance trails at just 30%([TheAIEngineer](https://theaiengineer.substack.com/p/ai-coding-tools-what-changed-in-the)). With billing changes and discount expirations piling up before year-end, admins have a full checklist to get through this week.

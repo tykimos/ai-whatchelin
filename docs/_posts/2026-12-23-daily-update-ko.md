@@ -48,7 +48,7 @@ GPT-6.3 Astra GA 운영은 순항 중이지만, 조직 관리자들은 12월 30�
 | Claude AI | 99 | — | 2x 홀리데이 부스트 3일차 |
 | Windsurf | 89 | — | 안정 운영 |
 | Aider | 68 | — | 유지보수 모드 |
-| Cursor | 47 | ↑2 | SpaceX 인수 후 회복세 지속 |
+| Cursor | 49 | ↑4 | SpaceX 인수 후 회복세 가속 |
 | Gemini CLI | 1 | — | Antigravity CLI로 완전 대체 |
 
-OpenAI의 모델 퇴장 주기가 점점 빨라지는 가운데, Anthropic은 새 모델을 기본값으로 밀어넣으며 존재감을 키우고 있다. 연말까지 주의해야 할 과금·정책 변경이 산적해 있으니 관리자들은 체크리스트를 확인하자.
+OpenAI의 모델 퇴장 주기가 점점 빨라지는 가운데, Anthropic은 새 모델을 기본값으로 밀어넣고 v2.1.353에서 MCP 스킬을 GA로 졸업시키며 존재감을 키우고 있다([Remio](https://www.remio.ai/articles/claude-code-v2-1-353-makes-mcp-skills-generally-available)). Black Duck 조사에 따르면 엔터프라이즈 엔지니어 중 AI 코딩 도구 도입률이 97%에 달하지만, 거버넌스 체계는 30%에 불과하다([TheAIEngineer](https://theaiengineer.substack.com/p/ai-coding-tools-what-changed-in-the)). 연말까지 주의해야 할 과금·정책 변경이 산적해 있으니 관리자들은 체크리스트를 확인하자.

@@ -19,6 +19,10 @@ Community reactions are fierce. One user posted "Goodbye GPT-5.6 Sol — and Goo
 
 Claude Code v2.1.354 hit npm around December 22([labmemo](https://labmemo.com/claude-code-v2-1-354-opus56-sonnet56-default-2026-12/)). The headline change: Opus 5.6 (claude-opus-5-6) and Sonnet 5.6 are now the default models([Havoptic](https://www.havoptic.com/r/claude-code-2.1.354)). The update brings 1M token context and $4/$20 per million token pricing, plus connector file transfer support. With the 2x holiday usage boost running through January 3([Shattered](https://shattered.io/claude-opus-5-6-sonnet-5-6-pricing-4-20-vs-2-10-free-default-dec-22/)), this is the perfect time to test-drive Opus 5.6.
 
+## GitHub Copilot: GPT-Ada Private Preview Launches + Code Review Billing D-7
+
+The quietest yet most consequential move this week came from GitHub. On December 21, GPT-Ada entered private preview for select Copilot Business and Enterprise customers([Let'sDataScience](https://letsdatascience.com/news/github-copilot-opens-gpt-ada-private-preview-to-select-custo-a4795b5f)). Ranked #1 on Epoch AI's ECI index out of 273 models, GPT-Ada is purpose-built for long-running agentic coding — think large-scale refactors, migrations, and infrastructure work([AlphaSignal](https://alphasignal.ai/news/github-opens-gpt-ada-to-enterprise-developers-for-long-running-coding-jobs)). It's also available in Microsoft Foundry through the Voyager program([Azure Blog](https://azure.microsoft.com/en-us/blog/gpt-ada-arrives-in-microsoft-foundry-in-private-preview-frontier-intelligence-for-frontier-reasoning-for-the-hardest-problems/)). Pricing, SLA, and GA timeline remain undisclosed.
+
 ## GitHub Copilot: Code Review Billing Change in D-7
 
 GPT-6.3 Astra GA is running smoothly, but org admins need to watch the December 30 billing change. Starting that date, Copilot code review costs for licensed members will default to organization billing([GitHub Blog](https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization)). To keep the current member-pays behavior, go to org Settings > Copilot > Policies and select "Member" before the deadline. The Fusion model 30% discount also ends December 31([LetDataScience](https://letsdatascience.com/news/github-makes-openais-gpt-63-astra-generally-available-in-cop-842f0dfe)).
@@ -39,7 +43,7 @@ GPT-6.3 Astra GA is running smoothly, but org admins need to watch the December 
 | ChatGPT | 99 | — | GPT-5.6 D-Day, GPT-6.2 Sol now default |
 | Claude Code | 99 | — | v2.1.354 Opus 5.6 default, MCP skills GA |
 | Codex CLI | 99 | — | 24-hour persistent mode stable |
-| GH Copilot | 99 | — | GPT-6.3 Astra GA, code review billing D-7 |
+| GH Copilot | 99 | — | GPT-Ada private preview, code review billing D-7 |
 | Antigravity | 99 | — | Absorbing Jules, D-8 |
 | Claude AI | 99 | — | 2x holiday boost day 3 |
 | Windsurf | 89 | — | Steady ops |

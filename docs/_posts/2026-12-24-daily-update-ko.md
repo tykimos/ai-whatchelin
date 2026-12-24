@@ -3,7 +3,7 @@ title: "Claude 무료 리셋 오늘 자정 만료 — 연말 체크리스트 최
 date: 2026-12-24
 lang: ko
 categories: [news]
-tags: [anthropic, claude, holiday-boost, openai, gpt-5-6, github-copilot, jules, year-end, codex-cli, replit, cline]
+tags: [anthropic, claude, holiday-boost, openai, gpt-5-6, github-copilot, jules, year-end, codex-cli, replit, cline, copilot-tool-calling, decision-models]
 excerpt: "Anthropic의 Claude 무료 한도 리셋이 오늘 밤 만료된다. GPT-5.6 퇴장 첫날, 연말 과금·종료 데드라인이 1주 앞으로 다가왔다."
 ---
 
@@ -33,6 +33,10 @@ Anthropic이 홀리데이 프로모션의 일환으로 제공한 일회성 무�
 
 Codex CLI가 어제(12/23) v0.180.0을 배포해 `codex exec`과 `codex review`에 `--effort` 플래그를 도입했다 — 개발자가 빠른 점검부터 심층 분석까지 추론 수준을 조절할 수 있다([releasebot.io](https://releasebot.io/updates/openai/codex)). 서비스 티어 선택, 승인 리뷰어 제어, 웹 검색 토글, 메모리 읽기 설정도 함께 추가됐다. 12/17에 출시된 v0.179.0의 TUI 사이드바 컨트롤과 Vim 스타일 트랜스크립트 내비게이션에 이은 연속 업데이트다.
 
+## GitHub Copilot: 프로그래밍 도구 호출 & 의사결정 모델 프리뷰
+
+12월 초 Copilot에 두 가지 주목할 기능이 퍼블릭 프리뷰로 추가됐다. 프로그래밍 방식 도구 호출(Programmatic Tool Calling)이 12/10 출시돼, Copilot이 여러 도구 호출을 프로그램으로 조합해 멀티스텝 작업의 AI 왕복을 줄일 수 있게 됐다([GCN](https://gcn.com/github-copilot-lets-write-code-instead/23930/)). 모든 Copilot 플랜에서 사용 가능하지만 기본값은 꺼짐이다. 이어서 12/12에는 의사결정 모델(Decision Models)이 등장했다 — `gpt-6-luna-decisions`와 `microsoft-decision-1-1`을 통해 예/아니오·다중 선택·점수 질문에 확률 기반 응답을 반환한다([letsdatascience](https://letsdatascience.com/news/github-copilot-adds-decision-models-in-public-preview-0ecde84f)). 대화형 선택기가 아닌 코드와 파이프라인용으로 설계됐다.
+
 ## Replit, Cline을 ~$110M에 인수
 
 12월 16일 발표된 Replit의 Cline 인수가 오픈소스 코딩 에이전트 커뮤니티에 계속 파장을 일으키고 있다([replit.com](https://www.replit.com/news/replit-acquires-cline)). 주식 교환 방식으로 Cline 가치는 약 $110M으로 평가됐다([aiweekly.co](https://aiweekly.co/alerts/replit-buys-cline-in-all-stock-deal-near-110m-valuation)). Cline VS Code 확장 프로그램은 Apache 2.0을 유지하지만, 호스팅 ClinePass와 Credits는 2027년 1월 15일 종료된다. 1,500만+ 다운로드, 10만+ DAU를 보유한 Cline은 Replit에 클라우드 플랫폼을 보완하는 엔터프라이즈급 온프레미스 역량을 제공한다.
@@ -44,7 +48,7 @@ Codex CLI가 어제(12/23) v0.180.0을 배포해 `codex exec`과 `codex review`�
 | ChatGPT | 99 | — | GPT-5.6 퇴장 D+1, GPT-6.2 Sol 기본 전환 완료 |
 | Claude Code | 99 | — | Opus 5.6 기본, 2x 부스트 4일차, 리셋 D-Day |
 | Codex CLI | 99 | — | 24시간 퍼시스턴트 모드 안정 |
-| GH Copilot | 99 | — | GPT-Ada 프리뷰 진행 중, 과금 변경 D-6 |
+| GH Copilot | 99 | — | 도구 호출·의사결정 모델 프리뷰, 과금 변경 D-6 |
 | Antigravity | 99 | — | Jules 흡수 D-7, v2.40.0 |
 | Claude AI | 99 | — | 무료 리셋 마지막 날 |
 | Windsurf | 89 | — | Devin Desktop 안정 운영 |

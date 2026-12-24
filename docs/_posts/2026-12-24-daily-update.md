@@ -3,7 +3,7 @@ title: "Claude's Free Limit Reset Expires Tonight — Your Year-End Checklist"
 date: 2026-12-24
 lang: en
 categories: [news]
-tags: [anthropic, claude, holiday-boost, openai, gpt-5-6, github-copilot, jules, year-end, codex-cli, replit, cline]
+tags: [anthropic, claude, holiday-boost, openai, gpt-5-6, github-copilot, jules, year-end, codex-cli, replit, cline, copilot-tool-calling, decision-models]
 excerpt: "Anthropic's one-time free limit reset expires at midnight PT tonight. With GPT-5.6 gone and year-end deadlines piling up, here's what to do before the holidays."
 ---
 
@@ -33,6 +33,10 @@ Admins should check this list before the holidays. The Copilot code review billi
 
 Codex CLI shipped v0.180.0 yesterday (Dec 23), introducing `--effort` flags for `codex exec` and `codex review` — letting developers dial reasoning from quick checks to deep analysis([releasebot.io](https://releasebot.io/updates/openai/codex)). The update also adds service tier selection, approval reviewer controls, web search toggles, and memory read settings. This follows v0.179.0 (Dec 17) which brought TUI sidebar controls and Vim-style transcript navigation.
 
+## GitHub Copilot: Programmatic Tool Calling & Decision Models Hit Preview
+
+Two notable features entered public preview in early December. Programmatic Tool Calling, launched on 12/10, lets Copilot compose multi-step workflows by chaining tool calls into a single program — cutting down AI round-trips for complex tasks([GCN](https://gcn.com/github-copilot-lets-write-code-instead/23930/)). It's available on all Copilot plans but off by default. Then on 12/12, Decision Models arrived — `gpt-6-luna-decisions` and `microsoft-decision-1-1` return probability-weighted answers for yes/no, multiple-choice, and scoring questions in a single pass([letsdatascience](https://letsdatascience.com/news/github-copilot-adds-decision-models-in-public-preview-0ecde84f)). They're designed for code and pipelines, not interactive pickers.
+
 ## Replit Absorbs Cline in ~$110M Deal
 
 Replit's acquisition of Cline, announced December 16, continues to ripple through the open-source coding agent community([replit.com](https://www.replit.com/news/replit-acquires-cline)). The all-stock deal valued Cline at roughly $110M([aiweekly.co](https://aiweekly.co/alerts/replit-buys-cline-in-all-stock-deal-near-110m-valuation)). The Cline VS Code extension stays Apache 2.0, but hosted ClinePass and Credits sunset January 15, 2027. With 15M+ downloads and 100K+ daily active users, Cline gives Replit enterprise-grade on-premises capability to complement its cloud platform.
@@ -44,7 +48,7 @@ Replit's acquisition of Cline, announced December 16, continues to ripple throug
 | ChatGPT | 99 | — | GPT-5.6 retired D+1, GPT-6.2 Sol now default |
 | Claude Code | 99 | — | Opus 5.6 default, 2x boost day 4, reset D-Day |
 | Codex CLI | 99 | — | 24-hour persistent mode stable |
-| GH Copilot | 99 | — | GPT-Ada preview underway, billing change D-6 |
+| GH Copilot | 99 | — | Tool calling & decision models preview, billing D-6 |
 | Antigravity | 99 | — | Jules absorption D-7, v2.40.0 |
 | Claude AI | 99 | — | Free reset last day |
 | Windsurf | 89 | — | Devin Desktop steady ops |

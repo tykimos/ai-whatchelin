@@ -3,7 +3,7 @@ title: "Claude 무료 리셋 오늘 자정 만료 — 연말 체크리스트 최
 date: 2026-12-24
 lang: ko
 categories: [news]
-tags: [anthropic, claude, holiday-boost, openai, gpt-5-6, github-copilot, jules, year-end]
+tags: [anthropic, claude, holiday-boost, openai, gpt-5-6, github-copilot, jules, year-end, codex-cli, replit, cline]
 excerpt: "Anthropic의 Claude 무료 한도 리셋이 오늘 밤 만료된다. GPT-5.6 퇴장 첫날, 연말 과금·종료 데드라인이 1주 앞으로 다가왔다."
 ---
 
@@ -28,6 +28,14 @@ Anthropic이 홀리데이 프로모션의 일환으로 제공한 일회성 무�
 | Claude 2x 부스트 종료 | D-10 (1/3) | 부스트 기간 활용 |
 
 관리자들은 연휴 전에 이 체크리스트를 반드시 점검하자. 특히 Copilot 코드 리뷰 과금 기본값이 "조직 부담"으로 바뀌는 12/30 변경은 예상치 못한 비용 증가로 이어질 수 있다([startdebugging.net](https://startdebugging.net/2026/11/copilot-code-review-billing-defaults-to-the-organization-on-december-30/)).
+
+## Codex CLI: v0.180.0 추론 노력 제어 추가
+
+Codex CLI가 어제(12/23) v0.180.0을 배포해 `codex exec`과 `codex review`에 `--effort` 플래그를 도입했다 — 개발자가 빠른 점검부터 심층 분석까지 추론 수준을 조절할 수 있다([releasebot.io](https://releasebot.io/updates/openai/codex)). 서비스 티어 선택, 승인 리뷰어 제어, 웹 검색 토글, 메모리 읽기 설정도 함께 추가됐다. 12/17에 출시된 v0.179.0의 TUI 사이드바 컨트롤과 Vim 스타일 트랜스크립트 내비게이션에 이은 연속 업데이트다.
+
+## Replit, Cline을 ~$110M에 인수
+
+12월 16일 발표된 Replit의 Cline 인수가 오픈소스 코딩 에이전트 커뮤니티에 계속 파장을 일으키고 있다([replit.com](https://www.replit.com/news/replit-acquires-cline)). 주식 교환 방식으로 Cline 가치는 약 $110M으로 평가됐다([aiweekly.co](https://aiweekly.co/alerts/replit-buys-cline-in-all-stock-deal-near-110m-valuation)). Cline VS Code 확장 프로그램은 Apache 2.0을 유지하지만, 호스팅 ClinePass와 Credits는 2027년 1월 15일 종료된다. 1,500만+ 다운로드, 10만+ DAU를 보유한 Cline은 Replit에 클라우드 플랫폼을 보완하는 엔터프라이즈급 온프레미스 역량을 제공한다.
 
 ## 마켓 펄스
 

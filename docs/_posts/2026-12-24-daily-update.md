@@ -3,7 +3,7 @@ title: "Claude's Free Limit Reset Expires Tonight — Your Year-End Checklist"
 date: 2026-12-24
 lang: en
 categories: [news]
-tags: [anthropic, claude, holiday-boost, openai, gpt-5-6, github-copilot, jules, year-end]
+tags: [anthropic, claude, holiday-boost, openai, gpt-5-6, github-copilot, jules, year-end, codex-cli, replit, cline]
 excerpt: "Anthropic's one-time free limit reset expires at midnight PT tonight. With GPT-5.6 gone and year-end deadlines piling up, here's what to do before the holidays."
 ---
 
@@ -28,6 +28,14 @@ Yesterday (12/23), GPT-5.6 Sol and Terra were removed from ChatGPT Chat, Work, a
 | Claude 2x boost ends | D-10 (1/3) | Maximize boost usage |
 
 Admins should check this list before the holidays. The Copilot code review billing default switching to organization on 12/30 could cause unexpected cost increases for teams that haven't opted out([startdebugging.net](https://startdebugging.net/2026/11/copilot-code-review-billing-defaults-to-the-organization-on-december-30/)).
+
+## Codex CLI: v0.180.0 Adds Reasoning-Effort Control
+
+Codex CLI shipped v0.180.0 yesterday (Dec 23), introducing `--effort` flags for `codex exec` and `codex review` — letting developers dial reasoning from quick checks to deep analysis([releasebot.io](https://releasebot.io/updates/openai/codex)). The update also adds service tier selection, approval reviewer controls, web search toggles, and memory read settings. This follows v0.179.0 (Dec 17) which brought TUI sidebar controls and Vim-style transcript navigation.
+
+## Replit Absorbs Cline in ~$110M Deal
+
+Replit's acquisition of Cline, announced December 16, continues to ripple through the open-source coding agent community([replit.com](https://www.replit.com/news/replit-acquires-cline)). The all-stock deal valued Cline at roughly $110M([aiweekly.co](https://aiweekly.co/alerts/replit-buys-cline-in-all-stock-deal-near-110m-valuation)). The Cline VS Code extension stays Apache 2.0, but hosted ClinePass and Credits sunset January 15, 2027. With 15M+ downloads and 100K+ daily active users, Cline gives Replit enterprise-grade on-premises capability to complement its cloud platform.
 
 ## Market Pulse
 

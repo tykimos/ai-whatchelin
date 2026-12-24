@@ -1733,9 +1733,12 @@ timeline
          : ChatGPT + Codex unified usage pool — shared allowance rolling out Plus/Pro/Business (Dec 16)
          : Sonnet 4.6 D-1 — last day in Claude Code, removed Dec 17 (Dec 16)
          : Codex CLI v0.178.0 — GPT-6.3 Astra default for eligible accounts (Dec 16)
+         : Replit acquires Cline (~$110M) — largest acquisition, extension stays Apache 2.0, ClinePass ends Jan 15 (Dec 16)
+         : Codex CLI v0.179.0 — TUI sidebar controls, Vim-style transcript navigation (Dec 17)
          : Claude Opus 5.6 + Sonnet 5.6 launched — same pricing ($4/$20, $2/$10/MTok), Sonnet 5.6 free default, 2x holiday usage through Jan 3, new safeguards (bio/cyber/crypto/LLM pretraining), 3D Builds (Dec 21)
          : GPT-Ada private preview in Copilot — OpenAI's #1-ranked model available to select Business/Enterprise customers for long-running agentic coding (Dec 21)
          : Claude Code v2.1.354 — Opus 5.6 + Sonnet 5.6 default models, 1M context, connector file transfer (Dec 22)
+         : Codex CLI v0.180.0 — reasoning-effort control in exec/review, service tier and memory controls (Dec 23)
          : GPT-5.6 Sol + Terra retired from ChatGPT — GPT-6.2 Sol now Chat default, Luna sole 5.6-era survivor (Dec 23)
 ```
 
@@ -3578,8 +3581,11 @@ All pricing information has been directly verified from each service's official 
 | 2026/12/14 | **ChatGPT Chat/Work tabs merged** — separate Chat and Work experiences removed; ChatGPT auto-switches from Instant to higher reasoning on complex tasks | [help.openai.com](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
 | 2026/12/16 | **ChatGPT + Codex unified usage pool** — ChatGPT and Codex now share one usage allowance; rolling out on Plus/Pro/Business across mobile, web, and desktop; Codex remains a separate experience in desktop app | [help.openai.com](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
 | 2026/12/16 | **Codex CLI v0.178.0** — GPT-6.3 Astra default for eligible accounts; /plugins search in Cloud; autocomplete for installed ChatGPT plugins | [releasebot.io](https://releasebot.io/updates/openai/codex) |
+| 2026/12/16 | **Replit acquires Cline (~$110M all-stock)** — Replit's largest acquisition; Cline extension stays Apache 2.0; ClinePass/Credits end Jan 15 2027; 15M+ downloads, 100K+ DAU; expands Replit's enterprise on-prem capability | [replit.com](https://www.replit.com/news/replit-acquires-cline) |
+| 2026/12/17 | **Codex CLI v0.179.0** — TUI sidebar controls and Vim-style transcript navigation | [releasebot.io](https://releasebot.io/updates/openai/codex) |
 | 2026/12/18 | **MAI-Code-1.1-Flash deprecated from Copilot** — removed from all GitHub Copilot experiences; MAI Code 2 Flash takes over as Microsoft's default coding model | [github.blog](https://github.blog/changelog/) |
 | 2026/12/18 | **Copilot code review Max & Adaptive GA** — new effort levels generally available; 30% promotional discount through Dec 31; default shifts from Balanced to Adaptive on Jan 14 | [opentools.ai](https://opentools.ai/news/ai-tool-updates-december-15-pm-copilot-code-review-max-adaptive) |
+| 2026/12/23 | **Codex CLI v0.180.0** — reasoning-effort control (`--effort`) in `codex exec` and `codex review`; service tier, approval reviewer, web search, and memory read controls | [releasebot.io](https://releasebot.io/updates/openai/codex) |
 | 2026/12/23 | **GPT-5.6 Sol + Terra retired from ChatGPT** — Sol removed from Chat/Work/Codex, Terra from Work/Codex; GPT-6.2 Sol now Chat default; Luna sole 5.6-era survivor in Work/Codex; 167 days from launch to shutdown | [community.openai.com](https://community.openai.com/t/deprecation-notice-upcoming-model-shutdowns-in-2026/1379553) |
 | 2026/12/22 | **Claude Code v2.1.354** — Opus 5.6 and Sonnet 5.6 now default models; 1M token context; $4/$20 per MTok pricing; connector file transfer support | [havoptic.com](https://www.havoptic.com/r/claude-code-2.1.354) |
 | 2026/12/21 | **GPT-Ada private preview in Copilot** — OpenAI's top-ranked model (Epoch AI ECI #1 of 273); available to select Business/Enterprise customers for long-running agentic coding, refactors, migrations, infrastructure; also available in Microsoft Foundry via Voyager program | [letsdatascience.com](https://letsdatascience.com/news/github-copilot-opens-gpt-ada-private-preview-to-select-custo-a4795b5f) |

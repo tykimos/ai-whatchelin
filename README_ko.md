@@ -1733,9 +1733,12 @@ timeline
          : ChatGPT + Codex 사용량 통합 — Plus/Pro/Business 공유 한도 롤아웃 (12/16)
          : Sonnet 4.6 D-1 — Claude Code 마지막 날, 12/17 제거 (12/16)
          : Codex CLI v0.178.0 — GPT-6.3 Astra 적격 계정 기본 모델 (12/16)
+         : Replit, Cline 인수(~$110M) — 역대 최대 인수, 확장 프로그램 Apache 2.0 유지, ClinePass 1/15 종료 (12/16)
+         : Codex CLI v0.179.0 — TUI 사이드바 컨트롤, Vim 스타일 트랜스크립트 내비게이션 (12/17)
          : Claude Opus 5.6 + Sonnet 5.6 출시 — 가격 동결($4/$20, $2/$10/MTok), Sonnet 5.6 무료 기본, 1/3까지 2x 홀리데이 부스트, 새 안전장치(바이오/사이버/암호/LLM 사전훈련), 3D Builds (12/21)
          : GPT-Ada Copilot 비공개 프리뷰 — OpenAI 1위 모델, 선별된 Business/Enterprise 고객에게 장기 에이전틱 코딩용 제공 (12/21)
          : Claude Code v2.1.354 — Opus 5.6 + Sonnet 5.6 기본 모델 전환, 1M 컨텍스트, 커넥터 파일 전송 (12/22)
+         : Codex CLI v0.180.0 — exec/review 추론 노력 제어, 서비스 티어·메모리 제어 (12/23)
          : GPT-5.6 Sol·Terra ChatGPT에서 퇴장 — GPT-6.2 Sol 채팅 기본, Luna만 5.6 세대 잔류 (12/23)
 ```
 
@@ -3323,7 +3326,7 @@ AI 도구 시장은 매주 바뀝니다. 정보가 오래됐거나 새 도구가
 ---
 
 
-### 팩트 체크 로그 (2026-12-18)
+### 팩트 체크 로그 (2026-12-24)
 
 모든 가격 정보는 각 서비스의 공식 웹사이트에서 직접 검증했습니다.
 
@@ -3535,8 +3538,11 @@ AI 도구 시장은 매주 바뀝니다. 정보가 오래됐거나 새 도구가
 | 2026/12/14 | **ChatGPT Chat/Work 탭 통합** — 별도 Chat·Work 탭 제거; 복잡한 작업 시 ChatGPT가 Instant에서 고성능 추론으로 자동 전환 | [help.openai.com](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
 | 2026/12/16 | **ChatGPT + Codex 사용량 통합** — ChatGPT와 Codex가 하나의 사용량 한도 공유; Plus/Pro/Business 모바일·웹·데스크톱 롤아웃 중; Codex는 데스크톱 앱 내 별도 경험 유지 | [help.openai.com](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
 | 2026/12/16 | **Codex CLI v0.178.0** — GPT-6.3 Astra 기본 모델 적용(적격 계정); /plugins Cloud 검색; 설치된 ChatGPT 플러그인 자동완성 | [releasebot.io](https://releasebot.io/updates/openai/codex) |
+| 2026/12/16 | **Replit, Cline 인수(~$110M 주식 교환)** — Replit 역대 최대 인수; Cline 확장 프로그램 Apache 2.0 유지; ClinePass/Credits 2027년 1월 15일 종료; 1,500만+ 다운로드, 10만+ DAU; Replit 엔터프라이즈 온프레미스 역량 확장 | [replit.com](https://www.replit.com/news/replit-acquires-cline) |
+| 2026/12/17 | **Codex CLI v0.179.0** — TUI 사이드바 컨트롤 및 Vim 스타일 트랜스크립트 내비게이션 | [releasebot.io](https://releasebot.io/updates/openai/codex) |
 | 2026/12/18 | **MAI-Code-1.1-Flash Copilot에서 퇴역** — 모든 GitHub Copilot 환경에서 제거; MAI Code 2 Flash가 Microsoft 기본 코딩 모델로 대체 | [github.blog](https://github.blog/changelog/) |
 | 2026/12/18 | **Copilot 코드 리뷰 Max·Adaptive GA** — 새 리뷰 수준 정식 출시; 12월 31일까지 30% 할인; 1월 14일 기본값 Balanced→Adaptive 변경 예정 | [opentools.ai](https://opentools.ai/news/ai-tool-updates-december-15-pm-copilot-code-review-max-adaptive) |
+| 2026/12/23 | **Codex CLI v0.180.0** — 추론 노력 제어(`--effort`) `codex exec`·`codex review`에 추가; 서비스 티어·승인 리뷰어·웹 검색·메모리 읽기 제어 | [releasebot.io](https://releasebot.io/updates/openai/codex) |
 | 2026/12/23 | **GPT-5.6 Sol·Terra ChatGPT에서 퇴장** — Sol은 Chat/Work/Codex에서, Terra는 Work/Codex에서 제거; GPT-6.2 Sol이 채팅 기본 모델; Luna만 5.6 세대 중 Work/Codex에 잔류; 출시 167일 만에 퇴장 | [community.openai.com](https://community.openai.com/t/deprecation-notice-upcoming-model-shutdowns-in-2026/1379553) |
 | 2026/12/22 | **Claude Code v2.1.354** — Opus 5.6·Sonnet 5.6 기본 모델 전환; 1M 토큰 컨텍스트; $4/$20/MTok 가격; 커넥터 파일 전송 지원 | [havoptic.com](https://www.havoptic.com/r/claude-code-2.1.354) |
 | 2026/12/21 | **GPT-Ada Copilot 비공개 프리뷰** — OpenAI 최상위 모델(Epoch AI ECI 273개 중 1위); 선별된 Business/Enterprise 고객에게 장기 에이전틱 코딩·리팩터·마이그레이션·인프라 작업용 제공; Microsoft Foundry Voyager 프로그램으로도 이용 가능 | [letsdatascience.com](https://letsdatascience.com/news/github-copilot-opens-gpt-ada-private-preview-to-select-custo-a4795b5f) |

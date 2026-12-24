@@ -1,0 +1,47 @@
+---
+title: "Claude 무료 리셋 오늘 자정 만료 — 연말 체크리스트 최종 점검"
+date: 2026-12-24
+lang: ko
+categories: [news]
+tags: [anthropic, claude, holiday-boost, openai, gpt-5-6, github-copilot, jules, year-end]
+excerpt: "Anthropic의 Claude 무료 한도 리셋이 오늘 밤 만료된다. GPT-5.6 퇴장 첫날, 연말 과금·종료 데드라인이 1주 앞으로 다가왔다."
+---
+
+크리스마스 이브이지만 AI 코딩 도구 세계에서는 쉴 틈이 없다. Anthropic의 무료 한도 리셋 마감이 바로 오늘이고, GPT-5.6 Sol 퇴장 직후의 먼지가 채 가시지 않은 가운데 연말 데드라인이 줄줄이 대기 중이다.
+
+## Claude: 무료 리셋 오늘 자정(PT) 만료
+
+Anthropic이 홀리데이 프로모션의 일환으로 제공한 일회성 무료 한도 리셋의 사용 기한이 오늘 12월 24일 오후 11시 59분(태평양 시간)에 종료된다([ai-tldr.dev](https://ai-tldr.dev/releases/anthropic-claude-holiday-2026-usage-promotion/)). 아직 사용하지 않은 Pro·Max·Ultra·Team 구독자는 Settings > Usage에서 "Reset for free" 버튼을 눌러야 한다([fourweekmba](https://fourweekmba.com/ai-claude-2x-usage-january-3-free-limit-reset-december-24/)). 별도의 2x 사용량 부스트(사용량이 절반만 차감되는 방식)는 1월 3일까지 유지되므로 리셋과 헷갈리지 말 것([smartscope.blog](https://smartscope.blog/en/blog/claude-2x-usage-limit-ends-january-3-2027-2026/)). 12월 21일 10:00 AM(PT) 이전에 가입한 계정만 대상이며, HIPAA 적용 조직은 제외된다([itechify](https://itechify.com/2026/12/22/claude-usage-reset-december-24/)).
+
+## OpenAI: GPT-5.6 Sol 퇴장 D+1
+
+어제(12/23) 예정대로 GPT-5.6 Sol과 Terra가 ChatGPT Chat·Work·Codex에서 제거됐다([OpenAI Community](https://community.openai.com/t/deprecation-notice-upcoming-model-shutdowns-in-2026/1379553)). GPT-6.2 Sol이 채팅 기본 모델이 됐으며, 출시 167일 만에 사라진 GPT-5.6에 대한 커뮤니티 반발이 계속되고 있다([OpenAI Community](https://community.openai.com/t/last-time-it-was-gpt-4o-this-time-it-s-gpt-5-6-next-time-it-could-be-the-model-you-use/1422912)). 한 가지 예외로 Daybreak Blue를 통해서는 여전히 접근 가능하며, UAE 추론 거주지를 가진 워크스페이스는 Terra 접근이 유지된다([orbilontech](https://orbilontech.com/gpt-5-6-retirement-what-to-test/)).
+
+## 연말 데드라인 최종 카운트다운
+
+| 데드라인 | D-Day | 대응 |
+|---|---|---|
+| Claude 무료 리셋 만료 | **오늘** (12/24, 11:59 PM PT) | Settings > Usage에서 리셋 사용 |
+| Copilot 코드 리뷰 과금 변경 | D-6 (12/30) | 조직 Copilot > Policies에서 "Member" 선택([GitHub Blog](https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization)) |
+| Jules 완전 종료 | D-7 (12/31) | 세션·설정 내보내기 완료 확인([magica.com](https://magica.com/news/google-jules-coding-agent-shutdown-december-2026)) |
+| Copilot Fusion 할인 종료 | D-7 (12/31) | 할인 적용 작업 마무리 |
+| Claude 2x 부스트 종료 | D-10 (1/3) | 부스트 기간 활용 |
+
+관리자들은 연휴 전에 이 체크리스트를 반드시 점검하자. 특히 Copilot 코드 리뷰 과금 기본값이 "조직 부담"으로 바뀌는 12/30 변경은 예상치 못한 비용 증가로 이어질 수 있다([startdebugging.net](https://startdebugging.net/2026/11/copilot-code-review-billing-defaults-to-the-organization-on-december-30/)).
+
+## 마켓 펄스
+
+| 도구 | 점수 | 변동 | 시그널 |
+|---|---|---|---|
+| ChatGPT | 99 | — | GPT-5.6 퇴장 D+1, GPT-6.2 Sol 기본 전환 완료 |
+| Claude Code | 99 | — | Opus 5.6 기본, 2x 부스트 4일차, 리셋 D-Day |
+| Codex CLI | 99 | — | 24시간 퍼시스턴트 모드 안정 |
+| GH Copilot | 99 | — | GPT-Ada 프리뷰 진행 중, 과금 변경 D-6 |
+| Antigravity | 99 | — | Jules 흡수 D-7, v2.40.0 |
+| Claude AI | 99 | — | 무료 리셋 마지막 날 |
+| Windsurf | 89 | — | Devin Desktop 안정 운영 |
+| Aider | 68 | — | 유지보수 모드 |
+| Cursor | 51 | ↑2 | SpaceX 인수 후 회복세 16일차 |
+| Gemini CLI | 1 | — | Antigravity CLI로 완전 대체 |
+
+크리스마스 이브에도 AI 코딩 도구 판은 멈추지 않는다. Claude 사용자는 오늘 밤 리셋 버튼을 꼭 누르고, Copilot 관리자는 12/30 과금 변경을 체크하고, Jules 사용자는 12/31 전에 데이터를 반드시 백업하자.

@@ -1,0 +1,47 @@
+---
+title: "Claude's Free Limit Reset Expires Tonight — Your Year-End Checklist"
+date: 2026-12-24
+lang: en
+categories: [news]
+tags: [anthropic, claude, holiday-boost, openai, gpt-5-6, github-copilot, jules, year-end]
+excerpt: "Anthropic's one-time free limit reset expires at midnight PT tonight. With GPT-5.6 gone and year-end deadlines piling up, here's what to do before the holidays."
+---
+
+Christmas Eve, but the AI coding tool world doesn't sleep. Anthropic's free limit reset deadline is tonight, the dust from GPT-5.6 Sol's retirement hasn't settled, and a chain of year-end deadlines is now less than a week away.
+
+## Claude: Free Reset Expires Tonight (11:59 PM PT)
+
+The one-time free limit reset that Anthropic offered as part of its holiday promotion expires today, December 24, at 11:59 PM Pacific([ai-tldr.dev](https://ai-tldr.dev/releases/anthropic-claude-holiday-2026-usage-promotion/)). Pro, Max, Ultra, and Team subscribers who haven't used it yet need to go to Settings > Usage and click "Reset for free"([fourweekmba](https://fourweekmba.com/ai-claude-2x-usage-january-3-free-limit-reset-december-24/)). The separate 2x usage boost — where activity draws down the meter at half speed — continues through January 3([smartscope.blog](https://smartscope.blog/en/blog/claude-2x-usage-limit-ends-january-3-2027-2026/)). Only accounts created before December 21 at 10:00 AM PT qualify, and HIPAA-enabled organizations are excluded([itechify](https://itechify.com/2026/12/22/claude-usage-reset-december-24/)).
+
+## OpenAI: GPT-5.6 Sol Retirement D+1
+
+Yesterday (12/23), GPT-5.6 Sol and Terra were removed from ChatGPT Chat, Work, and Codex as scheduled([OpenAI Community](https://community.openai.com/t/deprecation-notice-upcoming-model-shutdowns-in-2026/1379553)). GPT-6.2 Sol is now the Chat default. Community backlash over the 167-day lifecycle continues, with users questioning OpenAI's accelerating retirement cycle([OpenAI Community](https://community.openai.com/t/last-time-it-was-gpt-4o-this-time-it-s-gpt-5-6-next-time-it-could-be-the-model-you-use/1422912)). One exception: GPT-5.6 Sol remains accessible through Daybreak Blue, and workspaces with UAE inference residency retain Terra access([orbilontech](https://orbilontech.com/gpt-5-6-retirement-what-to-test/)).
+
+## Year-End Deadline Countdown
+
+| Deadline | D-Day | Action |
+|---|---|---|
+| Claude free reset expires | **Today** (12/24, 11:59 PM PT) | Settings > Usage, click "Reset for free" |
+| Copilot code review billing | D-6 (12/30) | Set "Member" in org Copilot > Policies([GitHub Blog](https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization)) |
+| Jules full shutdown | D-7 (12/31) | Verify session and settings export([magica.com](https://magica.com/news/google-jules-coding-agent-shutdown-december-2026)) |
+| Copilot Fusion discount ends | D-7 (12/31) | Finish discount-eligible work |
+| Claude 2x boost ends | D-10 (1/3) | Maximize boost usage |
+
+Admins should check this list before the holidays. The Copilot code review billing default switching to organization on 12/30 could cause unexpected cost increases for teams that haven't opted out([startdebugging.net](https://startdebugging.net/2026/11/copilot-code-review-billing-defaults-to-the-organization-on-december-30/)).
+
+## Market Pulse
+
+| Tool | Score | Δ | Signal |
+|---|---|---|---|
+| ChatGPT | 99 | — | GPT-5.6 retired D+1, GPT-6.2 Sol now default |
+| Claude Code | 99 | — | Opus 5.6 default, 2x boost day 4, reset D-Day |
+| Codex CLI | 99 | — | 24-hour persistent mode stable |
+| GH Copilot | 99 | — | GPT-Ada preview underway, billing change D-6 |
+| Antigravity | 99 | — | Jules absorption D-7, v2.40.0 |
+| Claude AI | 99 | — | Free reset last day |
+| Windsurf | 89 | — | Devin Desktop steady ops |
+| Aider | 68 | — | Maintenance mode |
+| Cursor | 51 | ↑2 | Post-SpaceX recovery day 16 |
+| Gemini CLI | 1 | — | Fully replaced by Antigravity CLI |
+
+Even on Christmas Eve, the AI coding landscape keeps moving. Claude users should hit that reset button tonight, Copilot admins need to watch the 12/30 billing switch, and Jules users must finish exporting before 12/31.

@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>AI WhatChelin — AI 코딩 & 생산성 도구, 진짜 뭐 써야 돼?</strong><br>
-  <sub>마지막 업데이트: 2026-12-24</sub>
+  <sub>마지막 업데이트: 2026-12-25</sub>
 </p>
 
 <p align="center">
@@ -2872,7 +2872,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-25 하이라이트:** 🎄 Claude 무료 리셋 자정(PT) 만료. 2x 홀리데이 부스트 5일차(1/3까지). Copilot 코드 리뷰 과금 D-5(12/30). Jules D-6(12/31). Cursor 53, Grok Build 회복 17일차. Opus 5.6 기본 모델 4일차.
+> **2026-12-25 하이라이트:** 🎄 Claude 무료 리셋 자정(PT) 만료. 2x 홀리데이 부스트 5일차(1/3까지). GPT-6.3 Astra 배포 14일차. Copilot 코드 리뷰 과금 D-5(12/30). Jules D-6(12/31). Cursor 53, Grok Build 회복 17일차. Opus 5.6 기본 모델 4일차.
 
 ---
 

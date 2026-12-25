@@ -37,7 +37,7 @@ excerpt: "Claude 무료 리셋이 자정에 만료됐고, 2x 부스트는 1월 3
 
 | 도구 | 점수 | 변동 | 시그널 |
 |---|---|---|---|
-| ChatGPT | 99 | — | GPT-6.2 Sol 기본 전환 안정화 |
+| ChatGPT | 99 | — | GPT-6.3 Astra 배포 14일차, 6.2 Sol Chat 기본 |
 | Claude Code | 99 | — | Opus 5.6 기본, 2x 부스트 5일차 |
 | Codex CLI | 99 | — | v0.180.0 안정, 24시간 퍼시스턴트 |
 | GH Copilot | 99 | — | 과금 변경 D-5, Ada 프라이빗 프리뷰 |

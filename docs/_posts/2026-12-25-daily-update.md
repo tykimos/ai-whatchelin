@@ -37,7 +37,7 @@ As of Christmas 2026, the AI coding tool market has settled into a clear top tie
 
 | Tool | Score | Δ | Signal |
 |---|---|---|---|
-| ChatGPT | 99 | — | GPT-6.2 Sol default stabilized |
+| ChatGPT | 99 | — | GPT-6.3 Astra rollout day 14, 6.2 Sol Chat default |
 | Claude Code | 99 | — | Opus 5.6 default, 2x boost day 5 |
 | Codex CLI | 99 | — | v0.180.0 stable, 24h persistent |
 | GH Copilot | 99 | — | Billing switch D-5, Ada private preview |

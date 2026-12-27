@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>AI WhatChelin — AI Coding & Productivity Tools, What Should You Really Use?</strong><br>
-  <sub>Last updated: 2026-12-26</sub>
+  <sub>Last updated: 2026-12-27</sub>
 </p>
 
 <p align="center">
@@ -1730,6 +1730,8 @@ timeline
          : Copilot 6-model retirement — Fable 5, Haiku 4.5, Gemini 3.8 Flash, Argon, Grok 4.6, Kimi K3 removed (Dec 14)
          : Claude Design enters main chat — standalone surface merged into main Claude interface (Dec 14)
          : ChatGPT Chat/Work tabs merged — auto-switches Instant to higher reasoning (Dec 14)
+         : Kimi K3.1 Pro added to Copilot — Moonshot AI latest model for Pro+/Max/Business/Enterprise (Dec 15)
+         : Copilot in Xcode 27.3 GA — built-in coding assistant, no beta required, all paid plans (Dec 16)
          : ChatGPT + Codex unified usage pool — shared allowance rolling out Plus/Pro/Business (Dec 16)
          : Sonnet 4.6 D-1 — last day in Claude Code, removed Dec 17 (Dec 16)
          : Codex CLI v0.178.0 — GPT-6.3 Astra default for eligible accounts (Dec 16)
@@ -1737,6 +1739,7 @@ timeline
          : Codex CLI v0.179.0 — TUI sidebar controls, Vim-style transcript navigation (Dec 17)
          : Claude Opus 5.6 + Sonnet 5.6 launched — same pricing ($4/$20, $2/$10/MTok), Sonnet 5.6 free default, 2x holiday usage through Jan 3, new safeguards (bio/cyber/crypto/LLM pretraining), 3D Builds (Dec 21)
          : GPT-Ada private preview in Copilot — OpenAI's #1-ranked model available to select Business/Enterprise customers for long-running agentic coding (Dec 21)
+         : Copilot adds Claude Opus 5.6 + Sonnet 5.6 — 4 models added in 10 days (Astra, K3.1 Pro, Opus 5.6, Sonnet 5.6) (Dec 21)
          : Claude Code v2.1.354 — Opus 5.6 + Sonnet 5.6 default models, 1M context, connector file transfer (Dec 22)
          : Codex CLI v0.180.0 — reasoning-effort control in exec/review, service tier and memory controls (Dec 23)
          : GPT-5.6 Sol + Terra retired from ChatGPT — GPT-6.2 Sol now Chat default, Luna sole 5.6-era survivor (Dec 23)
@@ -3585,6 +3588,9 @@ All pricing information has been directly verified from each service's official 
 | 2026/12/17 | **Codex CLI v0.179.0** — TUI sidebar controls and Vim-style transcript navigation | [releasebot.io](https://releasebot.io/updates/openai/codex) |
 | 2026/12/18 | **MAI-Code-1.1-Flash deprecated from Copilot** — removed from all GitHub Copilot experiences; MAI Code 2 Flash takes over as Microsoft's default coding model | [github.blog](https://github.blog/changelog/) |
 | 2026/12/18 | **Copilot code review Max & Adaptive GA** — new effort levels generally available; 30% promotional discount through Dec 31; default shifts from Balanced to Adaptive on Jan 14 | [opentools.ai](https://opentools.ai/news/ai-tool-updates-december-15-pm-copilot-code-review-max-adaptive) |
+| 2026/12/16 | **Copilot in Xcode 27.3 GA** — GitHub Copilot generally available as built-in Xcode coding assistant; no beta required; available on all paid plans; code completion, chat, and multi-file edits | [github.blog](https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant/) |
+| 2026/12/15 | **Kimi K3.1 Pro in Copilot** — Moonshot AI's latest model added to GitHub Copilot model picker for Pro+/Max/Business/Enterprise | [github.blog](https://blog.github.com/changelog/?label=copilot) |
+| 2026/12/21 | **Copilot adds Claude Opus 5.6 + Sonnet 5.6** — Anthropic's newest models available in GitHub Copilot for all paid plans; 4 models added to Copilot in 10 days (Astra Dec 11, K3.1 Pro Dec 15, Opus 5.6 + Sonnet 5.6 Dec 21) | [shattered.io](https://shattered.io/github-copilot-models-four-added-ten-days-astra-kimi-claude-dec-25/) |
 | 2026/12/23 | **Codex CLI v0.180.0** — reasoning-effort control (`--effort`) in `codex exec` and `codex review`; service tier, approval reviewer, web search, and memory read controls | [releasebot.io](https://releasebot.io/updates/openai/codex) |
 | 2026/12/23 | **GPT-5.6 Sol + Terra retired from ChatGPT** — Sol removed from Chat/Work/Codex, Terra from Work/Codex; GPT-6.2 Sol now Chat default; Luna sole 5.6-era survivor in Work/Codex; 167 days from launch to shutdown | [community.openai.com](https://community.openai.com/t/deprecation-notice-upcoming-model-shutdowns-in-2026/1379553) |
 | 2026/12/22 | **Claude Code v2.1.354** — Opus 5.6 and Sonnet 5.6 now default models; 1M token context; $4/$20 per MTok pricing; connector file transfer support | [havoptic.com](https://www.havoptic.com/r/claude-code-2.1.354) |

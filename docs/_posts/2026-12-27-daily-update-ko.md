@@ -25,6 +25,10 @@ Anthropic의 2x 사용량 부스트가 7일차에 접어들었으며 1월 3일 �
 
 Grok Build가 57점을 기록하며 회복 19일차에 돌입했다([thenewstack](https://thenewstack.io/spacex-cursor-grok-build/)). 리브랜딩 이후 하루 평균 약 2포인트씩 꾸준히 회복하는 추세다. Free·Plus($8)·Premium($30)·Super($100)·Ultra($200)로 재편된 요금제 구조가 안착하고 있으며, Grok 4.5 기본 모델과 Agents Window 오픈 베타가 사용자 복귀에 기여하고 있다([distillintelligence](https://www.distillintelligence.com/news/grok-build)).
 
+## GitHub Copilot: 10일간 4개 모델 추가, Xcode GA 정착 중
+
+GitHub Copilot이 12월 한 달간 공격적으로 모델 라인업을 확장했다. GPT-6.3 Astra(12/11), Kimi K3.1 Pro(12/15), Claude Opus 5.6·Sonnet 5.6(12/21)까지 10일 만에 4개 모델이 추가됐다([Shattered](https://shattered.io/github-copilot-models-four-added-ten-days-astra-kimi-claude-dec-25/)). 12월 16일에는 Xcode 27.3에서 Copilot이 정식 출시돼 베타 없이 모든 유료 플랜에서 사용 가능해졌다([GitHub Blog](https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant/)). 코드 리뷰 Max·Adaptive 30% 할인은 12월 31일 종료 예정이다.
+
 ## 마켓 펄스
 
 | 도구 | 점수 | 변동 | 시그널 |

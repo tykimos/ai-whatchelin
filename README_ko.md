@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>AI WhatChelin — AI 코딩 & 생산성 도구, 진짜 뭐 써야 돼?</strong><br>
-  <sub>마지막 업데이트: 2026-12-26</sub>
+  <sub>마지막 업데이트: 2026-12-27</sub>
 </p>
 
 <p align="center">
@@ -1730,6 +1730,8 @@ timeline
          : Copilot 모델 6종 퇴역 — Fable 5, Haiku 4.5, Gemini 3.8 Flash, Argon, Grok 4.6, Kimi K3 제거 (12/14)
          : Claude Design 메인 채팅 통합 — 독립 화면에서 메인 인터페이스로 이동 (12/14)
          : ChatGPT Chat/Work 탭 통합 — Instant에서 고성능 추론 자동 전환 (12/14)
+         : Kimi K3.1 Pro Copilot 추가 — Moonshot AI 최신 모델, Pro+/Max/Business/Enterprise (12/15)
+         : Copilot Xcode 27.3 GA — 기본 코딩 어시스턴트, 베타 불필요, 모든 유료 플랜 (12/16)
          : ChatGPT + Codex 사용량 통합 — Plus/Pro/Business 공유 한도 롤아웃 (12/16)
          : Sonnet 4.6 D-1 — Claude Code 마지막 날, 12/17 제거 (12/16)
          : Codex CLI v0.178.0 — GPT-6.3 Astra 적격 계정 기본 모델 (12/16)
@@ -1737,6 +1739,7 @@ timeline
          : Codex CLI v0.179.0 — TUI 사이드바 컨트롤, Vim 스타일 트랜스크립트 내비게이션 (12/17)
          : Claude Opus 5.6 + Sonnet 5.6 출시 — 가격 동결($4/$20, $2/$10/MTok), Sonnet 5.6 무료 기본, 1/3까지 2x 홀리데이 부스트, 새 안전장치(바이오/사이버/암호/LLM 사전훈련), 3D Builds (12/21)
          : GPT-Ada Copilot 비공개 프리뷰 — OpenAI 1위 모델, 선별된 Business/Enterprise 고객에게 장기 에이전틱 코딩용 제공 (12/21)
+         : Copilot에 Claude Opus 5.6 + Sonnet 5.6 추가 — 10일간 4개 모델 추가 (Astra, K3.1 Pro, Opus 5.6, Sonnet 5.6) (12/21)
          : Claude Code v2.1.354 — Opus 5.6 + Sonnet 5.6 기본 모델 전환, 1M 컨텍스트, 커넥터 파일 전송 (12/22)
          : Codex CLI v0.180.0 — exec/review 추론 노력 제어, 서비스 티어·메모리 제어 (12/23)
          : GPT-5.6 Sol·Terra ChatGPT에서 퇴장 — GPT-6.2 Sol 채팅 기본, Luna만 5.6 세대 잔류 (12/23)
@@ -3542,6 +3545,9 @@ AI 도구 시장은 매주 바뀝니다. 정보가 오래됐거나 새 도구가
 | 2026/12/17 | **Codex CLI v0.179.0** — TUI 사이드바 컨트롤 및 Vim 스타일 트랜스크립트 내비게이션 | [releasebot.io](https://releasebot.io/updates/openai/codex) |
 | 2026/12/18 | **MAI-Code-1.1-Flash Copilot에서 퇴역** — 모든 GitHub Copilot 환경에서 제거; MAI Code 2 Flash가 Microsoft 기본 코딩 모델로 대체 | [github.blog](https://github.blog/changelog/) |
 | 2026/12/18 | **Copilot 코드 리뷰 Max·Adaptive GA** — 새 리뷰 수준 정식 출시; 12월 31일까지 30% 할인; 1월 14일 기본값 Balanced→Adaptive 변경 예정 | [opentools.ai](https://opentools.ai/news/ai-tool-updates-december-15-pm-copilot-code-review-max-adaptive) |
+| 2026/12/16 | **Copilot Xcode 27.3 GA** — GitHub Copilot이 Xcode 기본 코딩 어시스턴트로 정식 출시; 베타 불필요; 모든 유료 플랜 사용 가능; 코드 완성·채팅·멀티 파일 편집 지원 | [github.blog](https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant/) |
+| 2026/12/15 | **Kimi K3.1 Pro Copilot 추가** — Moonshot AI 최신 모델이 GitHub Copilot 모델 선택기에 추가; Pro+/Max/Business/Enterprise 사용 가능 | [github.blog](https://blog.github.com/changelog/?label=copilot) |
+| 2026/12/21 | **Copilot에 Claude Opus 5.6 + Sonnet 5.6 추가** — Anthropic 최신 모델 GitHub Copilot 전체 유료 플랜 사용 가능; 10일간 4개 모델 추가(Astra 12/11, K3.1 Pro 12/15, Opus·Sonnet 5.6 12/21) | [shattered.io](https://shattered.io/github-copilot-models-four-added-ten-days-astra-kimi-claude-dec-25/) |
 | 2026/12/23 | **Codex CLI v0.180.0** — 추론 노력 제어(`--effort`) `codex exec`·`codex review`에 추가; 서비스 티어·승인 리뷰어·웹 검색·메모리 읽기 제어 | [releasebot.io](https://releasebot.io/updates/openai/codex) |
 | 2026/12/23 | **GPT-5.6 Sol·Terra ChatGPT에서 퇴장** — Sol은 Chat/Work/Codex에서, Terra는 Work/Codex에서 제거; GPT-6.2 Sol이 채팅 기본 모델; Luna만 5.6 세대 중 Work/Codex에 잔류; 출시 167일 만에 퇴장 | [community.openai.com](https://community.openai.com/t/deprecation-notice-upcoming-model-shutdowns-in-2026/1379553) |
 | 2026/12/22 | **Claude Code v2.1.354** — Opus 5.6·Sonnet 5.6 기본 모델 전환; 1M 토큰 컨텍스트; $4/$20/MTok 가격; 커넥터 파일 전송 지원 | [havoptic.com](https://www.havoptic.com/r/claude-code-2.1.354) |

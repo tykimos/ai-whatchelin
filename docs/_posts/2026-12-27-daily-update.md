@@ -25,6 +25,10 @@ Anthropic's 2x usage boost enters day 7, with 7 days remaining until the January
 
 Grok Build reaches 57 points on recovery day 19 since the November 30 SpaceX rebrand([thenewstack](https://thenewstack.io/spacex-cursor-grok-build/)). The steady pace of roughly +2 points per day continues. The restructured pricing — Free, Plus ($8), Premium ($30), Super ($100), Ultra ($200) — is settling in, and Grok 4.5 as the default model plus the Agents Window open beta are helping drive user return([distillintelligence](https://www.distillintelligence.com/news/grok-build)).
 
+## GitHub Copilot: 4 Models Added in 10 Days, Xcode GA Settling In
+
+GitHub Copilot has aggressively expanded its model lineup throughout December. GPT-6.3 Astra (Dec 11), Kimi K3.1 Pro (Dec 15), and Claude Opus 5.6 + Sonnet 5.6 (Dec 21) — four models added in just 10 days([Shattered](https://shattered.io/github-copilot-models-four-added-ten-days-astra-kimi-claude-dec-25/)). The Xcode 27.3 GA on December 16 means Copilot is now a built-in coding assistant available to all paid plans without requiring a beta([GitHub Blog](https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant/)). The code review Max/Adaptive 30% promotional discount ends December 31.
+
 ## Market Pulse
 
 | Tool | Score | Δ | Signal |

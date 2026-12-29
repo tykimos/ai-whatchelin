@@ -11,7 +11,7 @@ excerpt: "Copilot 코드 리뷰 과금 전환까지 하루, Jules 완전 종료�
 
 ## GitHub Copilot: 과금 전환 D-1, 관리자 마지막 점검 기회
 
-내일 12월 30일부터 Copilot 코드 리뷰가 조직(Organization) 과금으로 기본 전환된다([GitHub Blog](https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization)). 별도 설정을 저장하지 않은 Business·Enterprise 조직은 자동 적용되며, AI Credits 유료 사용이 활성화된 경우 비용이 증가할 수 있다. 기존 멤버 과금을 유지하려면 Copilot 정책 설정에서 'Member'를 선택해야 한다. 한편 코드 리뷰 Max·Adaptive 30% 할인도 12월 31일 종료라([GitHub Blog](https://github.blog/changelog/2026-10-08-copilot-code-review-new-organization-billing-options-and-controls)), 1월부터는 비용 구조가 완전히 달라진다. 오늘이 설정을 확인할 수 있는 사실상 마지막 영업일이다.
+내일 12월 30일부터 Copilot 코드 리뷰가 조직(Organization) 과금으로 기본 전환된다([GitHub Blog](https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization)). 별도 설정을 저장하지 않은 Business·Enterprise 조직은 자동 적용되며, AI Credits 유료 사용이 활성화된 경우 비용이 증가할 수 있다. 기존 멤버 과금을 유지하려면 Copilot 정책 설정에서 'Member'를 선택해야 한다. 한편 코드 리뷰 Max·Adaptive 30% 할인도 12월 31일 종료라([GitHub Blog](https://github.blog/changelog/2026-10-08-copilot-code-review-new-organization-billing-options-and-controls)), 1월부터는 비용 구조가 완전히 달라진다. 모델 쪽에서는 12월 21일 GPT-Ada 프라이빗 프리뷰가 일부 Business·Enterprise 고객에게 열렸고([letsdatascience](https://letsdatascience.com/news/github-copilot-opens-gpt-ada-private-preview-to-select-custo-a4795b5f)), GPT-6.3 Astra가 11일 GA로 전환된 뒤 에이전틱 코딩 워크플로를 강화하고 있다([letsdatascience](https://letsdatascience.com/news/github-makes-openais-gpt-63-astra-generally-available-in-cop-842f0dfe)). 오늘이 설정을 확인할 수 있는 사실상 마지막 영업일이다.
 
 ## Jules: D-2, 내일이 마지막 작업일
 

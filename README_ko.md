@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>AI WhatChelin — AI 코딩 & 생산성 도구, 진짜 뭐 써야 돼?</strong><br>
-  <sub>마지막 업데이트: 2026-12-30</sub>
+  <sub>마지막 업데이트: 2026-12-31</sub>
 </p>
 
 <p align="center">
@@ -78,7 +78,7 @@
 <a href="https://github.com/tykimos/ai-whatchelin/issues"><img src="https://img.shields.io/github/issues/tykimos/ai-whatchelin?style=for-the-badge&label=Issues" alt="Issues"></a>
 <a href="https://github.com/tykimos/ai-whatchelin/pulls"><img src="https://img.shields.io/github/issues-pr/tykimos/ai-whatchelin?style=for-the-badge&label=PRs" alt="PRs"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License"></a>
-<img src="https://img.shields.io/badge/팩트체크-2026.12.30-brightgreen?style=for-the-badge" alt="Fact Check">
+<img src="https://img.shields.io/badge/팩트체크-2026.12.31-brightgreen?style=for-the-badge" alt="Fact Check">
 <img src="https://img.shields.io/badge/도구_수-46+-orange?style=for-the-badge" alt="Tools">
 
 </td>
@@ -2853,11 +2853,11 @@ xychart-beta
 ```mermaid
 xychart-beta
     title "바이브코더 도구 일자별 인기도 (최근 14일)"
-    x-axis ["12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24", "12-25", "12-26", "12-27", "12-28", "12-29", "12-30"]
+    x-axis ["12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24", "12-25", "12-26", "12-27", "12-28", "12-29", "12-30", "12-31"]
     y-axis "인기 점수" 1 --> 100
     line "Claude Code" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "GH Copilot" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
-    line "Cursor" [35, 37, 39, 41, 43, 45, 49, 51, 53, 55, 57, 59, 61, 63]
+    line "Cursor" [37, 39, 41, 43, 45, 49, 51, 53, 55, 57, 59, 61, 63, 65]
     line "Windsurf" [89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89, 89]
     line "Codex CLI" [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
     line "Gemini CLI" [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
@@ -2875,7 +2875,7 @@ xychart-beta
   <img src="https://img.shields.io/badge/●_Antigravity-99―-27AE60?style=flat-square" alt="Antigravity">
 </p>
 
-> **2026-12-30 하이라이트:** 연말 D-Day. Copilot 코드 리뷰 조직 과금 오늘 발효(12/30). Jules 종료 D-1(12/31). Claude 2x 부스트 10일차, 잔여 4일. Cursor 63, Grok Build 회복 22일차. Codex CLI v0.181.0 여전히 알파. Opus 5.6 기본 모델 9일차.
+> **2026-12-31 하이라이트:** Jules 오늘 영구 종료. Copilot 코드 리뷰 30% 할인 만료. Claude 2x 부스트 11일차, 잔여 3일. Grok Build 65, 회복 23일차. 2026년 마지막 날 — Claude Code, Copilot, Codex CLI, Antigravity 모두 99점.
 
 ---
 
